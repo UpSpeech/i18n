@@ -255,7 +255,8 @@
     "activity": "Activity",
     "clinical": "Clinical",
     "insights": "Insights",
-    "account": "Account"
+    "account": "Account",
+    "path_templates": "Templates"
   },
   "caregiver_ask": {
     "subtitle": "Questions about practising at home, answered from material for parents",
@@ -825,7 +826,10 @@
     "game_catalogue": "Exercise catalogue",
     "resource_library": "Resource library",
     "walkthrough": "Guide",
-    "profile": "Profile & settings"
+    "profile": "Profile & settings",
+    "path_templates": "Templates",
+    "path_template_new": "New template",
+    "path_template_edit": "Edit template"
   },
   "learning_path": {
     "composer": {
@@ -1532,7 +1536,8 @@
       "template_steps_other": "{{count}} steps",
       "back": "Back to the three ways in",
       "template_default": "Where most patients start",
-      "scratch_applied": "Path started"
+      "scratch_applied": "Path started",
+      "manage_templates": "Manage templates"
     },
     "practice_days_title": "Which days suit you?",
     "practice_days_any": "Pick the days that suit you.",
@@ -2116,7 +2121,10 @@
       "start_group_skipped_waiting": "Skipped, not reached yet",
       "start_nothing_else": "Nothing else on the path changes.",
       "step_actions": "Step actions",
-      "steps_progress": "{{done}} of {{total}} steps"
+      "steps_progress": "{{done}} of {{total}} steps",
+      "past_title_confirm_title": "Rename a finished step?",
+      "past_title_confirm_body": "{{name}} already practised this step. History will show the new name.",
+      "past_title_confirm_action": "Rename"
     },
     "view": {
       "title": "Path",
@@ -2755,5 +2763,36 @@
   "security_settings_title": "Security",
   "load_earlier_messages": "Load earlier messages",
   "no_patients_added_by_therapist": "Patients are added by a therapist.",
-  "role": "Role"
+  "role": "Role",
+  "path_templates": {
+    "title": "Templates",
+    "new": "New template",
+    "from_patient": "Save from a patient",
+    "duplicate": "Duplicate",
+    "edit": "Edit",
+    "delete": "Delete",
+    "delete_title": "Delete {{name}}?",
+    "delete_body": "Paths already started from it keep their steps.",
+    "empty": "Save a patient's path or start a new one, and it appears here.",
+    "load_failed": "We could not load your templates.",
+    "retry": "Try again",
+    "saved": "Template saved",
+    "save_failed": "That template could not be saved",
+    "deleted": "Template deleted",
+    "delete_failed": "That template could not be deleted",
+    "duplicated": "Copied as {{name}}",
+    "name_label": "Name",
+    "description_label": "Description",
+    "audience_label": "For",
+    "audience": {
+      "child": "Children",
+      "adult": "Adults"
+    },
+    "filter_all": "All",
+    "standard_badge": "UpSpeech",
+    "pick_patient": "Choose a patient",
+    "no_patients_with_path": "None of your patients has a path yet.",
+    "save": "Save template",
+    "cancel": "Cancel"
+  }
 }
