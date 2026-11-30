@@ -247,7 +247,8 @@
     "activity": "Atividade",
     "clinical": "Clínico",
     "insights": "Informações",
-    "account": "Conta"
+    "account": "Conta",
+    "path_templates": "Modelos"
   },
   "caregiver_ask": {
     "subtitle": "Dúvidas sobre praticar em casa, respondidas com material para pais",
@@ -831,7 +832,10 @@
     "game_catalogue": "Catálogo de exercícios",
     "resource_library": "Biblioteca de recursos",
     "walkthrough": "Guia",
-    "profile": "Perfil e definições"
+    "profile": "Perfil e definições",
+    "path_templates": "Modelos",
+    "path_template_new": "Novo modelo",
+    "path_template_edit": "Editar modelo"
   },
   "learning_path": {
     "composer": {
@@ -1568,7 +1572,8 @@
       "template_steps_zero": "{{count}} passos",
       "back": "Voltar às três formas de começar",
       "template_default": "Onde a maioria dos pacientes começa",
-      "scratch_applied": "Percurso começado"
+      "scratch_applied": "Percurso começado",
+      "manage_templates": "Gerir modelos"
     },
     "practice_days_title": "Que dias te dão jeito?",
     "practice_days_any": "Escolhe os dias que te dão jeito.",
@@ -2176,7 +2181,10 @@
       "start_group_skipped_waiting": "Saltados, ainda não alcançados",
       "start_nothing_else": "Nada mais muda no percurso.",
       "step_actions": "Ações do passo",
-      "steps_progress": "{{done}} de {{total}} passos"
+      "steps_progress": "{{done}} de {{total}} passos",
+      "past_title_confirm_title": "Mudar o nome de um passo terminado?",
+      "past_title_confirm_body": "{{name}} já praticou este passo. O histórico vai mostrar o novo nome.",
+      "past_title_confirm_action": "Mudar o nome"
     },
     "view": {
       "title": "Percurso",
@@ -2322,7 +2330,8 @@
       "in_goal": "Objetivo {{goal}}",
       "in_step": "Objetivo {{goal}}, passo {{step}}",
       "name_found": "{{where}} menciona {{name}}",
-      "in_name": "O nome do modelo"
+      "in_name": "O nome do modelo",
+      "description_own": "Só tu o vês, na tua página de Modelos."
     },
     "consultation_exercises": {
       "create": "Novo exercício",
@@ -2831,5 +2840,57 @@
   "security_settings_title": "Segurança",
   "load_earlier_messages": "Carregar mensagens anteriores",
   "no_patients_added_by_therapist": "Os pacientes são adicionados por um terapeuta.",
-  "role": "Papel"
+  "role": "Papel",
+  "path_templates": {
+    "title": "Modelos",
+    "new": "Novo modelo",
+    "from_patient": "Guardar o percurso de um paciente",
+    "duplicate": "Duplicar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "delete_title": "Eliminar {{name}}?",
+    "delete_body": "Os percursos que já começaram a partir dele mantêm os passos.",
+    "empty": "Guarda o percurso de um paciente ou começa um novo, e aparece aqui.",
+    "load_failed": "Não conseguimos carregar os teus modelos.",
+    "saved": "Modelo guardado",
+    "save_failed": "Não foi possível guardar o modelo",
+    "deleted": "Modelo eliminado",
+    "delete_failed": "Não foi possível eliminar o modelo",
+    "duplicated": "Copiado como {{name}}",
+    "name_label": "Nome",
+    "description_label": "Descrição",
+    "audience_label": "Para",
+    "audience": {
+      "child": "Crianças",
+      "adult": "Adultos",
+      "any": "Qualquer idade"
+    },
+    "filter_all": "Todos",
+    "standard_badge": "UpSpeech",
+    "pick_patient": "Escolhe um paciente",
+    "save": "Guardar modelo",
+    "name_required": "Dá um nome ao modelo.",
+    "more_actions": "Mais ações para {{name}}",
+    "use_for_patient": "Usar num paciente",
+    "group_yours": "Os teus",
+    "group_upspeech": "Da UpSpeech",
+    "goals_one": "{{count}} objetivo",
+    "goals_other": "{{count}} objetivos",
+    "steps_one": "{{count}} passo",
+    "steps_other": "{{count}} passos",
+    "dose_each": "cada um {{times}} vezes por semana durante {{weeks}} semanas",
+    "matches_age": "Adequado à idade de {{name}}",
+    "hidden_one": "{{count}} modelo para adultos não aparece.",
+    "hidden_other": "{{count}} modelos para adultos não aparecem.",
+    "hidden_child_one": "{{count}} modelo para crianças não aparece.",
+    "hidden_child_other": "{{count}} modelos para crianças não aparecem.",
+    "has_path": "{{name}} já tem um percurso.",
+    "name_label_hidden": "Nome do modelo",
+    "description_placeholder": "Adiciona uma descrição",
+    "open": "Abrir {{name}}",
+    "goals_zero": "{{count}} objetivos",
+    "steps_zero": "{{count}} passos",
+    "hidden_zero": "{{count}} modelos para adultos não aparecem.",
+    "hidden_child_zero": "{{count}} modelos para crianças não aparecem."
+  }
 }

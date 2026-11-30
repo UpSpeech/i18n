@@ -255,7 +255,8 @@
     "activity": "Activity",
     "clinical": "Clinical",
     "insights": "Insights",
-    "account": "Account"
+    "account": "Account",
+    "path_templates": "Templates"
   },
   "caregiver_ask": {
     "subtitle": "Questions about practising at home, answered from material for parents",
@@ -825,7 +826,10 @@
     "game_catalogue": "Exercise catalogue",
     "resource_library": "Resource library",
     "walkthrough": "Guide",
-    "profile": "Profile & settings"
+    "profile": "Profile & settings",
+    "path_templates": "Templates",
+    "path_template_new": "New template",
+    "path_template_edit": "Edit template"
   },
   "learning_path": {
     "composer": {
@@ -1532,7 +1536,8 @@
       "template_steps_other": "{{count}} steps",
       "back": "Back to the three ways in",
       "template_default": "Where most patients start",
-      "scratch_applied": "Path started"
+      "scratch_applied": "Path started",
+      "manage_templates": "Manage templates"
     },
     "practice_days_title": "Which days suit you?",
     "practice_days_any": "Pick the days that suit you.",
@@ -2116,7 +2121,10 @@
       "start_group_skipped_waiting": "Skipped, not reached yet",
       "start_nothing_else": "Nothing else on the path changes.",
       "step_actions": "Step actions",
-      "steps_progress": "{{done}} of {{total}} steps"
+      "steps_progress": "{{done}} of {{total}} steps",
+      "past_title_confirm_title": "Rename a finished step?",
+      "past_title_confirm_body": "{{name}} already practised this step. History will show the new name.",
+      "past_title_confirm_action": "Rename"
     },
     "view": {
       "title": "Path",
@@ -2254,7 +2262,8 @@
       "in_goal": "Goal {{goal}}",
       "in_step": "Goal {{goal}}, step {{step}}",
       "name_found": "{{where}} mentions {{name}}",
-      "in_name": "The template name"
+      "in_name": "The template name",
+      "description_own": "Only you see it, on your Templates page."
     },
     "consultation_exercises": {
       "create": "New exercise",
@@ -2755,5 +2764,53 @@
   "security_settings_title": "Security",
   "load_earlier_messages": "Load earlier messages",
   "no_patients_added_by_therapist": "Patients are added by a therapist.",
-  "role": "Role"
+  "role": "Role",
+  "path_templates": {
+    "title": "Templates",
+    "new": "New template",
+    "from_patient": "Save a patient's path",
+    "duplicate": "Duplicate",
+    "edit": "Edit",
+    "delete": "Delete",
+    "delete_title": "Delete {{name}}?",
+    "delete_body": "Paths already started from it keep their steps.",
+    "empty": "Save a patient's path or start a new one, and it appears here.",
+    "load_failed": "We could not load your templates.",
+    "saved": "Template saved",
+    "save_failed": "That template could not be saved",
+    "deleted": "Template deleted",
+    "delete_failed": "That template could not be deleted",
+    "duplicated": "Copied as {{name}}",
+    "name_label": "Name",
+    "description_label": "Description",
+    "audience_label": "For",
+    "audience": {
+      "child": "Children",
+      "adult": "Adults",
+      "any": "Any age"
+    },
+    "filter_all": "All",
+    "standard_badge": "UpSpeech",
+    "pick_patient": "Choose a patient",
+    "save": "Save template",
+    "name_required": "Give the template a name.",
+    "more_actions": "More actions for {{name}}",
+    "use_for_patient": "Use for a patient",
+    "group_yours": "Yours",
+    "group_upspeech": "From UpSpeech",
+    "goals_one": "{{count}} goal",
+    "goals_other": "{{count}} goals",
+    "steps_one": "{{count}} step",
+    "steps_other": "{{count}} steps",
+    "dose_each": "each {{times}} times a week for {{weeks}} weeks",
+    "matches_age": "Matches {{name}}'s age",
+    "hidden_one": "{{count}} adult template is not shown.",
+    "hidden_other": "{{count}} adult templates are not shown.",
+    "hidden_child_one": "{{count}} children's template is not shown.",
+    "hidden_child_other": "{{count}} children's templates are not shown.",
+    "has_path": "{{name}} already has a path.",
+    "name_label_hidden": "Template name",
+    "description_placeholder": "Add a description",
+    "open": "Open {{name}}"
+  }
 }

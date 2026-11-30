@@ -246,7 +246,8 @@
     "activity": "Actividad",
     "clinical": "Clínico",
     "insights": "Información",
-    "account": "Cuenta"
+    "account": "Cuenta",
+    "path_templates": "Plantillas"
   },
   "caregiver_ask": {
     "subtitle": "Dudas sobre practicar en casa, respondidas con material para padres",
@@ -825,7 +826,10 @@
     "game_catalogue": "Catálogo de ejercicios",
     "resource_library": "Biblioteca de recursos",
     "walkthrough": "Guía",
-    "profile": "Perfil y ajustes"
+    "profile": "Perfil y ajustes",
+    "path_templates": "Plantillas",
+    "path_template_new": "Nueva plantilla",
+    "path_template_edit": "Editar plantilla"
   },
   "learning_path": {
     "composer": {
@@ -1532,7 +1536,8 @@
       "template_steps_other": "{{count}} pasos",
       "back": "Volver a las tres formas de empezar",
       "template_default": "Donde empieza la mayoría de los pacientes",
-      "scratch_applied": "Ruta iniciada"
+      "scratch_applied": "Ruta iniciada",
+      "manage_templates": "Gestionar plantillas"
     },
     "practice_days_title": "¿Qué días te vienen bien?",
     "practice_days_any": "Elige los días que te vengan bien.",
@@ -2116,7 +2121,10 @@
       "start_group_skipped_waiting": "Se saltan, aún no alcanzados",
       "start_nothing_else": "Nada más cambia en la ruta.",
       "step_actions": "Acciones del paso",
-      "steps_progress": "{{done}} de {{total}} pasos"
+      "steps_progress": "{{done}} de {{total}} pasos",
+      "past_title_confirm_title": "¿Cambiar el nombre de un paso terminado?",
+      "past_title_confirm_body": "{{name}} ya practicó este paso. El historial mostrará el nombre nuevo.",
+      "past_title_confirm_action": "Cambiar el nombre"
     },
     "view": {
       "title": "Ruta",
@@ -2254,7 +2262,8 @@
       "in_goal": "Objetivo {{goal}}",
       "in_step": "Objetivo {{goal}}, paso {{step}}",
       "name_found": "{{where}} menciona a {{name}}",
-      "in_name": "El nombre de la plantilla"
+      "in_name": "El nombre de la plantilla",
+      "description_own": "Solo tú la ves, en tu página de Plantillas."
     },
     "consultation_exercises": {
       "create": "Nuevo ejercicio",
@@ -2755,5 +2764,53 @@
   "security_settings_title": "Seguridad",
   "load_earlier_messages": "Cargar mensajes anteriores",
   "no_patients_added_by_therapist": "Los pacientes los añade un terapeuta.",
-  "role": "Rol"
+  "role": "Rol",
+  "path_templates": {
+    "title": "Plantillas",
+    "new": "Nueva plantilla",
+    "from_patient": "Guardar la ruta de un paciente",
+    "duplicate": "Duplicar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "delete_title": "¿Eliminar {{name}}?",
+    "delete_body": "Las rutas que ya empezaron desde ella conservan sus pasos.",
+    "empty": "Guarda la ruta de un paciente o empieza una nueva, y aparecerá aquí.",
+    "load_failed": "No pudimos cargar tus plantillas.",
+    "saved": "Plantilla guardada",
+    "save_failed": "No se pudo guardar la plantilla",
+    "deleted": "Plantilla eliminada",
+    "delete_failed": "No se pudo eliminar la plantilla",
+    "duplicated": "Copiada como {{name}}",
+    "name_label": "Nombre",
+    "description_label": "Descripción",
+    "audience_label": "Para",
+    "audience": {
+      "child": "Niños",
+      "adult": "Adultos",
+      "any": "Cualquier edad"
+    },
+    "filter_all": "Todas",
+    "standard_badge": "UpSpeech",
+    "pick_patient": "Elige un paciente",
+    "save": "Guardar plantilla",
+    "name_required": "Ponle un nombre a la plantilla.",
+    "more_actions": "Más acciones para {{name}}",
+    "use_for_patient": "Usar con un paciente",
+    "group_yours": "Tuyas",
+    "group_upspeech": "De UpSpeech",
+    "goals_one": "{{count}} objetivo",
+    "goals_other": "{{count}} objetivos",
+    "steps_one": "{{count}} paso",
+    "steps_other": "{{count}} pasos",
+    "dose_each": "cada uno {{times}} veces por semana durante {{weeks}} semanas",
+    "matches_age": "Adecuada para la edad de {{name}}",
+    "hidden_one": "{{count}} plantilla para adultos no aparece.",
+    "hidden_other": "{{count}} plantillas para adultos no aparecen.",
+    "hidden_child_one": "{{count}} plantilla para niños no aparece.",
+    "hidden_child_other": "{{count}} plantillas para niños no aparecen.",
+    "has_path": "{{name}} ya tiene una ruta.",
+    "name_label_hidden": "Nombre de la plantilla",
+    "description_placeholder": "Añade una descripción",
+    "open": "Abrir {{name}}"
+  }
 }
