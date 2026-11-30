@@ -2852,7 +2852,6 @@
     "delete_body": "Os percursos que já começaram a partir dele mantêm os passos.",
     "empty": "Guarda o percurso de um paciente ou começa um novo, e aparece aqui.",
     "load_failed": "Não conseguimos carregar os teus modelos.",
-    "retry": "Tentar de novo",
     "saved": "Modelo guardado",
     "save_failed": "Não foi possível guardar o modelo",
     "deleted": "Modelo eliminado",
@@ -2868,8 +2867,7 @@
     "filter_all": "Todos",
     "standard_badge": "UpSpeech",
     "pick_patient": "Escolhe um paciente",
-    "no_patients_with_path": "Nenhum dos teus pacientes tem ainda um percurso.",
     "save": "Guardar modelo",
-    "cancel": "Cancelar"
+    "name_required": "Dá um nome ao modelo."
   }
 }

@@ -2776,7 +2776,6 @@
     "delete_body": "Paths already started from it keep their steps.",
     "empty": "Save a patient's path or start a new one, and it appears here.",
     "load_failed": "We could not load your templates.",
-    "retry": "Try again",
     "saved": "Template saved",
     "save_failed": "That template could not be saved",
     "deleted": "Template deleted",
@@ -2792,8 +2791,7 @@
     "filter_all": "All",
     "standard_badge": "UpSpeech",
     "pick_patient": "Choose a patient",
-    "no_patients_with_path": "None of your patients has a path yet.",
     "save": "Save template",
-    "cancel": "Cancel"
+    "name_required": "Give the template a name."
   }
 }
