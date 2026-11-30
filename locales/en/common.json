@@ -2262,7 +2262,8 @@
       "in_goal": "Goal {{goal}}",
       "in_step": "Goal {{goal}}, step {{step}}",
       "name_found": "{{where}} mentions {{name}}",
-      "in_name": "The template name"
+      "in_name": "The template name",
+      "description_own": "Only you see it, on your Templates page."
     },
     "consultation_exercises": {
       "create": "New exercise",

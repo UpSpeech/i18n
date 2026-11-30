@@ -2330,7 +2330,8 @@
       "in_goal": "Objetivo {{goal}}",
       "in_step": "Objetivo {{goal}}, passo {{step}}",
       "name_found": "{{where}} menciona {{name}}",
-      "in_name": "O nome do modelo"
+      "in_name": "O nome do modelo",
+      "description_own": "Só tu o vês, na tua página de Modelos."
     },
     "consultation_exercises": {
       "create": "Novo exercício",
