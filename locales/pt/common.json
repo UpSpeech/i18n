@@ -2844,7 +2844,7 @@
   "path_templates": {
     "title": "Modelos",
     "new": "Novo modelo",
-    "from_patient": "Guardar a partir de um paciente",
+    "from_patient": "Guardar o percurso de um paciente",
     "duplicate": "Duplicar",
     "edit": "Editar",
     "delete": "Eliminar",
@@ -2862,12 +2862,31 @@
     "audience_label": "Para",
     "audience": {
       "child": "Crianças",
-      "adult": "Adultos"
+      "adult": "Adultos",
+      "any": "Qualquer idade"
     },
     "filter_all": "Todos",
     "standard_badge": "UpSpeech",
     "pick_patient": "Escolhe um paciente",
     "save": "Guardar modelo",
-    "name_required": "Dá um nome ao modelo."
+    "name_required": "Dá um nome ao modelo.",
+    "more_actions": "Mais ações para {{name}}",
+    "use_for_patient": "Usar num paciente",
+    "group_yours": "Os teus",
+    "group_upspeech": "Da UpSpeech",
+    "goals_one": "{{count}} objetivo",
+    "goals_other": "{{count}} objetivos",
+    "steps_one": "{{count}} passo",
+    "steps_other": "{{count}} passos",
+    "dose_each": "cada um {{times}} vezes por semana durante {{weeks}} semanas",
+    "matches_age": "Adequado à idade de {{name}}",
+    "hidden_one": "{{count}} modelo para adultos não aparece.",
+    "hidden_other": "{{count}} modelos para adultos não aparecem.",
+    "hidden_child_one": "{{count}} modelo para crianças não aparece.",
+    "hidden_child_other": "{{count}} modelos para crianças não aparecem.",
+    "has_path": "{{name}} já tem um percurso.",
+    "name_label_hidden": "Nome do modelo",
+    "description_placeholder": "Adiciona uma descrição",
+    "open": "Abrir {{name}}"
   }
 }

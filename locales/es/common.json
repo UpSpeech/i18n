@@ -2768,7 +2768,7 @@
   "path_templates": {
     "title": "Plantillas",
     "new": "Nueva plantilla",
-    "from_patient": "Guardar desde un paciente",
+    "from_patient": "Guardar la ruta de un paciente",
     "duplicate": "Duplicar",
     "edit": "Editar",
     "delete": "Eliminar",
@@ -2786,12 +2786,31 @@
     "audience_label": "Para",
     "audience": {
       "child": "Niños",
-      "adult": "Adultos"
+      "adult": "Adultos",
+      "any": "Cualquier edad"
     },
     "filter_all": "Todas",
     "standard_badge": "UpSpeech",
     "pick_patient": "Elige un paciente",
     "save": "Guardar plantilla",
-    "name_required": "Ponle un nombre a la plantilla."
+    "name_required": "Ponle un nombre a la plantilla.",
+    "more_actions": "Más acciones para {{name}}",
+    "use_for_patient": "Usar con un paciente",
+    "group_yours": "Tuyas",
+    "group_upspeech": "De UpSpeech",
+    "goals_one": "{{count}} objetivo",
+    "goals_other": "{{count}} objetivos",
+    "steps_one": "{{count}} paso",
+    "steps_other": "{{count}} pasos",
+    "dose_each": "cada uno {{times}} veces por semana durante {{weeks}} semanas",
+    "matches_age": "Adecuada para la edad de {{name}}",
+    "hidden_one": "{{count}} plantilla para adultos no aparece.",
+    "hidden_other": "{{count}} plantillas para adultos no aparecen.",
+    "hidden_child_one": "{{count}} plantilla para niños no aparece.",
+    "hidden_child_other": "{{count}} plantillas para niños no aparecen.",
+    "has_path": "{{name}} ya tiene una ruta.",
+    "name_label_hidden": "Nombre de la plantilla",
+    "description_placeholder": "Añade una descripción",
+    "open": "Abrir {{name}}"
   }
 }

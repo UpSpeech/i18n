@@ -2768,7 +2768,7 @@
   "path_templates": {
     "title": "Templates",
     "new": "New template",
-    "from_patient": "Save from a patient",
+    "from_patient": "Save a patient's path",
     "duplicate": "Duplicate",
     "edit": "Edit",
     "delete": "Delete",
@@ -2786,12 +2786,31 @@
     "audience_label": "For",
     "audience": {
       "child": "Children",
-      "adult": "Adults"
+      "adult": "Adults",
+      "any": "Any age"
     },
     "filter_all": "All",
     "standard_badge": "UpSpeech",
     "pick_patient": "Choose a patient",
     "save": "Save template",
-    "name_required": "Give the template a name."
+    "name_required": "Give the template a name.",
+    "more_actions": "More actions for {{name}}",
+    "use_for_patient": "Use for a patient",
+    "group_yours": "Yours",
+    "group_upspeech": "From UpSpeech",
+    "goals_one": "{{count}} goal",
+    "goals_other": "{{count}} goals",
+    "steps_one": "{{count}} step",
+    "steps_other": "{{count}} steps",
+    "dose_each": "each {{times}} times a week for {{weeks}} weeks",
+    "matches_age": "Matches {{name}}'s age",
+    "hidden_one": "{{count}} adult template is not shown.",
+    "hidden_other": "{{count}} adult templates are not shown.",
+    "hidden_child_one": "{{count}} children's template is not shown.",
+    "hidden_child_other": "{{count}} children's templates are not shown.",
+    "has_path": "{{name}} already has a path.",
+    "name_label_hidden": "Template name",
+    "description_placeholder": "Add a description",
+    "open": "Open {{name}}"
   }
 }
