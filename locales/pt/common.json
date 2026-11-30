@@ -2887,6 +2887,10 @@
     "has_path": "{{name}} já tem um percurso.",
     "name_label_hidden": "Nome do modelo",
     "description_placeholder": "Adiciona uma descrição",
-    "open": "Abrir {{name}}"
+    "open": "Abrir {{name}}",
+    "goals_zero": "{{count}} objetivos",
+    "steps_zero": "{{count}} passos",
+    "hidden_zero": "{{count}} modelos para adultos não aparecem.",
+    "hidden_child_zero": "{{count}} modelos para crianças não aparecem."
   }
 }
