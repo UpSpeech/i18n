@@ -55,7 +55,7 @@
     "assigning": "A atribuir..."
   },
   "status": {
-    "assigned_to": "Atribuído a {{name}}",
+    "assigned_to": "Atribuído {{name, a}}",
     "unassigned": "Não atribuído",
     "no_data": "Sem dados"
   },
@@ -274,7 +274,7 @@
     "error_title": "Não foi possível carregar o feedback",
     "load_error": "Algo correu mal. Tenta atualizar a página.",
     "view_step": "Ver passo",
-    "message_from": "Mensagem de {{name}}",
+    "message_from": "Mensagem {{name, de}}",
     "first_recording": "A tua primeira gravação",
     "first_recording_child": "A primeira gravação {{child, de}}",
     "page_title_caregiver": "Feedback sobre os treinos {{child, de}}",
@@ -360,7 +360,7 @@
     "caregiver_email": "Email do cuidador",
     "patient_email": "Email do paciente",
     "continue": "Continuar",
-    "invite_heading_child": "Convidar o cuidador de {{name}}",
+    "invite_heading_child": "Convidar o cuidador {{name, de}}",
     "invite_heading_adult": "Convidar {{name}}",
     "invite_body": "Enviámos um convite para {{email}}. Basta instalar a UpSpeech e abrir a ligação para a conta ficar associada à tua.",
     "invite_link": "Ligação do convite",

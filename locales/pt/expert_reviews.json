@@ -103,7 +103,7 @@
     "patient_note_label": "Uma nota para {{name}}, opcional",
     "finish_modal_title": "Terminar esta revisão",
     "patient_note_placeholder": "Uma ou duas frases que possa aplicar antes da próxima sessão.",
-    "send_to_patient": "Enviar a {{name}}",
+    "send_to_patient": "Enviar {{name, a}}",
     "sent_to_patient": "Revisão concluída. {{name}} já foi avisado.",
     "note_refused": "Revisão concluída, mas a tua nota não foi enviada, porque este paciente não está atribuído a ti.",
     "note_saved_not_notified": "Revisão concluída e a tua nota foi guardada. Esta clínica tem as notificações desligadas, por isso o paciente não foi avisado.",

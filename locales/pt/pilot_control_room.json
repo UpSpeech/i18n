@@ -107,9 +107,9 @@
     "control_group_confirm_title": "Mover para o grupo de controlo?",
     "control_group_confirm_message": "{{name}} perderá acesso a todas as funcionalidades da aplicação. Apenas verá um ecrã de inscrição no estudo após concluir a avaliação de fala.",
     "control_group_confirm_button": "Mover para grupo de controlo",
-    "group_aria": "Grupo do piloto de {{name}}",
-    "control_toggle_aria": "Alternar o grupo de controlo de {{name}}",
-    "pilot_toggle_aria": "Alternar o estado no piloto de {{name}}"
+    "group_aria": "Grupo do piloto {{name, de}}",
+    "control_toggle_aria": "Alternar o grupo de controlo {{name, de}}",
+    "pilot_toggle_aria": "Alternar o estado no piloto {{name, de}}"
   },
   "feature_flags": {
     "title": "Funcionalidades",

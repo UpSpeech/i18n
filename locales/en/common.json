@@ -396,6 +396,7 @@
     "job_title": "Job title",
     "job_title_placeholder": "Speech-language pathologist",
     "job_title_hint": "Shown beside your name on report notes. Leave it empty to show your role.",
+    "gender_label": "How should we refer to you?",
     "job_title_saved": "Job title saved",
     "job_title_failed": "Couldn't save the job title",
     "practice_name": "Practice name",

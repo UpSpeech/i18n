@@ -387,6 +387,7 @@
     "job_title": "Cargo",
     "job_title_placeholder": "Logopeda",
     "job_title_hint": "Se muestra junto a tu nombre en las notas de los informes. Déjalo vacío para mostrar tu rol.",
+    "gender_label": "¿Cómo debemos referirnos a ti?",
     "job_title_saved": "Cargo guardado",
     "job_title_failed": "No se pudo guardar el cargo",
     "practice_name": "Nombre de la consulta",
