@@ -309,7 +309,8 @@
     "your_therapist": "o terapeuta {{child, de}}",
     "placeholder": "Escreve uma mensagem",
     "empty_title": "Ainda não há mensagens",
-    "empty_patient_line": "Diz olá a {{name}} ou pergunta pela prática desta semana.",
+    "empty_patient_line": "Diz olá ao teu terapeuta ou pergunta pela prática desta semana.",
+    "empty_patient_line_named": "Diz olá {{therapist, a}} ou pergunta pela prática desta semana.",
     "empty_therapist_line": "Envia a {{name}} a primeira mensagem.",
     "empty_caregiver_line": "Diz olá {{therapist, a}} e conta como vai a prática {{child, de}}.",
     "relation_your_therapist": "O teu terapeuta",
@@ -330,7 +331,8 @@
       "patient_hard": "Gostava de ajuda com um passo"
     },
     "no_patients_hint": "Assim que tiveres pacientes, podes enviar-lhes mensagens aqui.",
-    "empty_patient_hello": "Diz olá a {{name}}.",
+    "empty_patient_hello": "Diz olá ao teu terapeuta.",
+    "empty_patient_hello_named": "Diz olá {{therapist, a}}.",
     "empty_caregiver_hello": "Diz olá {{therapist, a}} ou faz uma pergunta sobre {{child, o}}."
   },
   "practice": {
