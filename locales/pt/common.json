@@ -391,6 +391,7 @@
     "job_title": "Cargo",
     "job_title_placeholder": "Terapeuta da fala",
     "job_title_hint": "Aparece junto ao teu nome nas notas dos relatórios. Deixa vazio para mostrar a tua função.",
+    "gender_label": "Como devemos referir-nos a ti?",
     "job_title_saved": "Cargo guardado",
     "job_title_failed": "Não foi possível guardar o cargo",
     "practice_name": "Nome do consultório",
