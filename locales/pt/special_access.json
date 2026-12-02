@@ -9,7 +9,7 @@
   },
   "granted_users": {
     "empty": "Nenhum terapeuta tem esta permissão atribuída.",
-    "granted_by": "Concedido por {{name}}",
+    "granted_by": "Concedido {{name, por}}",
     "therapist_singular": "terapeuta",
     "therapist_plural": "terapeutas"
   },
@@ -28,6 +28,6 @@
     "granted": "Acesso concedido.",
     "revoked": "Acesso revogado."
   },
-  "confirm_revoke": "Tens a certeza que desejas revogar o acesso de {{name}}? Deixará de poder utilizar esta funcionalidade.",
+  "confirm_revoke": "Tens a certeza que desejas revogar o acesso {{name, de}}? Deixará de poder utilizar esta funcionalidade.",
   "inherent_access_note": "Administradores e proprietários têm sempre este acesso. Usa esta secção para concedê-lo a terapeutas específicos."
 }

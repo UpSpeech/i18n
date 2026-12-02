@@ -505,7 +505,7 @@
     "try_first": "Experimenta tu o primeiro exercício {{child, de}}",
     "try_first_reason": "Experimenta um por conta própria antes de te sentares com {{child, o}}.",
     "home_empty_title": "Ainda não há nada para praticar",
-    "home_empty_hint_rehearsal": "O terapeuta de {{name}} define o primeiro exercício. Podes experimentá-lo tu primeiro, antes de praticarem juntos.",
+    "home_empty_hint_rehearsal": "O terapeuta {{name, de}} define o primeiro exercício. Podes experimentá-lo tu primeiro, antes de praticarem juntos.",
     "companion_step_title": "Conhece o {{companion}}",
     "companion_step_body": "O {{companion}} faz companhia {{child, a}} quando praticam. Depois da primeira prática juntos, {{child, o}} escolhe a cor do {{companion}}.",
     "step_of": "Passo {{current}} de {{total}}",
@@ -574,7 +574,7 @@
     "feedback_empty_hint_named": "Quando {{therapist, o}} revir as tuas sessões de prática, o feedback aparece aqui.",
     "feedback_type_mini_game": "Mini-jogo",
     "feedback_type_scenario": "Cenário de conversa",
-    "feedback_message_from": "Mensagem de {{name}}"
+    "feedback_message_from": "Mensagem {{name, de}}"
   },
   "family": {
     "heading": "Família",

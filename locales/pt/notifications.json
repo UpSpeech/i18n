@@ -36,10 +36,10 @@
     "learning_path_completed": "Terminaste o teu plano.",
     "path_work_assigned": "{{therapist_name}} acrescentou nova prática a {{goal_title}}.",
     "goal_completed_caregiver": "{{patient_name}} terminou {{goal_title}}.",
-    "learning_path_paused_caregiver": "{{therapist_name}} pôs o plano de {{patient_name}} em pausa.",
-    "learning_path_resumed_caregiver": "{{therapist_name}} retomou o plano de {{patient_name}}.",
+    "learning_path_paused_caregiver": "{{therapist_name}} pôs o plano {{patient_name, de}} em pausa.",
+    "learning_path_resumed_caregiver": "{{therapist_name}} retomou o plano {{patient_name, de}}.",
     "learning_path_completed_caregiver": "{{patient_name}} terminou o plano.",
-    "path_work_assigned_caregiver": "{{therapist_name}} acrescentou prática nova a {{goal_title}} de {{patient_name}}.",
+    "path_work_assigned_caregiver": "{{therapist_name}} acrescentou prática nova a {{goal_title}} {{patient_name, de}}.",
     "direct_message": "Tens uma nova mensagem",
     "unknown": "Tens uma notificação nova"
   },

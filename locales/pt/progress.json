@@ -19,7 +19,7 @@
     "no_path_title": "Ainda não há percurso de aprendizagem",
     "no_path_description": "Este paciente ainda não tem percurso. Começa um de raiz, com um modelo ou com uma sugestão.",
     "no_path_body": "Escolhe os passos que vai praticar entre sessões.",
-    "no_path_action_named": "Dá um percurso de aprendizagem a {{name}}",
+    "no_path_action_named": "Dá um percurso de aprendizagem {{name, a}}",
     "no_path_action_unnamed": "Dá um percurso de aprendizagem a este paciente",
     "assign_path": "Atribuir um percurso de aprendizagem",
     "steps_completed": "{{completed}} de {{total}} passos",
@@ -34,7 +34,7 @@
       "observation": "Observação"
     },
     "finished_named": "{{name}} terminou o percurso de aprendizagem",
-    "load_failed": "Não foi possível carregar o percurso de aprendizagem de {{name}}. Tenta outra vez.",
+    "load_failed": "Não foi possível carregar o percurso de aprendizagem {{name, de}}. Tenta outra vez.",
     "no_open_step": "Não há nenhum passo aberto neste momento"
   },
   "back_to_patients": "Voltar aos pacientes",
