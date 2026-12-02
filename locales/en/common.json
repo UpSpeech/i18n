@@ -575,7 +575,7 @@
     },
     "title": "Settings",
     "edit_profile": "Edit profile",
-    "edit_profile_hint": "Update how your name appears across UpSpeech.",
+    "edit_profile_hint": "Update your name and how UpSpeech refers to you.",
     "change_password_hint": "Update your password. You'll need your current one to confirm.",
     "first_name": "First name",
     "last_name": "Last name",

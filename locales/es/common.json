@@ -566,7 +566,7 @@
     },
     "title": "Configuración",
     "edit_profile": "Editar perfil",
-    "edit_profile_hint": "Actualiza cómo aparece tu nombre en UpSpeech.",
+    "edit_profile_hint": "Actualiza tu nombre y cómo UpSpeech se refiere a ti.",
     "change_password_hint": "Actualiza tu contraseña. Necesitarás la actual para confirmar.",
     "first_name": "Nombre",
     "last_name": "Apellido",
