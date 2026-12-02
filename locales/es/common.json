@@ -307,7 +307,8 @@
     "your_therapist": "quien acompaña a {{child}}",
     "placeholder": "Escribe un mensaje",
     "empty_title": "Aún no hay mensajes",
-    "empty_patient_line": "Saluda a {{name}} o pregunta por la práctica de esta semana.",
+    "empty_patient_line": "Saluda a tu terapeuta o pregunta por la práctica de esta semana.",
+    "empty_patient_line_named": "Saluda a {{therapist}} o pregunta por la práctica de esta semana.",
     "empty_therapist_line": "Envía a {{name}} el primer mensaje.",
     "empty_caregiver_line": "Saluda a {{name}} y cuéntale cómo va la práctica de {{child}}.",
     "relation_your_therapist": "Tu terapeuta",
@@ -328,7 +329,8 @@
       "patient_hard": "Quisiera ayuda con un paso"
     },
     "no_patients_hint": "Cuando tengas pacientes, podrás escribirles aquí.",
-    "empty_patient_hello": "Saluda a {{name}}.",
+    "empty_patient_hello": "Saluda a tu terapeuta.",
+    "empty_patient_hello_named": "Saluda a {{therapist}}.",
     "empty_caregiver_hello": "Saluda a {{name}} o haz una pregunta sobre {{child}}."
   },
   "practice": {

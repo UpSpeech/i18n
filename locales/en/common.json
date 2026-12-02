@@ -316,7 +316,8 @@
     "your_therapist": "{{child}}'s therapist",
     "placeholder": "Type a message",
     "empty_title": "No messages yet",
-    "empty_patient_line": "Say hello to {{name}}, or ask about this week's practice.",
+    "empty_patient_line": "Say hello to your therapist, or ask about this week's practice.",
+    "empty_patient_line_named": "Say hello to {{therapist}}, or ask about this week's practice.",
     "empty_therapist_line": "Send {{name}} the first message.",
     "empty_caregiver_line": "Tell {{name}} how {{child}}'s practice is going.",
     "relation_your_therapist": "Your therapist",
@@ -337,7 +338,8 @@
       "patient_hard": "I'd like help with a step"
     },
     "no_patients_hint": "Once you have patients, you can message them here.",
-    "empty_patient_hello": "Say hello to {{name}}.",
+    "empty_patient_hello": "Say hello to your therapist.",
+    "empty_patient_hello_named": "Say hello to {{therapist}}.",
     "empty_caregiver_hello": "Say hello to {{name}}, or ask a question about {{child}}."
   },
   "practice": {
