@@ -709,5 +709,6 @@
     "contact_body_named": "Contacta {{therapist, o}} ou a clínica para questões sobre o teu plano de terapia. Para problemas técnicos, contacta o administrador da tua clínica."
   },
   "walkthroughs_heading": "Passo a passo",
-  "walkthroughs_load_failed": "Não foi possível carregar os guias. Tenta novamente."
+  "walkthroughs_load_failed": "Não foi possível carregar os guias. Tenta novamente.",
+  "questions_heading": "Perguntas"
 }
