@@ -1163,7 +1163,7 @@
     "notes": "Notas",
     "therapist_notes": "Notas do terapeuta",
     "notes_for_step": "Notas para o passo {{number}}: {{title}}",
-    "notes_placeholder": "Adiciona notas sobre o progresso, desafios ou observações deste passo...",
+    "notes_placeholder": "O que devem ter em mente ao praticar este passo?",
     "practicing_waiting_for_review": "Bom trabalho! O teu terapeuta vai rever o teu progresso e abrir o próximo passo. Continua a praticar enquanto esperas.",
     "practicing_waiting_for_review_named": "Bom trabalho! {{therapist, o_start}} vai rever o teu progresso e abrir o próximo passo. Continua a praticar enquanto esperas.",
     "exercise_locked": "{{title}} - bloqueado",
@@ -2358,7 +2358,14 @@
     "message_therapist": "Enviar mensagem ao teu terapeuta",
     "message_therapist_named": "Enviar mensagem {{therapist, a}}",
     "practise_something_done": "Praticar algo que já fizeste",
-    "step_occurrence_dated": "Atribuição {{n}} de {{total}} · {{date}}"
+    "step_occurrence_dated": "Atribuição {{n}} de {{total}} · {{date}}",
+    "shared_note_label": "Nota partilhada",
+    "shared_note_helper": "O paciente e a família veem esta nota.",
+    "private_note_label": "Nota privada",
+    "private_note_helper": "Só tu e o resto da equipa veem esta nota.",
+    "private_note_placeholder": "Progresso, desafios ou observações para a equipa",
+    "notes_saved": "Notas guardadas",
+    "notes_save_failed": "As notas não foram guardadas. Tenta de novo."
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",

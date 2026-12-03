@@ -1146,7 +1146,7 @@
     "notes": "Notes",
     "therapist_notes": "Therapist notes",
     "notes_for_step": "Notes for step {{number}}: {{title}}",
-    "notes_placeholder": "Add notes about this step's progress, challenges, or observations...",
+    "notes_placeholder": "What should they keep in mind while practising this step?",
     "practicing_waiting_for_review": "Nice work! Your therapist will review your progress and open the next step. You can keep practising in the meantime.",
     "practicing_waiting_for_review_named": "Nice work! {{therapist}} will review your progress and open the next step. You can keep practising in the meantime.",
     "exercise_locked": "{{title}} - locked",
@@ -2290,7 +2290,14 @@
     "message_therapist": "Message your therapist",
     "message_therapist_named": "Message {{therapist}}",
     "practise_something_done": "Practise something you have done before",
-    "step_occurrence_dated": "Assignment {{n}} of {{total}} · {{date}}"
+    "step_occurrence_dated": "Assignment {{n}} of {{total}} · {{date}}",
+    "shared_note_label": "Shared note",
+    "shared_note_helper": "The patient and their family see this note.",
+    "private_note_label": "Private note",
+    "private_note_helper": "Only you and other staff see this.",
+    "private_note_placeholder": "Progress, challenges or observations for the care team",
+    "notes_saved": "Notes saved",
+    "notes_save_failed": "The notes did not save. Try again."
   },
   "questionnaire": {
     "progress": "{{current}} of {{total}}",

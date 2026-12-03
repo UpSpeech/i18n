@@ -259,7 +259,8 @@
     },
     "quick_review_save_success": "Comentario guardado.",
     "pending_count_one": "{{count}} pendiente",
-    "pending_count_other": "{{count}} pendientes"
+    "pending_count_other": "{{count}} pendientes",
+    "feedback_helper": "Se envía al paciente al guardar."
   },
   "recent_feedback": {
     "page_title": "Feedback de tu terapeuta",

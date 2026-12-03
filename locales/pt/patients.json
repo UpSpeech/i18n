@@ -260,7 +260,8 @@
     "quick_review_save_success": "Feedback guardado.",
     "pending_count_zero": "{{count}} pendentes",
     "pending_count_one": "{{count}} pendente",
-    "pending_count_other": "{{count}} pendentes"
+    "pending_count_other": "{{count}} pendentes",
+    "feedback_helper": "Enviada ao paciente quando guardas."
   },
   "recent_feedback": {
     "page_title": "Feedback do teu terapeuta",
