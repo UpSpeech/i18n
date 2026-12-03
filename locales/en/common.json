@@ -2026,6 +2026,7 @@
       "document_failed": "This document cannot be shown here.",
       "saved": "Aids saved",
       "processing_badge": "Preparing",
+      "failed_badge": "Could not be prepared",
       "retire_confirm": "Remove",
       "aids_processing": "Processing",
       "saving": "Saving"
