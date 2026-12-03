@@ -259,7 +259,8 @@
     },
     "quick_review_save_success": "Feedback saved.",
     "pending_count_one": "{{count}} pending",
-    "pending_count_other": "{{count}} pending"
+    "pending_count_other": "{{count}} pending",
+    "feedback_helper": "Sent to the patient when you save."
   },
   "recent_feedback": {
     "page_title": "Feedback from your therapist",

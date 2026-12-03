@@ -1146,7 +1146,7 @@
     "notes": "Notas",
     "therapist_notes": "Notas del terapeuta",
     "notes_for_step": "Notas para el paso {{number}}: {{title}}",
-    "notes_placeholder": "Añade notas sobre el progreso, desafíos u observaciones de este paso...",
+    "notes_placeholder": "¿Qué deben tener en cuenta al practicar este paso?",
     "practicing_waiting_for_review": "¡Buen trabajo! Tu terapeuta revisará tu progreso y abrirá el siguiente paso. Sigue practicando mientras tanto.",
     "practicing_waiting_for_review_named": "¡Buen trabajo! {{therapist}} revisará tu progreso y abrirá el siguiente paso. Sigue practicando mientras tanto.",
     "exercise_locked": "{{title}} - bloqueado",
@@ -2290,7 +2290,14 @@
     "message_therapist": "Escribir a tu logopeda",
     "message_therapist_named": "Escribir a {{therapist}}",
     "practise_something_done": "Practicar algo que ya has hecho",
-    "step_occurrence_dated": "Asignación {{n}} de {{total}} · {{date}}"
+    "step_occurrence_dated": "Asignación {{n}} de {{total}} · {{date}}",
+    "shared_note_label": "Nota compartida",
+    "shared_note_helper": "El paciente y su familia ven esta nota.",
+    "private_note_label": "Nota privada",
+    "private_note_helper": "Solo tú y el resto del equipo ven esta nota.",
+    "private_note_placeholder": "Progreso, dificultades u observaciones para el equipo",
+    "notes_saved": "Notas guardadas",
+    "notes_save_failed": "Las notas no se guardaron. Inténtalo de nuevo."
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",
