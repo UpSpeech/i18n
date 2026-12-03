@@ -20,5 +20,22 @@
   },
   "action": {
     "impersonate": "Impersonate"
+  },
+  "fields": {
+    "ticket_label": "Ticket",
+    "reason_label": "Why you need to open this account",
+    "record_hint": "Kept on record. The clinic can ask for it.",
+    "ticket_invalid": "Enter a ticket of 3 to 100 characters",
+    "reason_too_short": "Write at least 15 characters"
+  },
+  "support_access": {
+    "title": "Open support access",
+    "duration_label": "For how long",
+    "duration_option": "{{minutes}} minutes",
+    "confirm": "Open access",
+    "opening": "Opening...",
+    "cancel": "Cancel",
+    "open_until": "Support access open until {{time}}",
+    "end": "End"
   }
 }

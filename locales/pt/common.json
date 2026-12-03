@@ -604,6 +604,23 @@
       "unavailable_notice_message": "O bloqueio da app está desligado. Este dispositivo já não tem Face ID, Touch ID nem código.",
       "save_failed_title": "Não foi possível guardar a definição",
       "save_failed_message": "Não foi possível atualizar esta definição. Tenta novamente."
+    },
+    "two_factor": {
+      "title": "Início de sessão em dois passos",
+      "status_off": "Desativado",
+      "status_on": "Ativado",
+      "set_up": "Configurar",
+      "turn_off": "Desativar",
+      "new_recovery_codes": "Novos códigos de recuperação",
+      "scan_code": "Lê este código com a tua aplicação de autenticação",
+      "manual_key": "Ou introduz esta chave",
+      "code_label": "Introduz o código de 6 dígitos da aplicação",
+      "turn_on": "Ativar",
+      "codes_title": "Guarda estes códigos de recuperação",
+      "codes_body": "Cada código funciona uma vez. Guarda-os num sítio seguro, longe do telemóvel.",
+      "copy_codes": "Copiar códigos",
+      "download_codes": "Transferir códigos",
+      "codes_saved": "Já os guardei"
     }
   },
   "layout": {
