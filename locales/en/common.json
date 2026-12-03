@@ -1205,6 +1205,8 @@
     "see_all_variations": "See all",
     "variation_list": "Exercise variations",
     "step_review": {
+      "upload_failed": "This recording didn't upload.",
+      "upload_failed_patient": "This recording didn't upload. Record it again.",
       "title": "Review: {{stepTitle}}",
       "overview": "Step overview",
       "attempts": "Attempts",

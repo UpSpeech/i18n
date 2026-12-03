@@ -1205,6 +1205,8 @@
     "see_all_variations": "Ver todas",
     "variation_list": "Variaciones del ejercicio",
     "step_review": {
+      "upload_failed": "Esta grabación no se subió.",
+      "upload_failed_patient": "Esta grabación no se subió. Grábala de nuevo.",
       "title": "Revisión: {{stepTitle}}",
       "overview": "Resumen del paso",
       "attempts": "Intentos",

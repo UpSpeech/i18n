@@ -1224,6 +1224,8 @@
     "see_all_variations": "Ver todas",
     "variation_list": "Variações do exercício",
     "step_review": {
+      "upload_failed": "Esta gravação não foi enviada.",
+      "upload_failed_patient": "Esta gravação não foi enviada. Grava-a de novo.",
       "title": "Revisão: {{stepTitle}}",
       "overview": "Resumo do passo",
       "attempts": "Tentativas",
