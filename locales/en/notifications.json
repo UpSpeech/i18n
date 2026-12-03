@@ -38,7 +38,8 @@
     "learning_path_completed_caregiver": "{{patient_name}} finished their plan.",
     "path_work_assigned_caregiver": "{{therapist_name}} added new practice for {{patient_name}} to {{goal_title}}.",
     "direct_message": "You have a new message",
-    "unknown": "You have a new notification"
+    "unknown": "You have a new notification",
+    "feedback_reply": "The UpSpeech team replied about \"{{feedback_title}}\"."
   },
   "filters": {
     "all_types": "All",
@@ -58,7 +59,8 @@
     "learning_path_resumed": "Plan resumed",
     "learning_path_completed": "Plan finished",
     "path_work_assigned": "New practice",
-    "direct_message": "Messages"
+    "direct_message": "Messages",
+    "feedback_reply": "Feedback replies"
   },
   "date_groups": {
     "today": "Today",
@@ -170,7 +172,8 @@
     "learning_path_resumed": "Plan resumed",
     "learning_path_completed": "Plan finished",
     "path_work_assigned": "New practice",
-    "direct_message": "New message"
+    "direct_message": "New message",
+    "feedback_reply": "Feedback reply"
   },
   "reminders_stop": {
     "title": "Shall we remind you to practise?",

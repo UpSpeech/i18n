@@ -41,7 +41,8 @@
     "learning_path_completed_caregiver": "{{patient_name}} terminou o plano.",
     "path_work_assigned_caregiver": "{{therapist_name}} acrescentou prática nova a {{goal_title}} {{patient_name, de}}.",
     "direct_message": "Tens uma nova mensagem",
-    "unknown": "Tens uma notificação nova"
+    "unknown": "Tens uma notificação nova",
+    "feedback_reply": "A equipa UpSpeech respondeu sobre \"{{feedback_title}}\"."
   },
   "filters": {
     "all_types": "Todas",
@@ -61,7 +62,8 @@
     "learning_path_resumed": "Plano retomado",
     "learning_path_completed": "Plano concluído",
     "path_work_assigned": "Nova prática",
-    "direct_message": "Mensagens"
+    "direct_message": "Mensagens",
+    "feedback_reply": "Feedback"
   },
   "date_groups": {
     "today": "Hoje",
@@ -173,7 +175,8 @@
     "learning_path_resumed": "Plano retomado",
     "learning_path_completed": "Plano concluído",
     "path_work_assigned": "Nova prática",
-    "direct_message": "Mensagem nova"
+    "direct_message": "Mensagem nova",
+    "feedback_reply": "Resposta ao feedback"
   },
   "reminders_stop": {
     "title": "Queres um lembrete para praticar?",
