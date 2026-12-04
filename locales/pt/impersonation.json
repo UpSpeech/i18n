@@ -20,5 +20,22 @@
   },
   "action": {
     "impersonate": "Personificar"
+  },
+  "fields": {
+    "ticket_label": "Ticket",
+    "reason_label": "Porque precisas de abrir esta conta",
+    "record_hint": "Fica registado. A clínica pode pedi-lo.",
+    "ticket_invalid": "Introduz um ticket de 3 a 100 caracteres",
+    "reason_too_short": "Escreve pelo menos 15 caracteres"
+  },
+  "support_access": {
+    "title": "Abrir acesso de suporte",
+    "duration_label": "Durante quanto tempo",
+    "duration_option": "{{minutes}} minutos",
+    "confirm": "Abrir acesso",
+    "opening": "A abrir...",
+    "cancel": "Cancelar",
+    "open_until": "Acesso de suporte aberto até às {{time}}",
+    "end": "Terminar"
   }
 }

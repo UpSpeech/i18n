@@ -609,6 +609,23 @@
       "unavailable_notice_message": "App lock is off. This device no longer has Face ID, Touch ID or a passcode.",
       "save_failed_title": "Couldn't save setting",
       "save_failed_message": "We couldn't update this setting. Please try again."
+    },
+    "two_factor": {
+      "title": "Two-step sign-in",
+      "status_off": "Off",
+      "status_on": "On",
+      "set_up": "Set up",
+      "turn_off": "Turn off",
+      "new_recovery_codes": "New recovery codes",
+      "scan_code": "Scan this code with your authenticator app",
+      "manual_key": "Or enter this key",
+      "code_label": "Enter the 6-digit code from the app",
+      "turn_on": "Turn on",
+      "codes_title": "Save these recovery codes",
+      "codes_body": "Each code works once. Keep them somewhere safe, away from your phone.",
+      "copy_codes": "Copy codes",
+      "download_codes": "Download codes",
+      "codes_saved": "I have saved them"
     }
   },
   "layout": {

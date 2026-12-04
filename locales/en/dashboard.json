@@ -539,7 +539,8 @@
     "consent_optin_helper": "Separate from using UpSpeech. Your recordings (audio and transcripts) are pseudonymized, kept within UpSpeech, and never sold. When you delete your account you choose whether to keep or delete them.",
     "consent_settings_title": "Training data",
     "consent_settings_optin": "Allow my recordings to train UpSpeech's AI",
-    "consent_settings_granted": "Thanks, you've opted in to help train UpSpeech's AI."
+    "consent_settings_granted": "Thanks, you've opted in to help train UpSpeech's AI.",
+    "consent_settings_withdraw": "Stop using my recordings"
   },
   "recent": {
     "feedback_title": "Recent feedback",

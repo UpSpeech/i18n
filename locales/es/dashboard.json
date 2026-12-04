@@ -539,7 +539,8 @@
     "consent_optin_helper": "Independiente del uso de UpSpeech. Tus grabaciones (audio y transcripciones) se pseudonimizan, se mantienen dentro de UpSpeech y nunca se venden. Al eliminar tu cuenta, eliges si las conservas o las eliminas.",
     "consent_settings_title": "Datos de entrenamiento",
     "consent_settings_optin": "Permitir que mis grabaciones entrenen la IA de UpSpeech",
-    "consent_settings_granted": "Gracias, has optado por ayudar a entrenar la IA de UpSpeech."
+    "consent_settings_granted": "Gracias, has optado por ayudar a entrenar la IA de UpSpeech.",
+    "consent_settings_withdraw": "Dejar de usar mis grabaciones"
   },
   "recent": {
     "feedback_title": "Comentarios recientes",
