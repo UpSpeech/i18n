@@ -1254,6 +1254,8 @@
     "no_pictures": "There are no pictures for this game yet.",
     "pictures_failed": "The pictures could not be loaded.",
     "try_again": "Try again",
+    "full_screen": "Play full screen",
+    "exit_full_screen": "Exit full screen",
     "next_picture": "Next picture",
     "finish": "I'm done",
     "done_title": "All done",
