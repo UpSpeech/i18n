@@ -1276,6 +1276,8 @@
     "no_pictures": "Ainda não há imagens para este jogo.",
     "pictures_failed": "Não foi possível carregar as imagens.",
     "try_again": "Tentar outra vez",
+    "full_screen": "Jogar em ecrã inteiro",
+    "exit_full_screen": "Sair do ecrã inteiro",
     "next_picture": "Outra imagem",
     "finish": "Acabei",
     "done_title": "Acabaste",

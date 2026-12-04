@@ -1254,6 +1254,8 @@
     "no_pictures": "Todavía no hay imágenes para este juego.",
     "pictures_failed": "No se han podido cargar las imágenes.",
     "try_again": "Intentar de nuevo",
+    "full_screen": "Jugar a pantalla completa",
+    "exit_full_screen": "Salir de pantalla completa",
     "next_picture": "Otra imagen",
     "finish": "He terminado",
     "done_title": "Has terminado",
