@@ -730,6 +730,7 @@
     "sidebar_field_label": "Pregunta al asistente",
     "context_chip_remove": "Preguntar sin {{name}} en el contexto",
     "context_chip_change": "Cambiar de paciente",
+    "ask_about": "Preguntar sobre {{name}}",
     "context_for": "Sobre {{name}}",
     "switch_patient": "¿Cambiar a {{name}}?",
     "suggest_recent_recordings": "Resume las grabaciones recientes de {{name}}",
