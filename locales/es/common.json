@@ -727,6 +727,16 @@
     "default_topic": "terapia de la tartamudez",
     "default_reading_topic": "práctica del habla",
     "history_load_failed": "Los mensajes anteriores no cargaron.",
+    "sidebar_field_label": "Pregunta al asistente",
+    "context_chip_remove": "Preguntar sin {{name}} en el contexto",
+    "context_chip_change": "Cambiar de paciente",
+    "ask_about": "Preguntar sobre {{name}}",
+    "context_for": "Sobre {{name}}",
+    "switch_patient": "¿Cambiar a {{name}}?",
+    "suggest_recent_recordings": "Resume las grabaciones recientes de {{name}}",
+    "suggest_practice_week": "¿Cómo ha ido la práctica de {{name}} esta semana?",
+    "ai_drafted": "Borrador de la IA",
+    "ai_drafted_check": "Revisa el borrador de la IA antes de que llegue a un paciente.",
     "coach": {
       "empty": "Pregunta sobre tus pacientes.",
       "empty_description": "Obtén respuestas sobre la práctica, los ejercicios y los informes de tus pacientes, o sobre cómo usar UpSpeech.",
@@ -754,7 +764,11 @@
     "connection_timeout": "Tiempo de conexión agotado. Reintentando...",
     "connection_failed": "Error al conectar al servicio de chat.",
     "max_retries_reached": "No se pudo conectar después de varios intentos. Por favor actualiza la página.",
-    "tip": "💡 Consejo: Pregunta sobre tipos de tartamudez, estrategias de afrontamiento o personas famosas que tartamudean"
+    "tip": "💡 Consejo: Pregunta sobre tipos de tartamudez, estrategias de afrontamiento o personas famosas que tartamudean",
+    "sidebar_field_label": "Pregúntame lo que quieras",
+    "context_chip_remove": "Preguntar sin {{name}} en el contexto",
+    "suggest_step_how": "¿Cómo practico este paso?",
+    "suggest_stuck": "¿Y si me bloqueo en la primera palabra?"
   },
   "toast": {
     "title": "Éxito",

@@ -736,6 +736,16 @@
     "default_topic": "stuttering therapy",
     "default_reading_topic": "speech practice",
     "history_load_failed": "Earlier messages did not load.",
+    "sidebar_field_label": "Ask the assistant",
+    "context_chip_remove": "Ask without {{name}} in context",
+    "context_chip_change": "Change patient",
+    "ask_about": "Ask about {{name}}",
+    "context_for": "For {{name}}",
+    "switch_patient": "Switch to {{name}}?",
+    "suggest_recent_recordings": "Summarise {{name}}'s recent recordings",
+    "suggest_practice_week": "How has {{name}}'s practice gone this week?",
+    "ai_drafted": "AI-drafted",
+    "ai_drafted_check": "Check AI-drafted text before it reaches a patient.",
     "coach": {
       "empty": "Ask about your patients.",
       "empty_description": "Get answers about your patients' practice, exercises and reports, or about how to use UpSpeech.",
@@ -763,7 +773,11 @@
     "connection_timeout": "Connection timeout. Retrying...",
     "connection_failed": "Failed to connect to chat service.",
     "max_retries_reached": "Unable to connect after multiple attempts. Please refresh the page.",
-    "tip": "💡 Tip: Ask about stuttering types, coping strategies, or famous people who stutter"
+    "tip": "💡 Tip: Ask about stuttering types, coping strategies, or famous people who stutter",
+    "sidebar_field_label": "Ask me anything",
+    "context_chip_remove": "Ask without {{name}} in context",
+    "suggest_step_how": "How do I practise this step?",
+    "suggest_stuck": "What if I get stuck on the first word?"
   },
   "toast": {
     "title": "Success",
