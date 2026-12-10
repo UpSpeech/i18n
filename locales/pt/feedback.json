@@ -230,6 +230,9 @@
       "wait_hours": "{{count}} horas",
       "wait_hours_one": "{{count}} hora",
       "wait_hours_other": "{{count}} horas",
+      "wait_minutes": "{{count}} minutos",
+      "wait_minutes_one": "{{count}} minuto",
+      "wait_minutes_other": "{{count}} minutos",
       "since": "desde {{date}}",
       "team_replied": "equipa respondeu",
       "closed_on": "fechado",
@@ -244,6 +247,7 @@
       "close_item": "Fechar {{title}}",
       "wait_days_zero": "{{count}} dias",
       "wait_hours_zero": "{{count}} horas",
+      "wait_minutes_zero": "{{count}} minutos",
       "show_older_zero": "Mostrar {{count}} mais antigos"
     },
     "roles": {
