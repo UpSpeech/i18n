@@ -1232,6 +1232,14 @@
         "very_long": "Muy larga",
         "medium": "Media",
         "short": "Corta"
+      },
+      "quiz_topic": "Tema",
+      "quiz_set": {
+        "what_is_stuttering": "¿Qué es la tartamudez?",
+        "how_speech_works": "Cómo funciona el habla",
+        "therapy_process": "El proceso terapéutico",
+        "therapeutic_objectives": "Objetivos terapéuticos",
+        "avoidance_vs_struggle": "Evitación vs. lucha"
       }
     },
     "exercise_parameter_hold_target": "Objetivo de retención · {{count}}s"
