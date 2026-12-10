@@ -1232,6 +1232,14 @@
         "very_long": "Very long",
         "medium": "Medium",
         "short": "Short"
+      },
+      "quiz_topic": "Topic",
+      "quiz_set": {
+        "what_is_stuttering": "What is stuttering?",
+        "how_speech_works": "How speech works",
+        "therapy_process": "The therapy process",
+        "therapeutic_objectives": "Therapeutic objectives",
+        "avoidance_vs_struggle": "Avoidance vs. struggle"
       }
     },
     "exercise_parameter_hold_target": "Hold target · {{count}}s"

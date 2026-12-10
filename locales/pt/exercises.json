@@ -1254,6 +1254,14 @@
         "very_long": "Muito longa",
         "medium": "Média",
         "short": "Curta"
+      },
+      "quiz_topic": "Tema",
+      "quiz_set": {
+        "what_is_stuttering": "O que é a gaguez?",
+        "how_speech_works": "Como funciona a fala",
+        "therapy_process": "O processo terapêutico",
+        "therapeutic_objectives": "Objetivos terapêuticos",
+        "avoidance_vs_struggle": "Evitamento vs. luta"
       }
     },
     "exercise_parameter_hold_target": "Objetivo de retenção · {{count}}s"
