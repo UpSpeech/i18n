@@ -766,7 +766,7 @@
     "connection_failed": "Error al conectar al servicio de chat.",
     "max_retries_reached": "No se pudo conectar después de varios intentos. Por favor actualiza la página.",
     "tip": "💡 Consejo: Pregunta sobre tipos de tartamudez, estrategias de afrontamiento o personas famosas que tartamudean",
-    "sidebar_field_label": "Pregúntame lo que quieras",
+    "sidebar_field_label": "Pregúntame algo",
     "context_chip_remove": "Preguntar sin {{name}} en el contexto",
     "suggest_step_how": "¿Cómo practico este paso?",
     "suggest_stuck": "¿Y si me bloqueo en la primera palabra?"
