@@ -247,6 +247,7 @@
       "close_item": "Fechar {{title}}",
       "wait_days_zero": "{{count}} dias",
       "wait_hours_zero": "{{count}} horas",
+      "wait_minutes_zero": "{{count}} minutos",
       "show_older_zero": "Mostrar {{count}} mais antigos"
     },
     "roles": {
