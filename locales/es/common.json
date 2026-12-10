@@ -1516,6 +1516,8 @@
     "review_practice_count": "Revisa tu práctica ({{count}})",
     "no_video_description_preview": "Aún no se ha asignado ningún vídeo a este ejercicio.",
     "preview_back_to_learning_path": "Volver a la ruta",
+    "preview_add_pictures": "Añadir imágenes",
+    "preview_no_pictures": "Este juego aún no tiene imágenes, así que muestra una pantalla vacía.",
     "preview_banner": "Modo de vista previa. Las interacciones son solo locales, nada se guardará.",
     "preview_done_title": "Fin del paso",
     "preview_finish": "Terminar vista previa",

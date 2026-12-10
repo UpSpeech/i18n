@@ -1516,6 +1516,8 @@
     "review_practice_count": "Review your practice ({{count}})",
     "no_video_description_preview": "No video has been assigned to this exercise yet.",
     "preview_back_to_learning_path": "Back to learning path",
+    "preview_add_pictures": "Add pictures",
+    "preview_no_pictures": "This game has no pictures yet, so it shows an empty screen.",
     "preview_banner": "Preview mode. Interactions are local only, nothing will be saved.",
     "preview_done_title": "End of the step",
     "preview_finish": "Finish preview",
