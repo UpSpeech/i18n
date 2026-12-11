@@ -1266,7 +1266,7 @@
       "video_recordings_of": "Gravações {{name, de}}",
       "video_recordings_empty": "Ainda não há gravações de vídeo.",
       "video_patient_records": "O paciente grava um ao praticar",
-      "video_limit": "Podes escolher até {{max}} vídeos.",
+      "video_done": "Usar estes vídeos",
       "video_load_error": "Não foi possível carregar os vídeos.",
       "quiz_topic": "Tema",
       "quiz_set": {

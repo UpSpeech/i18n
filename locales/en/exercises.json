@@ -1243,8 +1243,8 @@
       "video_recordings_of": "{{name}}'s recordings",
       "video_recordings_empty": "No video recordings yet.",
       "video_patient_records": "Patient records one when practising",
-      "video_limit": "You can choose up to {{max}} videos.",
-      "video_load_error": "Could not load the videos.",
+      "video_done": "Use these videos",
+      "video_load_error": "The videos could not be loaded.",
       "quiz_topic": "Topic",
       "quiz_set": {
         "what_is_stuttering": "What is stuttering?",
