@@ -1,14 +1,14 @@
 {
   "page_title": "Acessos especiais",
-  "page_subtitle": "Conceder permissões adicionais a terapeutas individuais para além do perfil padrão.",
+  "page_subtitle": "Dar acesso extra a terapeutas específicos, além das permissões do perfil.",
   "permissions": {
     "control_room_access": {
       "title": "Acesso à revisão de gravações",
-      "description": "Aceder ao painel de Revisão de Gravações para rever gravações de pacientes em toda a organização."
+      "description": "Rever gravações de pacientes em toda a organização."
     }
   },
   "granted_users": {
-    "empty": "Nenhum terapeuta tem esta permissão atribuída.",
+    "empty": "Nenhum terapeuta tem este acesso ainda.",
     "granted_by": "Concedido {{name, por}}",
     "therapist_singular": "terapeuta",
     "therapist_plural": "terapeutas"
@@ -23,11 +23,11 @@
   },
   "select_therapist": "Selecionar um terapeuta...",
   "select_therapist_label": "Terapeuta",
-  "no_therapists_available": "Todos os terapeutas já têm esta permissão.",
+  "no_therapists_available": "Todos os terapeutas já têm este acesso.",
   "success": {
     "granted": "Acesso concedido.",
     "revoked": "Acesso revogado."
   },
-  "confirm_revoke": "Tens a certeza que desejas revogar o acesso {{name, de}}? Deixará de poder utilizar esta funcionalidade.",
-  "inherent_access_note": "Administradores e proprietários têm sempre este acesso. Usa esta secção para concedê-lo a terapeutas específicos."
+  "confirm_revoke": "Revogar o acesso {{name, de}}? Deixará de poder usar esta funcionalidade.",
+  "inherent_access_note": "Administradores e proprietários já têm este acesso. Concede-o aqui a terapeutas específicos."
 }

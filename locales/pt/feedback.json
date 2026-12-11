@@ -1,6 +1,6 @@
 {
   "page_title": "Gestão de feedback",
-  "page_description": "Gerir todos os envios de feedback na plataforma",
+  "page_description": "Todo o feedback enviado na UpSpeech",
   "navigation": {
     "general_feedback": "Feedback geral",
     "general_feedback_short": "Geral",
@@ -10,7 +10,7 @@
     "annotations_short": "Notas"
   },
   "categories": {
-    "bug": "Bug",
+    "bug": "Erro",
     "feature_request": "Pedido de funcionalidade",
     "improvement": "Melhoria",
     "other": "Outro"
@@ -49,7 +49,7 @@
   "successMessage": "Recebemos o teu feedback. Vamos revê-lo em breve.",
   "feedbackId": "ID do feedback",
   "sendFeedback": "Enviar feedback",
-  "submitError": "Falha ao enviar feedback. Tenta novamente.",
+  "submitError": "O teu feedback não foi enviado. Tenta novamente.",
   "image": {
     "label": "Captura de ecrã (opcional)",
     "helper": "Anexa uma captura de ecrã para nos mostrares o que queres dizer (PNG, JPEG ou WebP, até 5 MB).",
@@ -58,16 +58,16 @@
     "previewAlt": "Captura de ecrã anexada",
     "invalidType": "Escolhe uma imagem PNG, JPEG ou WebP.",
     "tooLarge": "A imagem tem de ter menos de 5 MB.",
-    "uploadError": "Não foi possível carregar a imagem. Tenta novamente."
+    "uploadError": "A imagem não carregou. Tenta novamente."
   },
   "placeholders": {
     "bug": "O que correu mal?",
     "feature": "O que gostarias de ver?",
     "improvement": "O que poderia ser melhor?",
-    "other": "O que estás a pensar?"
+    "other": "O que nos queres dizer?"
   },
   "categoryDescriptions": {
-    "bug": "Reportar um problema ou erro",
+    "bug": "Comunicar um problema ou erro",
     "feature_request": "Sugerir uma nova funcionalidade",
     "improvement": "Sugerir uma melhoria",
     "other": "Feedback geral"
@@ -79,7 +79,7 @@
   "notHelpful": "Não útil",
   "submittedBy": "Enviado por",
   "thankYouHelpful": "Obrigado pelo teu feedback!",
-  "thankYouImprove": "Obrigado por nos ajudar a melhorar!",
+  "thankYouImprove": "Obrigado por nos ajudares a melhorar!",
   "view_full": "Ver completo",
   "voteChanged": "Voto alterado",
   "wasReportHelpful": "Este relatório foi útil?",
@@ -98,9 +98,9 @@
     "feedback": "A carregar feedback..."
   },
   "errors": {
-    "update_failed": "Falha ao atualizar feedback",
-    "delete_annotation_failed": "Falha ao eliminar anotação",
-    "load_failed": "Falha ao carregar feedback"
+    "update_failed": "Não foi possível atualizar o feedback.",
+    "delete_annotation_failed": "Não foi possível eliminar a anotação.",
+    "load_failed": "O feedback não carregou."
   },
   "filters_title": "Filtros",
   "clear_all": "Limpar tudo",
@@ -115,7 +115,7 @@
   "all_tenants": "Todas as organizações",
   "metrics": {
     "overview_title": "Visão geral do feedback de relatórios",
-    "no_feedback": "Ainda sem feedback recebido",
+    "no_feedback": "Ainda sem feedback",
     "helpful": "Útil",
     "not_helpful": "Não útil",
     "total_votes": "Total de votos",
@@ -129,7 +129,7 @@
     "showing_reports_with_feedback_one": "A mostrar {{count}} relatório com feedback",
     "showing_reports_with_feedback_zero": "A mostrar {{count}} relatórios com feedback",
     "loading_report_feedback": "A carregar feedback de relatórios...",
-    "failed_load_message": "Falha ao carregar feedback de relatórios. Tenta novamente.",
+    "failed_load_message": "O feedback dos relatórios não carregou. Tenta novamente.",
     "try_again": "Tentar novamente",
     "search_placeholder": "Pesquisar por título de relatório ou comentário...",
     "filter_report_label": "Relatório",
@@ -139,9 +139,9 @@
     "grouped_by_report": "Agrupado por relatório",
     "flat_list": "Lista simples",
     "no_report_feedback_yet": "Ainda sem feedback de relatórios",
-    "feedback_will_appear": "O feedback aparecerá aqui assim que os utilizadores começarem a avaliar os relatórios",
+    "feedback_will_appear": "O feedback aparece aqui quando os utilizadores avaliarem os relatórios.",
     "no_feedback_found": "Nenhum feedback encontrado",
-    "try_adjusting_filters": "Tenta ajustar os teus filtros",
+    "try_adjusting_filters": "Tenta alterar os filtros",
     "clear_filters": "Limpar filtros",
     "client_label": "Paciente:",
     "total_votes_label": "Total de votos",
@@ -155,8 +155,8 @@
   "search_feedback_placeholder": "Pesquisar feedback por título ou descrição...",
   "try_again": "Tentar novamente",
   "no_feedback_found": "Nenhum feedback encontrado",
-  "try_adjusting_filters": "Tenta ajustar os teus filtros",
-  "no_feedback_submitted": "Ainda não foi submetido nenhum feedback",
+  "try_adjusting_filters": "Tenta alterar os filtros",
+  "no_feedback_submitted": "Ainda não há feedback",
   "previous": "← Anterior",
   "next": "Seguinte →",
   "entity_annotation": "Anotação",
@@ -196,7 +196,7 @@
     "thread_load_failed": "Esta conversa não carregou.",
     "send_failed": "A tua resposta não foi enviada. Tenta outra vez.",
     "status_saved": "Guardado",
-    "replies_off": "As respostas estão desligadas nesta clínica.",
+    "replies_off": "As respostas estão desativadas nesta clínica.",
     "screenshot": "Captura de ecrã",
     "sender_status": {
       "new": "Recebido",
@@ -215,7 +215,7 @@
     "inbox": {
       "counts": "{{open}} abertos, {{waiting}} à espera de resposta",
       "needs_reply": "Precisa de resposta",
-      "waiting": "À espera deles",
+      "waiting": "À espera do utilizador",
       "closed": "Fechados",
       "sort": "Ordenar",
       "longest_wait": "Maior espera primeiro",

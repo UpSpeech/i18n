@@ -13,13 +13,13 @@
   },
   "monologue": {
     "title": "Free speaking",
-    "instruction": "Tell us what you're interested in and we'll suggest topics for you to talk about freely. There are no right or wrong answers.",
+    "instruction": "Tell us what you enjoy talking about and we'll suggest a few topics.",
     "interest_label": "What would you like to talk about?",
     "interest_placeholder": "e.g., cooking, travel, sports...",
     "suggest": "Suggest topics",
     "or_pick": "or pick one:",
     "pick_topic": "Here are some ideas. Pick one, or just speak freely:",
-    "loading_topics": "Finding topic suggestions...",
+    "loading_topics": "Finding topics...",
     "topics_error": "Couldn't load topics. Try again.",
     "quick_cooking": "Cooking",
     "quick_travel": "Travel",
@@ -30,7 +30,7 @@
     "quick_pets": "Pets"
   },
   "recording": {
-    "duration_hint": "Your recording should be between 2 and 3 minutes long.",
+    "duration_hint": "Aim for 2 to 3 minutes.",
     "idle_hint": "Your camera preview will appear here",
     "start": "Start recording",
     "stop": "Stop recording",
@@ -39,32 +39,32 @@
     "submit": "Send recording",
     "uploading": "Sending...",
     "upload_error": "The recording didn't send. Check your connection and try again.",
-    "too_short": "This recording is shorter than 2 minutes. We recommend 2–3 minutes for the best results.",
-    "confirm_short_title": "Recording is short",
-    "confirm_short_body": "Your recording is shorter than the recommended 2 minutes. Would you like to submit it anyway, or keep recording?",
-    "confirm_short_submit": "Submit anyway",
+    "too_short": "This recording is under 2 minutes. Aim for 2 to 3 minutes.",
+    "confirm_short_title": "Short recording",
+    "confirm_short_body": "This recording is under 2 minutes. Send it anyway, or keep recording?",
+    "confirm_short_submit": "Send anyway",
     "confirm_short_cancel": "Keep recording",
     "min_reached": "You've passed the 2-minute mark. You can stop whenever you're ready.",
     "min_remaining": "Keep going. {{time}} until the 2-minute mark"
   },
   "thank_you": {
     "title": "Thank you, {{name}}!",
-    "message": "We've received both of your recordings. Your therapist will review them and get back to you soon.",
-    "message_named": "We've received both of your recordings. {{therapist}} will review them and get back to you soon.",
-    "stay_message": "You can close this page now. We'll let you know when your full platform access is ready.",
+    "message": "We've got both recordings. Your therapist will review them and be in touch soon.",
+    "message_named": "We've got both recordings. {{therapist}} will review them and be in touch soon.",
+    "stay_message": "You can close this page. We'll let you know when your access is ready.",
     "logout": "Log out",
     "go_to_app": "Go to the app"
   },
   "control_group": {
     "title": "You're enrolled, {{name}}",
-    "message": "We've received your recordings. Thank you for participating in this study! Your therapist will be in touch about your practice plan.",
-    "message_named": "We've received your recordings. Thank you for participating in this study! {{therapist}} will be in touch about your practice plan.",
-    "practice_hint": "There's nothing else you need to do here for now. We'll reach out when the study period is complete.",
+    "message": "We've got your recordings. Thanks for taking part in this study. Your therapist will be in touch about your practice plan.",
+    "message_named": "We've got your recordings. Thanks for taking part in this study. {{therapist}} will be in touch about your practice plan.",
+    "practice_hint": "Nothing else to do for now. We'll be in touch when the study ends.",
     "contact_hint": "Questions? Reach out to your therapist directly.",
     "contact_hint_named": "Questions? Reach out to {{therapist}} directly."
   },
   "errors": {
-    "load_failed": "Something went wrong loading the assessment. Please refresh the page.",
-    "submit_failed": "Couldn't save your progress. Please try again."
+    "load_failed": "The assessment didn't load. Refresh the page.",
+    "submit_failed": "Couldn't save your progress. Try again."
   }
 }

@@ -19,11 +19,11 @@
   },
   "title": "Mis pacientes",
   "title_all": "Pacientes",
-  "subtitle": "Gestiona tus pacientes asignados y rastrea su progreso",
+  "subtitle": "Tus pacientes y su progreso",
   "invite_patient": "Invitar paciente",
   "add_patient": "Crear cuenta",
   "add_new_patient": "Crear cuenta de paciente",
-  "add_new_patient_description": "Tu paciente usará estas credenciales para iniciar sesión.",
+  "add_new_patient_description": "Tu paciente usará estos datos para iniciar sesión.",
   "edit_patient": "Editar paciente",
   "update_patient": "Actualizar paciente",
   "delete_patient": "Eliminar paciente",
@@ -38,10 +38,10 @@
     "email": "Correo electrónico",
     "assignment": "Asignación",
     "activity": "Actividad",
-    "consistency": "Consistencia",
+    "consistency": "Constancia",
     "activity_window": "(últimos 7 días)",
     "consistency_window": "(últimos 30 días)",
-    "activity_help": "Cuántos días practicó el paciente en los últimos 7 días. Mide la actividad reciente.",
+    "activity_help": "Días que practicó el paciente en los últimos 7 días.",
     "consistency_help": "Con qué regularidad practicó el paciente durante los últimos 30 días. El tiempo desde su última sesión baja la puntuación.",
     "activity_days": "{{days}}/7 días",
     "learning_path": "Ruta",
@@ -76,7 +76,7 @@
   },
   "empty_state": {
     "title": "Aún no hay pacientes",
-    "description": "Comienza agregando tu primer paciente",
+    "description": "Añade a tu primer paciente para empezar.",
     "what_appears": "Cada paciente que añadas tendrá una página con sus grabaciones, su progreso y tus notas."
   },
   "filters": {
@@ -105,18 +105,18 @@
     "confirm_password": "Confirmar contraseña",
     "in_pilot": "Incluir en el programa piloto",
     "title": "Crear cuenta de paciente",
-    "description": "Tu paciente usará estas credenciales para iniciar sesión.",
+    "description": "Tu paciente usará estos datos para iniciar sesión.",
     "password_hint": "Al menos 8 caracteres con letras y números",
-    "first_name_required": "El nombre es requerido",
-    "last_name_required": "El apellido es requerido",
-    "email_required": "El email es requerido",
-    "password_required": "La contraseña es requerida",
+    "first_name_required": "El nombre es obligatorio",
+    "last_name_required": "El apellido es obligatorio",
+    "email_required": "El email es obligatorio",
+    "password_required": "La contraseña es obligatoria",
     "password_min_length": "La contraseña debe tener al menos 8 caracteres",
     "password_strength": "La contraseña debe contener al menos una letra y un número",
     "passwords_must_match": "Las contraseñas deben coincidir",
     "submit": "Crear cuenta",
     "success": "¡Cuenta de paciente creada!",
-    "failed": "Error al crear el paciente. Inténtalo de nuevo."
+    "failed": "No se pudo crear el paciente. Inténtalo de nuevo."
   },
   "invite_modal": {
     "title": "Invitar paciente",
@@ -129,16 +129,16 @@
     "revoke": "Revocar",
     "close": "Cerrar"
   },
-  "delete_confirmation": "¿Seguro que quieres eliminar a {{name}}? Esta acción no se puede deshacer.",
+  "delete_confirmation": "¿Eliminar a {{name}}? Esto no se puede deshacer.",
   "invitation_sent": "Invitación",
   "activity": "Actividad",
-  "consistency": "Consistencia",
+  "consistency": "Constancia",
   "joined": "Se unió",
   "entity_invitation": "Invitación",
   "entity_invite_link": "Enlace de invitación",
   "entity_patient": "Paciente",
   "errors": {
-    "revoke_failed": "Error al revocar la invitación. Por favor, inténtalo de nuevo."
+    "revoke_failed": "No se pudo revocar la invitación. Inténtalo de nuevo."
   },
   "quick_review": {
     "button_label": "Revisar práctica pendiente ({{count}})",
@@ -169,7 +169,7 @@
     "empty_state_description": "No hay prácticas pendientes por revisar.",
     "exercise_type_label": "Tipo",
     "submitted_at_label": "Enviado",
-    "content_load_error": "No se pudo cargar el contenido de la práctica.",
+    "content_load_error": "No se pudo cargar esta práctica.",
     "content_recording": "Grabación",
     "content_transcript": "Transcripción",
     "view_full_scenario": "Ver conversación completa",
@@ -236,7 +236,7 @@
       "journal": "Diario",
       "self_disclosure": "Autodivulgación",
       "observation": "Observación",
-      "technique_rating": "Valoración de Técnica",
+      "technique_rating": "Valoración de técnica",
       "technique_practice": "Descripción de imágenes",
       "mini_game": "Minijuego",
       "first_recording": "Primera grabación",
@@ -268,11 +268,11 @@
     "subtitle": "Feedback que tu terapeuta dejó en tus prácticas recientes.",
     "subtitle_named": "Feedback que {{therapist}} dejó en tus prácticas recientes.",
     "empty_title": "El feedback llega después de una práctica",
-    "empty_description": "Tu terapeuta deja notas después de ver una práctica.",
-    "empty_description_named": "{{therapist}} deja notas después de ver una práctica.",
-    "empty_action": "Ir a tu recorrido",
+    "empty_description": "Tu terapeuta deja notas después de revisar una práctica.",
+    "empty_description_named": "{{therapist}} deja notas después de revisar una práctica.",
+    "empty_action": "Ir a tu ruta",
     "error_title": "No se pudo cargar el feedback",
-    "load_error": "Algo salió mal. Intenta recargar la página.",
+    "load_error": "Recarga la página para intentarlo de nuevo.",
     "view_step": "Ver paso",
     "message_from": "Mensaje de {{name}}",
     "first_recording": "Tu primera grabación",
@@ -280,7 +280,7 @@
     "page_title_caregiver": "Feedback sobre la práctica de {{child}}",
     "subtitle_caregiver": "Notas que el terapeuta de {{child}} dejó en las prácticas recientes.",
     "empty_title_caregiver": "El feedback llega después de que {{child}} practique",
-    "empty_description_caregiver": "El terapeuta de {{child}} deja notas después de ver una práctica.",
+    "empty_description_caregiver": "El terapeuta de {{child}} deja notas después de revisar una práctica.",
     "empty_action_caregiver": "Ir al plan"
   },
   "scenarioSettings": {
@@ -322,7 +322,7 @@
     "empty_description": "Las evaluaciones de habla aparecerán aquí cuando este paciente complete una.",
     "title": "Evaluaciones del habla",
     "empty": "No se encontraron evaluaciones",
-    "empty_hint": "Las evaluaciones del habla aparecerán aquí cuando este paciente registre una.",
+    "empty_hint": "Las evaluaciones del habla aparecerán aquí cuando este paciente grabe una.",
     "view": "Ver evaluaciones"
   },
   "add_wizard": {
@@ -372,7 +372,7 @@
     "child_saved": "El perfil de {{name}} está guardado. Revisa los datos del cuidador y continúa para enviar la invitación.",
     "summary_invite_sent_to": "Invitación enviada a",
     "language_label": "Idioma de la invitación y la app",
-    "linked_heading": "{{name}} ha sido añadido",
+    "linked_heading": "{{name}} ya está en la cuenta",
     "linked_body": "{{email}} ya tiene una cuenta de UpSpeech. {{name}} ya aparece en ella y le hemos enviado un correo para avisarle.",
     "summary_linked_to": "Añadido a",
     "button": "Añadir paciente",
@@ -403,7 +403,7 @@
       "remind": "Enviar un recordatorio",
       "remind_named": "Recordar a {{name}}",
       "title": "La entrevista aún no se ha completado",
-      "body": "Cuando se complete, las respuestas llegan aquí como un resumen previo a la consulta. Lo verás antes de entrar en la sala."
+      "body": "Cuando se complete, las respuestas aparecen aquí como un resumen previo a la sesión."
     },
     "badge": {
       "self_completed": "Completado por el paciente",
@@ -435,8 +435,8 @@
       "done_body": "Gracias. Tu terapeuta lee esto antes de la próxima sesión.",
       "done_body_named": "Gracias. {{therapist}} lee esto antes de la próxima sesión.",
       "filing": "Guardando tus respuestas",
-      "file_failed": "Tus respuestas no llegaron. Habla con tu terapeuta y no cierres esta pestaña: lo que dijiste sigue aquí.",
-      "file_failed_named": "Tus respuestas no llegaron. Habla con {{therapist}} y no cierres esta pestaña: lo que dijiste sigue aquí.",
+      "file_failed": "Tus respuestas no se enviaron. Habla con tu terapeuta y mantén esta pestaña abierta. Tus respuestas siguen aquí.",
+      "file_failed_named": "Tus respuestas no se enviaron. Habla con {{therapist}} y mantén esta pestaña abierta. Tus respuestas siguen aquí.",
       "resume_failed": "No pudimos retomar tu entrevista. Inténtalo de nuevo en un momento.",
       "resume_retry": "Intentar de nuevo",
       "send_failed": "Eso no se envió. Inténtalo de nuevo en un momento.",
@@ -471,14 +471,14 @@
       "shapes_plan": "Ayuda a diseñar el plan",
       "intake_interview_done_body": "Gracias. Tu terapeuta lee esto antes de la próxima sesión.",
       "file_failed_title": "Aún no se ha guardado",
-      "intake_interview_file_failed": "No pudimos guardar tus respuestas. Siguen aquí, así que puedes intentarlo de nuevo.",
+      "intake_interview_file_failed": "No pudimos guardar tus respuestas. Siguen aquí. Inténtalo de nuevo.",
       "invited_by_therapist_named": "Definido por {{therapist}}"
     },
     "title": "Entrevista",
     "view": "Ver entrevista",
     "mobile": {
       "required_title": "Antes, unas preguntas",
-      "required_body": "La clínica pide una entrevista corta antes de la primera sesión. Se hace en el navegador, y esta app sigue donde lo dejaste en cuanto quede archivada.",
+      "required_body": "La clínica pide una entrevista corta antes de la primera sesión. Se abre en el navegador y la app sigue donde lo dejaste en cuanto termines.",
       "required_open": "Abrir la entrevista",
       "required_done": "Ya la he terminado"
     }
@@ -489,7 +489,7 @@
     "linked": "Vinculado",
     "unlink": "Desvincular",
     "unlink_title": "¿Desvincular a {{caregiver}} de {{child}}?",
-    "unlink_body": "{{caregiver}} dejará de ver la práctica de {{child}} y ya no podrá dirigirla. No se borra nada y puedes enviar una nueva solicitud más tarde.",
+    "unlink_body": "{{caregiver}} dejará de ver y guiar la práctica de {{child}}. Puedes enviar una nueva solicitud más tarde.",
     "unlink_confirm": "Desvincular",
     "unlink_error": "No pudimos desvincular. Inténtalo de nuevo."
   },
@@ -616,7 +616,7 @@
     "empty": "¿Empezamos?",
     "empty_he": "¿Listo para empezar?",
     "empty_she": "¿Lista para empezar?",
-    "empty_description": "Añade tu primer paciente para empezar.",
+    "empty_description": "Añade a tu primer paciente para empezar.",
     "empty_what": "Cada paciente que añadas tendrá una página con sus grabaciones, su progreso y tus notas.",
     "no_results": "No se encontraron pacientes",
     "no_results_description": "Nada coincide con \"{{query}}\". Prueba otro nombre o borra la búsqueda.",

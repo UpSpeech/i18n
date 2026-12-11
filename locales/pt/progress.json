@@ -1,6 +1,6 @@
 {
   "patient_progress": "Progresso do paciente",
-  "view_patient_metrics": "Visualizar métricas e tendências do paciente",
+  "view_patient_metrics": "Métricas e tendências do paciente",
   "time_range": {
     "label": "Intervalo de tempo",
     "7_days": "Últimos 7 dias",
@@ -11,13 +11,13 @@
     "all_time": "Todo o período"
   },
   "error": {
-    "message": "Não conseguimos carregar o progresso do paciente. Por favor, tenta novamente."
+    "message": "Não conseguimos carregar o progresso do paciente. Tenta outra vez."
   },
   "learning_path": {
     "title": "Progresso do percurso de aprendizagem",
     "view_details": "Ver detalhes",
     "no_path_title": "Ainda não há percurso de aprendizagem",
-    "no_path_description": "Este paciente ainda não tem percurso. Começa um de raiz, com um modelo ou com uma sugestão.",
+    "no_path_description": "Começa um de raiz, com um modelo ou com uma sugestão.",
     "no_path_body": "Escolhe os passos que vai praticar entre sessões.",
     "no_path_action_named": "Dá um percurso de aprendizagem {{name, a}}",
     "no_path_action_unnamed": "Dá um percurso de aprendizagem a este paciente",
@@ -74,7 +74,7 @@
     },
     "streak_caption": {
       "none": "Pratica hoje para começar a tua sequência",
-      "building": "Continua a aparecer, vai somando",
+      "building": "Continua assim, cada prática conta",
       "strong": "Já fizeste disto um hábito"
     },
     "milestones_title": "Etapas",

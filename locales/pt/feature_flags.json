@@ -1,9 +1,9 @@
 {
   "page_title": "Gestão de funcionalidades",
-  "page_description": "Gerir funcionalidades em todas as organizações (Apenas proprietário)",
+  "page_description": "Ativa ou desativa funcionalidades por organização ou globalmente. Apenas proprietários.",
   "intro": {
     "title": "Como funcionam as funcionalidades",
-    "description_html": "Cada funcionalidade resolve-se para um de três valores numa organização: uma <strong>substituição global</strong> (força um valor em todas as organizações), uma <strong>substituição por organização</strong> (valor personalizado apenas para esta organização), ou o <strong>valor predefinido</strong> definido no código.",
+    "description_html": "Cada funcionalidade usa um de três níveis: uma <strong>substituição global</strong> para todas as organizações, uma <strong>substituição por organização</strong> só para esta, ou o <strong>valor predefinido</strong> no código.",
     "precedence": "Precedência: substituição global > substituição por organização > predefinido.",
     "dismiss": "Entendido",
     "show_help": "Como funcionam as funcionalidades"
@@ -18,7 +18,7 @@
   "tenants": {
     "title": "Organizações",
     "total": "{{count}} total",
-    "select_prompt": "Seleciona uma organização para ver e gerir funcionalidades",
+    "select_prompt": "Seleciona uma organização para gerir as suas funcionalidades.",
     "system_subtitle": "Substituições globais",
     "search_placeholder": "Pesquisar organizações",
     "no_results": "Nenhuma organização corresponde a \"{{query}}\"",
@@ -35,16 +35,16 @@
     "enabled": "Ativado",
     "disabled": "Desativado",
     "override": "Substituição",
-    "default": "Padrão",
+    "default": "Predefinido",
     "key_label": "Chave:",
     "toggle_on": "ON",
     "toggle_off": "OFF",
-    "click_to_enable": "Clica para ativar",
-    "click_to_disable": "Clica para desativar",
+    "click_to_enable": "Ativar",
+    "click_to_disable": "Desativar",
     "global_override_badge": "Substituição global",
     "copy_key": "Copiar chave",
     "copied": "Copiado",
-    "select_tenant": "Selecionar clínica",
+    "select_tenant": "Selecionar organização",
     "admin_flags_enabled": "Ativada",
     "admin_flags_disabled": "Desativada",
     "enable_all": "Ativar todas",
@@ -53,28 +53,28 @@
     "toggled": "Funcionalidade atualizada",
     "section": "Funcionalidades",
     "empty": "Sem funcionalidades",
-    "empty_hint": "Não há funcionalidades para configurar nesta clínica."
+    "empty_hint": "Sem funcionalidades para esta organização."
   },
   "system_tenant": {
     "title": "Funcionalidades globais",
-    "description": "Estás a visualizar a organização do sistema. Usa os controlos abaixo para definir substituições globais que afetam <strong>todas as organizações</strong> de uma só vez."
+    "description": "As substituições globais definidas aqui aplicam-se a <strong>todas as organizações</strong>."
   },
   "global_override": {
     "title": "Substituição global (afeta todas as organizações)",
-    "no_override": "Sem substituição global - a usar definições por organização",
-    "enabled_all": "ATIVADO globalmente para todas as organizações",
-    "disabled_all": "DESATIVADO globalmente para todas as organizações",
+    "no_override": "Sem substituição global. A usar definições por organização.",
+    "enabled_all": "Ativado globalmente para todas as organizações",
+    "disabled_all": "Desativado globalmente para todas as organizações",
     "button_enable_all": "Ativar todas",
     "button_disable_all": "Desativar todas",
     "button_clear": "Limpar substituição",
-    "button_enable_all_title": "Forçar ativado para todas as organizações",
-    "button_disable_all_title": "Forçar desativado para todas as organizações",
-    "button_clear_title": "Limpar substituição global - usar definições por organização",
-    "cannot_change_warning": "Esta funcionalidade tem uma substituição global - não pode ser alterada por organização"
+    "button_enable_all_title": "Ativar para todas as organizações",
+    "button_disable_all_title": "Desativar para todas as organizações",
+    "button_clear_title": "Limpar substituição global e usar definições por organização",
+    "cannot_change_warning": "Definida por substituição global. Não pode ser alterada por organização."
   },
   "warning": {
     "global_override_active": "Substituição global ativa",
-    "global_override_description": "Esta funcionalidade está <strong>globalmente {{status}}</strong> para todas as organizações. As definições específicas da organização são ignoradas. Vai para a organização <strong>Sistema (Proprietários da Plataforma)</strong> para alterar a substituição global."
+    "global_override_description": "Esta funcionalidade está <strong>globalmente {{status}}</strong> para todas as organizações. As definições da organização são ignoradas. Altera-a em <strong>Sistema (Proprietários da Plataforma)</strong>."
   },
   "success": {
     "flag_enabled": "Funcionalidade \"{{key}}\" ativada",

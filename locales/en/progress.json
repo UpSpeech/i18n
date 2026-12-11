@@ -9,15 +9,15 @@
     "all_time": "All time"
   },
   "error": {
-    "message": "We could not load the patient's progress. Please try again."
+    "message": "Couldn't load the patient's progress. Try again."
   },
   "patient_progress": "Patient progress",
-  "view_patient_metrics": "View patient metrics and trends",
+  "view_patient_metrics": "Patient metrics and trends",
   "learning_path": {
     "title": "Learning path progress",
     "view_details": "View details",
     "no_path_title": "No learning path yet",
-    "no_path_description": "This patient has no path yet. Start one from scratch, from a template or from a suggestion.",
+    "no_path_description": "Start one from scratch, a template or a suggestion.",
     "no_path_body": "Choose the steps they practise between sessions.",
     "no_path_action_named": "Give {{name}} a learning path",
     "no_path_action_unnamed": "Give this patient a learning path",
@@ -34,7 +34,7 @@
       "observation": "Observation"
     },
     "finished_named": "{{name}} finished the learning path",
-    "load_failed": "We could not load {{name}}'s learning path. Please try again.",
+    "load_failed": "Couldn't load {{name}}'s learning path. Try again.",
     "no_open_step": "No step is open right now"
   },
   "back_to_patients": "Back to patients",

@@ -12,8 +12,8 @@
       "starter_postponement": "Iniciador/Adiamento",
       "technique": "Técnica"
     },
-    "video_required": "Gravação de vídeo necessária para comportamentos de fuga",
-    "escape_requires_video": "Nota: Comportamentos de fuga requerem gravações de vídeo",
+    "video_required": "Os comportamentos de fuga precisam de gravação de vídeo",
+    "escape_requires_video": "Os comportamentos de fuga só podem ser marcados em gravações de vídeo.",
     "cluster_count": "{{count}} grupos",
     "cluster_count_one": "{{count}} grupo",
     "cluster_count_zero": "{{count}} grupos",
@@ -41,17 +41,17 @@
   },
   "assign_exercise": "Atribuir exercício",
   "my_exercises": {
-    "subtitle": "Pratica exercícios atribuídos pelo teu terapeuta",
-    "subtitle_named": "Pratica exercícios atribuídos {{therapist, por}}",
+    "subtitle": "Exercícios atribuídos pelo teu terapeuta",
+    "subtitle_named": "Exercícios atribuídos {{therapist, por}}",
     "subtitle_therapist": "Acompanha os exercícios que atribuíste aos teus pacientes",
-    "subtitle_admin": "Monitoriza todas as atribuições de exercícios na tua organização",
+    "subtitle_admin": "Vê todas as atribuições de exercícios na tua organização",
     "no_exercises": "Ainda sem exercícios atribuídos",
-    "no_active_exercises": "Não tens exercícios ativos. Volta mais tarde.",
-    "no_active_exercises_therapist": "Nenhuma atribuição encontrada. Atribui exercícios na Biblioteca de exercícios.",
-    "no_active_exercises_admin": "Nenhum exercício atribuído encontrado na tua organização.",
+    "no_active_exercises": "Não tens exercícios ativos agora. Volta mais tarde.",
+    "no_active_exercises_therapist": "Ainda sem exercícios atribuídos. Escolhe um na Biblioteca de exercícios.",
+    "no_active_exercises_admin": "Ainda não há exercícios atribuídos na tua organização.",
     "no_completed_exercises": "Ainda não há exercícios concluídos.",
-    "no_completed_exercises_therapist": "Nenhum exercício concluído encontrado para os teus pacientes.",
-    "try_different_filter": "Tenta alterar o filtro para ver mais exercícios.",
+    "no_completed_exercises_therapist": "Os teus pacientes ainda não concluíram nenhum exercício.",
+    "try_different_filter": "Experimenta outro filtro para veres mais exercícios.",
     "statistics": {
       "total_assigned": "Total atribuídos",
       "completed": "Concluídos",
@@ -62,20 +62,20 @@
     },
     "filters": {
       "active": "Ativos",
-      "completed": "Concluído",
+      "completed": "Concluídos",
       "future": "Futuros",
       "all": "Todos",
       "all_tenants": "Todas as organizações"
     },
     "labels": {
-      "deadline": "Prazo final",
+      "deadline": "Prazo",
       "difficulty": "Dificuldade:",
       "progress": "Progresso",
       "assignment_instructions": "Instruções da tarefa",
       "description": "Descrição",
       "instructions": "Instruções",
-      "your_notes": "Tuas notas (opcional)",
-      "your_notes_placeholder": "Adiciona os teus pensamentos, progresso ou questões...",
+      "your_notes": "As tuas notas (opcional)",
+      "your_notes_placeholder": "Escreve os teus pensamentos, progressos ou dúvidas...",
       "patient_notes": "Notas do paciente",
       "patient_notes_placeholder": "Sem notas do paciente",
       "advice_from_therapist": "Conselho do teu terapeuta",
@@ -90,8 +90,8 @@
       "start": "Iniciar",
       "details": "Detalhes",
       "close": "Fechar",
-      "learn_more": "Sabe mais sobre esta técnica",
-      "learn_more_short": "Sabe mais"
+      "learn_more": "Saber mais sobre esta técnica",
+      "learn_more_short": "Saber mais"
     },
     "completions": "Conclusões",
     "daily_stats": {
@@ -134,7 +134,7 @@
       "annotate": "Anotar",
       "view_details": "Ver detalhes",
       "hide_details": "Ocultar detalhes",
-      "scheduled": "Agendado para conclusão",
+      "scheduled": "Agendado",
       "video": "Vídeo",
       "audio": "Áudio",
       "disfluency": "disfluência",
@@ -145,11 +145,11 @@
       "completed": "concluído",
       "target_reached_message": "Meta atingida",
       "overdue": "Atrasado",
-      "overdue_encouragement": "O prazo passou. Ainda podes concluir os exercícios restantes.",
-      "overdue_encouragement_named": "O prazo passou. Ainda podes concluir os exercícios restantes.",
+      "overdue_encouragement": "O prazo passou. Conclui os restantes exercícios quando puderes.",
+      "overdue_encouragement_named": "O prazo passou. Conclui os restantes exercícios quando puderes.",
       "day_streak": "Sequência de {{count}} dias",
       "completion_history": "Histórico de conclusões",
-      "no_completions": "Ainda sem conclusões. Começa o teu primeiro exercício!",
+      "no_completions": "Ainda nada concluído. Começa o teu primeiro exercício.",
       "no_completions_recorded": "Sem conclusões registadas",
       "last_completed": "Última conclusão",
       "completion_number": "Conclusão #{{number}}",
@@ -162,14 +162,14 @@
     },
     "progress_chart": {
       "disfluencies_over_time": "Disfluências ao longo do tempo",
-      "no_data": "Ainda sem dados de conclusão disponíveis",
+      "no_data": "Ainda sem dados de prática",
       "disfluency_trend": "Tendência de disfluências",
       "perceived_difficulty": "Dificuldade percebida",
       "improving": "A melhorar",
       "stable": "Estável",
       "easy": "Fácil",
       "moderate": "Moderado",
-      "challenging": "Desafiador",
+      "challenging": "Desafiante",
       "great_progress": "As disfluências estão a diminuir",
       "stay_consistent": "Continua a praticar com regularidade",
       "getting_easier": "A ficar mais fácil com o tempo",
@@ -234,17 +234,17 @@
   },
   "mini_games": {
     "assign_moved_lead": "Atribuir mudou de sítio.",
-    "assign_moved": "Abre um paciente e acrescenta prática ao respetivo plano.",
+    "assign_moved": "Abre um paciente e adiciona prática ao seu plano.",
     "assign_moved_action": "Ir para os meus pacientes",
     "mini_game": "Mini jogo",
     "mini_game_placeholder": "Seleciona um mini jogo",
-    "videos_step_description": "Podes carregar um vídeo de demonstração personalizado para cada paciente, ou ignorar este passo.",
+    "videos_step_description": "Carrega um vídeo de demonstração para cada paciente, ou ignora este passo.",
     "record_video": "Gravar vídeo",
     "replace_video": "Substituir vídeo",
     "remove_video": "Remover vídeo",
     "upload_video": "Carregar vídeo",
     "no_video_selected": "Nenhum vídeo selecionado",
-    "review_assignments": "Por favor revê as atribuições antes de confirmar.",
+    "review_assignments": "Revê as atribuições antes de confirmar.",
     "video_attached": "✓ Vídeo anexado",
     "exercise_label": "Exercício:",
     "advice_label": "Conselho:",
@@ -256,7 +256,7 @@
     "step_2_title": "Passo 2: Adicionar vídeos de referência (opcional)",
     "step_3_title": "Passo 3: Rever e confirmar",
     "video_upload_success": "Vídeo de referência carregado",
-    "confirm_remove_video": "Tens a certeza que queres remover este vídeo de referência?",
+    "confirm_remove_video": "Remover este vídeo de referência?",
     "video_remove_success": "Vídeo de referência removido",
     "video_record_success": "Vídeo de referência gravado e carregado",
     "record_reference_video": "Gravar vídeo de referência",
@@ -270,12 +270,12 @@
     "completions_count_one": "{{count}} conclusão",
     "completions_count_zero": "{{count}} conclusões",
     "start_date": "Data de início",
-    "deadline_label": "Prazo final",
-    "deadline_helper": "Data de conclusão esperada (prazo flexível)",
+    "deadline_label": "Prazo",
+    "deadline_helper": "Data objetivo (prazo flexível)",
     "expected_completions_label": "Conclusões esperadas",
-    "expected_completions_helper": "Quantas vezes o paciente deve completar este exercício? (Uma por dia)",
+    "expected_completions_helper": "Quantas vezes o paciente deve fazer este exercício? Uma por dia.",
     "assign_daily_exercise": "Atribuir exercício diário",
-    "assignment_description": "Criar uma atribuição de exercício diário para o(s) teu(s) paciente(s)",
+    "assignment_description": "Atribui um exercício diário aos teus pacientes",
     "select_all": "Selecionar tudo",
     "selected_count": "{{selected}}/{{total}} selecionados",
     "selected_patient": "Paciente selecionado",
@@ -289,16 +289,16 @@
     "advice_for_patient": "Conselho para o paciente",
     "advice_helper": "Mensagem ou instruções opcionais para o paciente",
     "advice_placeholder": "ex: Concentra-te numa fala lenta e suave e lembra-te de respirar...",
-    "video_file_validation_format": "Por favor seleciona um ficheiro de vídeo MP4 ou WebM",
-    "video_file_validation_size": "O ficheiro de vídeo deve ter menos de 100MB",
+    "video_file_validation_format": "Escolhe um ficheiro de vídeo MP4 ou WebM.",
+    "video_file_validation_size": "O vídeo tem de ter menos de 100 MB.",
     "title_label": "Título",
-    "title_placeholder": "Introduz o título do mini jogo",
+    "title_placeholder": "Escreve um título",
     "description_placeholder": "Breve descrição do mini jogo",
     "instructions_placeholder": "Instruções detalhadas para o paciente",
-    "no_mini_games": "Nenhum mini jogo encontrado",
-    "no_description": "Sem descrição disponível",
+    "no_mini_games": "Ainda não há mini jogos",
+    "no_description": "Sem descrição",
     "no_match": "Nenhum mini jogo corresponde aos teus filtros",
-    "try_adjusting_filters": "Tenta ajustar os teus critérios de pesquisa",
+    "try_adjusting_filters": "Experimenta mudar a pesquisa ou os filtros.",
     "filters": {
       "difficulty": "Dificuldade",
       "all_difficulties": "Todas as dificuldades",
@@ -334,7 +334,7 @@
       "difficulty_4": "4 - Difícil",
       "difficulty_5": "5 - Muito difícil",
       "learn_more_url_label": "URL para saber mais",
-      "learn_more_url_helper": "Link opcional para recursos externos sobre esta técnica",
+      "learn_more_url_helper": "Ligação opcional para recursos externos sobre esta técnica",
       "learn_more_url_placeholder": "https://exemplo.com/guia-tecnica",
       "technique_placeholder": "Seleciona uma técnica"
     },
@@ -344,7 +344,7 @@
       "update_button": "Atualizar mini jogo",
       "create_button": "Criar mini jogo",
       "delete_title": "Eliminar mini jogo",
-      "delete_confirmation_message": "Tens a certeza de que desejas eliminar \"{{title}}\"? Esta ação não pode ser desfeita."
+      "delete_confirmation_message": "Eliminar \"{{title}}\"? Não é possível desfazer."
     },
     "empty_state": {
       "create_first": "Cria o teu primeiro mini jogo",
@@ -353,7 +353,7 @@
     "import_defaults": {
       "button": "Importar exercícios iniciais",
       "importing": "A importar...",
-      "description": "Começa com 17 exercícios selecionados de terapia da gaguez que cobrem as técnicas principais.",
+      "description": "Adiciona 17 exercícios prontos de terapia da gaguez para as técnicas principais.",
       "success": "Importados {{count}} exercícios iniciais",
       "all_exist": "Todos os exercícios iniciais já existem"
     },
@@ -362,22 +362,22 @@
     "confirm_assign_zero": "Confirmar e atribuir a {{count}} pacientes",
     "record_video_for": "Gravar vídeo para {{name}}",
     "validation": {
-      "deadline_after_start": "O prazo final deve ser posterior à data de início",
-      "deadline_required": "O prazo final é obrigatório",
+      "deadline_after_start": "O prazo tem de ser depois da data de início.",
+      "deadline_required": "O prazo é obrigatório",
       "expected_completions_range": "As conclusões esperadas devem estar entre 1 e 100",
-      "select_mini_game": "Por favor seleciona um mini jogo",
-      "select_patient": "Por favor seleciona pelo menos um paciente",
+      "select_mini_game": "Seleciona um mini jogo.",
+      "select_patient": "Seleciona pelo menos um paciente.",
       "start_date_required": "A data de início é obrigatória"
     },
     "subtitle": "Exercícios de prática diária para os teus pacientes",
-    "assignment_partial_failure": "Não foi possível criar algumas atribuições: {{names}}. As restantes foram atribuídas. Tenta de novo para enviar só estas."
+    "assignment_partial_failure": "Não foi possível atribuir a {{names}}. Os restantes ficaram atribuídos. Tenta novamente para enviar só estes."
   },
   "completion": {
-    "recording_interrupted": "A gravação foi interrompida. Por favor, tente novamente.",
+    "recording_interrupted": "A gravação parou de repente. Tenta novamente.",
     "reference_video": "Vídeo de referência",
-    "watch_reference": "Assiste ao vídeo de referência para entender o exercício.",
+    "watch_reference": "Vê o vídeo de referência para perceberes como funciona o exercício.",
     "continue_to_annotate": "Guardar e continuar para anotar",
-    "record_demonstration_help": "Grava um vídeo de demonstração para ajudar o teu paciente.",
+    "record_demonstration_help": "Grava uma pequena demonstração para mostrar ao paciente como fazer o exercício.",
     "max_duration": "Duração máxima: {{duration}}s",
     "re_record": "Regravar",
     "use_video": "Usar vídeo",
@@ -390,17 +390,17 @@
     "start_recording": "Iniciar gravação",
     "stop_recording": "Parar gravação",
     "recording_in_progress": "Gravação em curso...",
-    "requesting_permissions": "A solicitar acesso à câmara/microfone...",
-    "mic_ready": "Microfone pronto. Clica abaixo para começar",
+    "requesting_permissions": "A pedir acesso à câmara e ao microfone...",
+    "mic_ready": "Microfone pronto. Carrega em iniciar quando quiseres.",
     "delete_recording": "Eliminar e voltar a gravar",
-    "self_rating_label": "Quão difícil foi este exercício para ti?",
+    "self_rating_label": "Foi fácil ou difícil fazer este exercício?",
     "very_easy": "Muito fácil",
     "easy": "Fácil",
     "moderate": "Moderado",
     "hard": "Difícil",
     "very_hard": "Muito difícil",
     "your_notes": "As tuas notas (opcional)",
-    "notes_placeholder": "Como te sentiste? Alguma observação ou questão?",
+    "notes_placeholder": "Como te sentiste? Alguma nota ou dúvida?",
     "submitting": "A submeter...",
     "techniques": {
       "voluntary_stuttering": "Gaguez voluntária",
@@ -416,11 +416,11 @@
     "avoidance_behaviors": "Evitamentos",
     "starter_postponements": "Iniciadores/Adiamentos",
     "errors": {
-      "submit_failed": "Falha ao submeter conclusão do exercício. Tenta novamente."
+      "submit_failed": "Não foi possível guardar o exercício. Tenta novamente."
     },
     "record_reference_video": "Gravar vídeo de referência",
-    "camera_permission_error": "Falha ao aceder à câmara e microfone. Verifica as permissões.",
-    "recording_start_error": "Falha ao iniciar a gravação. Tenta novamente."
+    "camera_permission_error": "Não foi possível aceder à câmara e ao microfone. Verifica as permissões.",
+    "recording_start_error": "Não foi possível iniciar a gravação. Tenta novamente."
   },
   "recording": {
     "add_notes": "Adicionar notas (opcional)...",
@@ -450,7 +450,7 @@
       "review": {
         "label": "Rever e notas",
         "description": "Revê as tuas anotações, adiciona notas e faz ajustes.",
-        "empty": "Ainda sem anotações. Volta à fase de Marcação para adicionar."
+        "empty": "Ainda sem anotações. Volta a Marcar para adicionar algumas."
       },
       "nav": {
         "back_to_mark": "Voltar a marcar",
@@ -461,13 +461,13 @@
     "mute": "Silenciar",
     "pause": "Pausa",
     "play": "Reproduzir",
-    "seek": "Procurar",
+    "seek": "Ir para",
     "unmute": "Ativar som"
   },
   "status": {
     "active": "Ativo",
     "completed": "Concluído",
-    "in_progress": "Em progresso",
+    "in_progress": "Em curso",
     "locked": "Bloqueado",
     "new": "Novo",
     "overdue": "Atrasado",
@@ -492,7 +492,7 @@
     "start_recording": "Iniciar gravação",
     "stop_recording": "Parar gravação",
     "record_again": "Gravar novamente",
-    "uploading": "A enviar...",
+    "uploading": "A carregar...",
     "use_this_video": "Usar este vídeo",
     "marker_label": "{{type}} em {{time}}",
     "summary": "Resumo",
@@ -509,29 +509,29 @@
     },
     "phases": {
       "watch": {
-        "description": "Assiste a este vídeo do início ao fim. Repara como a fala flui naturalmente e como surgem momentos de gaguez. Não há nada para fazer ainda, apenas observa com curiosidade.",
+        "description": "Vê o vídeo do início ao fim. Repara em como a fala flui e onde aparecem os momentos de gaguez. Por agora, basta observar.",
         "continue": "Continuar",
         "continue_he": "Estou pronto para continuar",
         "continue_she": "Estou pronta para continuar",
-        "revisit_hint": "Podes voltar a rever a qualquer momento."
+        "revisit_hint": "Podes rever quando quiseres."
       },
       "identify_primary": {
         "description": "Reproduz o vídeo e toca num botão sempre que notares uma disfluência primária.",
-        "tip": "Não faz mal falhar algumas. Isto é sobre construir consciência, não perfeição.",
-        "empty": "Reproduz o vídeo e marca o que notares. Leva o teu tempo.",
+        "tip": "Marca os momentos que apanhares. O objetivo é treinar a atenção.",
+        "empty": "Reproduz o vídeo e marca o que notares.",
         "continue": "Continuar para classificação",
         "submit": "Concluir identificação"
       },
       "classify": {
-        "description": "Revê cada momento que marcaste. Para cada um, indica se a disfluência foi curta ou longa, e se notaste envolvimento muscular suave ou tenso.",
+        "description": "Revê cada momento que marcaste. Indica se foi curto ou longo, e se estava suave ou tenso.",
         "progress": "{{completed}} de {{total}} momentos classificados",
         "all_done": "Todos os momentos classificados. Bom trabalho.",
         "continue": "Continuar para comportamentos secundários",
         "nothing_to_classify": "Não há disfluências principais para classificar. Continua quando quiseres."
       },
       "identify_secondary": {
-        "description": "Assiste ao vídeo mais uma vez e procura comportamentos secundários: movimentos ou estratégias que acompanham a gaguez.",
-        "tip": "Comportamentos secundários são subtis. É perfeitamente normal não marcar nenhum.",
+        "description": "Vê o vídeo outra vez e marca comportamentos secundários, como movimentos ou hábitos que acompanham a gaguez.",
+        "tip": "Os comportamentos secundários podem ser subtis. Se não notares nenhum, segue em frente.",
         "submit": "Concluir identificação"
       },
       "nav_label": "Fases do exercício",
@@ -547,27 +547,27 @@
         "minimum_moments": "Marca pelo menos um momento antes de continuar."
       }
     },
-    "default_instructions": "Assiste ao vídeo e identifica os momentos de disfluência.",
+    "default_instructions": "Vê o vídeo e identifica os momentos de disfluência.",
     "identified_moments_count": "Momentos identificados ({{count}})",
-    "marker_hint": "Clica para procurar, duplo clique para remover",
+    "marker_hint": "Clica para ir para aqui, duplo clique para remover",
     "notes_placeholder": "Adicionar notas sobre este momento (opcional)...",
     "primary_disfluencies": "Primárias",
-    "record_yourself_description": "Grava um vídeo curto de ti a falar. Depois irás revê-lo para identificar momentos de disfluência.",
+    "record_yourself_description": "Grava um vídeo curto de ti a falar e depois vê-o para marcar momentos de disfluência.",
     "record_yourself_title": "Grava-te a falar",
     "secondary_behaviors": "Comportamentos secundários",
     "clip_rounds": {
       "round_counter": "Ronda {{current}} / {{total}}",
-      "identify_description": "Vê este clipe curto e toca num botão sempre que notares uma disfluência. Se não houver nada a marcar, tudo bem.",
+      "identify_description": "Vê este clipe curto e toca num botão sempre que notares uma disfluência. Se não houver nenhuma, avança.",
       "classify_description": "Para cada momento que marcaste, indica se foi curto ou longo, e suave ou tenso.",
       "mark_label": "Marcar uma disfluência",
       "empty": "Vê o clipe e marca o que notares.",
       "nothing_here": "Nada a marcar aqui",
       "classify_continue": "Classificar momentos",
-      "next_clip": "Próximo clipe",
+      "next_clip": "Clipe seguinte",
       "finish": "Concluir",
       "empty_pool_title": "Ainda não há clipes disponíveis",
       "empty_pool_description": "Os clipes de prática ainda não estão prontos para este exercício. Volta mais tarde.",
-      "identify_desc": "Vê este clipe curto e toca num botão sempre que notares uma disfluência. Se não houver nada para marcar, tudo bem.",
+      "identify_desc": "Vê este clipe curto e toca num botão sempre que notares uma disfluência. Se não houver nenhuma, avança.",
       "identified_count": "Momentos marcados ({{count}})",
       "empty_pool_desc": "Os clipes de prática ainda não estão prontos para este exercício. Volta mais tarde.",
       "loading": "A carregar clipes…",
@@ -596,7 +596,7 @@
     "stop_recording": "Parar gravação",
     "delete_recording": "Apagar e regravar",
     "recording_saved": "Gravação guardada",
-    "text_placeholder": "Reserva um momento para refletir e escreve os teus pensamentos aqui...",
+    "text_placeholder": "Escreve aqui o que pensaste...",
     "characters": "{{count}} caracteres",
     "characters_one": "{{count}} carácter",
     "characters_zero": "{{count}} caracteres",
@@ -605,7 +605,7 @@
     "video_recorded": "Vídeo gravado",
     "text_written": "Reflexão escrita",
     "submit": "Submeter reflexão",
-    "default_instructions": "Reserva um momento para refletir sobre a tua experiência.",
+    "default_instructions": "Reflete sobre como correu.",
     "complete": "Reflexão submetida",
     "placeholder": "Escreve a tua reflexão aqui...",
     "or_record": "Ou grava a tua resposta",
@@ -617,9 +617,9 @@
       "easy_voluntary": "Gaguez voluntária fácil",
       "voluntary_with_force": "Gaguez voluntária com tensão",
       "voluntary_without_force": "Gaguez voluntária sem tensão",
-      "easy_voluntary_desc": "Pratica repetições fáceis. Marca quando estás a fazer gaguez voluntária (controlada).",
-      "voluntary_with_force_desc": "Exagera a tensão. Prime o botão Tensão quando começares a aumentar a tensão, e Libertar quando soltares.",
-      "voluntary_without_force_desc": "Os mesmos momentos de gaguez, mas agora suaves e controlados. Marca os momentos para mostrar o teu controlo."
+      "easy_voluntary_desc": "Pratica repetições suaves e marca cada momento de gaguez voluntária.",
+      "voluntary_with_force_desc": "Exagera a tensão. Prime Tensão quando aumentares a força e Libertar quando soltares.",
+      "voluntary_without_force_desc": "Os mesmos momentos de gaguez, agora suaves e controlados. Marca cada um à medida que avanças."
     },
     "ready_desc": "Inicia a gravação e pratica gaguez voluntária. Usa o botão para marcar os teus momentos.",
     "ready_force_desc": "Inicia a gravação e usa os botões abaixo para marcar quando estás a aumentar a tensão e quando libertas.",
@@ -631,12 +631,12 @@
     "force": "Tensão",
     "release": "Libertar",
     "marking": "A marcar...",
-    "forcing": "A tensar...",
+    "forcing": "A tensionar...",
     "releasing": "A libertar...",
     "hold_count": "Momentos: {{count}}",
     "completed_no_moments": "Prática gravada",
     "duration_holds": "Duração: {{duration}}s • {{holds}} momentos",
-    "no_moments_hint": "Nenhum momento foi marcado. Tenta manter o botão pressionado durante cada momento de gaguez.",
+    "no_moments_hint": "Nenhum momento marcado. Mantém o botão premido durante cada momento de gaguez.",
     "review_moments": "Rever momentos ({{count}})",
     "play_moment": "Reproduzir momento {{number}}",
     "hold_interval": "{{number}}: {{start}} → {{end}} ({{duration}}s)",
@@ -676,9 +676,9 @@
     "phase_ready": "Pronto",
     "phase_ready_desc": "Quando sentires um momento, prime e mantém.",
     "phase_hold_desc": "Continua a manter.",
-    "phase_hold_duration_desc": "Continua a manter por mais {{remaining}} segundos.",
+    "phase_hold_duration_desc": "Continua a manter durante mais {{remaining}} segundos.",
     "press_and_hold": "Prime e mantém",
-    "hold_description": "Vamos guiar-te através de {{cycles}} momentos de retenção. Prime e mantém sempre que sentires um momento de gaguez.",
+    "hold_description": "Vais praticar {{cycles}} momentos de retenção. Prime e mantém sempre que sentires um momento de gaguez.",
     "duration_target": "Mantém durante {{seconds}}s",
     "duration_target_desc": "Mantém o momento durante {{seconds}} segundos, depois sai suavemente.",
     "practice_again": "Praticar novamente",
@@ -687,9 +687,9 @@
     "holding": "A manter..."
   },
   "journal": {
-    "prompts_title": "Sugestões para começar a escrever",
+    "prompts_title": "Ideias para começar",
     "mood_label": "Como te estás a sentir neste momento?",
-    "placeholder": "Leva o teu tempo. Escreve livremente sobre os teus pensamentos e sentimentos...",
+    "placeholder": "Escreve livremente sobre os teus pensamentos e sentimentos...",
     "characters": "{{count}} caracteres",
     "characters_one": "{{count}} carácter",
     "characters_zero": "{{count}} caracteres",
@@ -704,7 +704,7 @@
       "next_steps": "Em que quero focar-me a seguir?"
     },
     "mood": {
-      "struggling": "A lutar",
+      "struggling": "Muito difícil",
       "difficult": "Difícil",
       "okay": "Razoável",
       "good": "Bem",
@@ -730,8 +730,8 @@
       "medium": "Pausa média",
       "short": "Pausa curta",
       "very_long_desc": "Faz uma pausa de 3 segundos. Respira e relaxa.",
-      "medium_desc": "Uma pausa confortável de 2 segundos. Sente a tranquilidade.",
-      "short_desc": "Uma breve pausa de 1 segundo. Rápida e natural."
+      "medium_desc": "Uma pausa tranquila de 2 segundos.",
+      "short_desc": "Uma pausa breve e natural de 1 segundo."
     },
     "progress_label": "Pausas completadas",
     "target_reached": "Objetivo alcançado!",
@@ -742,14 +742,14 @@
     "default_instructions": "Pratica pausas naturais no teu discurso.",
     "completed_no_pauses": "Prática gravada",
     "hold_to_pause": "Mantém para pausar",
-    "no_pauses_hint": "Nenhuma pausa foi marcada. Tenta manter o botão pressionado cada vez que pausares no teu discurso.",
+    "no_pauses_hint": "Nenhuma pausa marcada. Mantém o botão premido sempre que fizeres uma pausa.",
     "pause_detail": "Pausa {{number}}: {{time}} ({{duration}}s)",
     "pausing": "A pausar...",
     "play_pause": "Reproduzir pausa {{number}}",
     "practice_again": "Praticar novamente",
-    "ready_hold_description": "Inicia a gravação e mantém o botão pressionado cada vez que pausares. Tenta cerca de {{duration}} segundos por pausa, {{count}} vezes.",
-    "ready_hold_description_one": "Inicia a gravação e mantém o botão pressionado cada vez que pausares. Tenta cerca de {{duration}} segundos por pausa, uma vez.",
-    "ready_hold_description_zero": "Inicia a gravação e mantém o botão pressionado cada vez que pausares. Tenta cerca de {{duration}} segundos por pausa, {{count}} vezes.",
+    "ready_hold_description": "Inicia a gravação e mantém o botão premido sempre que fizeres uma pausa. Aponta para cerca de {{duration}} segundos por pausa, {{count}} vezes.",
+    "ready_hold_description_one": "Inicia a gravação e mantém o botão premido sempre que fizeres uma pausa. Aponta para cerca de {{duration}} segundos por pausa, uma vez.",
+    "ready_hold_description_zero": "Inicia a gravação e mantém o botão premido sempre que fizeres uma pausa. Aponta para cerca de {{duration}} segundos por pausa, {{count}} vezes.",
     "review_pauses": "Rever pausas ({{count}})",
     "complete": "Prática de pausa completa",
     "subtitle": "{{count}} pausas · {{avg}}s média",
@@ -767,23 +767,23 @@
     "level_desc": {
       "1": "A outra pessoa é paciente e solidária.",
       "2": "A outra pessoa é neutra e fala a um ritmo normal.",
-      "3": "A outra pessoa está ligeiramente apressada, criando pressão realista."
+      "3": "A outra pessoa está com alguma pressa, o que traz um ritmo mais exigente."
     },
     "scenario_ai_description": "{{aiDescription}} {{levelDesc}}",
     "prompts": {
-      "1": "Eu às vezes gaguejo, então posso demorar um momento.",
-      "2": "Só para que saiba, sou uma pessoa que gagueja. É simplesmente como eu falo.",
+      "1": "Às vezes gaguejo, por isso posso demorar um pouco.",
+      "2": "Só para que saiba, sou uma pessoa que gagueja. É simplesmente a minha forma de falar.",
       "3": "Antes de começarmos, quero que saiba que eu gaguejo. Agradeço a sua paciência."
     },
-    "choose_prompt": "Escolhe uma frase de divulgação para praticar:",
+    "choose_prompt": "Escolhe uma frase de revelação para praticar:",
     "level": "Nível {{level}}",
-    "ready_description": "Respira fundo e depois grava-te a dizer a frase de divulgação com confiança.",
+    "ready_description": "Respira fundo e depois grava-te a dizer a frase de revelação com confiança.",
     "start_recording": "Iniciar gravação",
     "recording": "A gravar...",
     "stop_recording": "Parar gravação",
     "recorded": "Gravação concluída!",
     "duration": "Duração: {{duration}}s",
-    "confidence_label": "Quão confiante te sentiste?",
+    "confidence_label": "Sentiste-te confiante?",
     "confidence": {
       "1": "Nada confiante",
       "2": "Com algum nervosismo",
@@ -793,11 +793,11 @@
     },
     "try_again": "Tentar novamente",
     "submit": "Submeter prática",
-    "default_instructions": "Pratica falar sobre a tua fala num espaço seguro.",
+    "default_instructions": "Pratica falar abertamente sobre a tua fala.",
     "levels": {
       "1": "A outra pessoa é paciente e solidária.",
       "2": "A outra pessoa é neutra e fala num ritmo normal.",
-      "3": "A outra pessoa está ligeiramente apressada, criando pressão realista."
+      "3": "A outra pessoa está com alguma pressa, o que traz um ritmo mais exigente."
     }
   },
   "generalisation": {
@@ -810,7 +810,7 @@
     "rating": {
       "1": "Precisa de mais prática",
       "2": "A melhorar",
-      "3": "Okay",
+      "3": "Razoável",
       "4": "Bom trabalho",
       "5": "Excelente!"
     },
@@ -825,11 +825,11 @@
     },
     "submit": "Completar exercício",
     "default_instructions": "Aplica as tuas técnicas neste cenário do mundo real.",
-    "default_prompt": "Pratica usando as tuas técnicas naturalmente numa conversa.",
-    "ready_hold_description": "Grava-te a praticar o cenário. Seleciona uma técnica e depois mantém o botão pressionado enquanto a usas.",
+    "default_prompt": "Pratica a usar as tuas técnicas naturalmente numa conversa.",
+    "ready_hold_description": "Grava-te a praticar o cenário. Seleciona uma técnica e depois mantém o botão premido enquanto a usas.",
     "completed_no_techniques": "Prática gravada",
     "hold_technique": "Manter: {{technique}}",
-    "no_techniques_hint": "Nenhuma técnica foi marcada. Tenta selecionar uma técnica e manter o botão pressionado enquanto a usas.",
+    "no_techniques_hint": "Nenhuma técnica marcada. Escolhe uma técnica e mantém o botão premido enquanto a usas.",
     "play_technique": "Reproduzir técnica {{number}}",
     "practice_again": "Praticar novamente",
     "review_techniques": "Rever técnicas ({{count}})",
@@ -854,7 +854,7 @@
     "technique_tap": "Toca numa técnica quando a usares",
     "technique_count": "{{count}} marcadas",
     "recording_saved": "Gravação guardada.",
-    "rate_label": "Quão bem aplicaste as técnicas?",
+    "rate_label": "Como correu aplicar as técnicas?",
     "needs_work": "Precisa de trabalho",
     "excellent": "Excelente",
     "tap_technique": "Toca quando usares uma técnica"
@@ -866,20 +866,20 @@
     "notes_label": "Notas adicionais (opcional)",
     "notes_placeholder": "O que notaste? Algum momento específico que queiras lembrar?",
     "submit": "Guardar reflexão",
-    "default_instructions": "Assiste à tua gravação e reflete sobre a tua prática.",
+    "default_instructions": "Vê a tua gravação e reflete sobre a tua prática.",
     "re_record": "Regravar vídeo",
     "reflect": "Reflete sobre a tua prática",
     "complete": "Reflexão completa",
     "exercise_self_modeling_notes_label": "Notas de reflexão (opcional)",
     "exercise_self_modeling_notes_placeholder": "O que notaste? Como te sentiste?",
-    "no_video": "Nenhuma gravação de vídeo disponível. Grava um vídeo na aplicação web primeiro."
+    "no_video": "Ainda não há vídeo. Grava primeiro um na aplicação web."
   },
   "submissions": {
     "truncated_no_counts": "Alguns dos teus pacientes não estão nesta lista. Escolhe um paciente para veres tudo o que lhe diz respeito.",
     "truncated": "A mostrar {{scanned}} dos teus pacientes. {{missing}} não estão nesta lista. Escolhe um paciente para veres tudo o que lhe diz respeito.",
     "all_patients": "Todos os pacientes",
     "page_title": "Submissões",
-    "page_subtitle": "Revê todas as submissões dos pacientes em exercícios, cenários e avaliações",
+    "page_subtitle": "Revê os exercícios, cenários e avaliações dos teus pacientes",
     "filter_title": "Filtrar submissões",
     "select_patient": "Seleciona um paciente",
     "select_patient_description": "Escolhe um paciente para ver as submissões",
@@ -891,9 +891,9 @@
     "patient_nothing_yet_description": "{{name}} ainda não concluiu nenhum exercício ou atividade.",
     "no_submissions_description": "Este paciente ainda não completou nenhum exercício ou atividade.",
     "no_results": "Sem resultados",
-    "no_results_description": "Nenhuma submissão corresponde aos filtros atuais. Tenta ajustar os critérios.",
+    "no_results_description": "Nenhuma submissão corresponde a estes filtros. Experimenta alterá-los.",
     "loading_details": "A carregar detalhes...",
-    "loading_error": "Erro ao carregar detalhes",
+    "loading_error": "Não foi possível carregar os detalhes.",
     "pause_line": "A IA espera agora <value>{{seconds}} s</value> para responder",
     "pause_change": "Alterar",
     "pause_change_label": "Alterar quanto tempo a IA espera",
@@ -928,14 +928,14 @@
     "recording_count_other": "{{count}} gravações",
     "recording_count_zero": "{{count}} gravações",
     "recording_count": "{{count}} gravação",
-    "empty": "Nenhuma submissão encontrada",
+    "empty": "Ainda sem submissões",
     "empty_hint": "As submissões aparecerão aqui à medida que os pacientes completam exercícios.",
     "no_patients_hint": "Assim que tiveres pacientes, as submissões deles aparecerão aqui."
   },
   "reading_prompt": {
     "invitation": "Queres algo para praticar?",
     "generate": "Começar",
-    "choose_mode": "O que gostavas?",
+    "choose_mode": "O que preferes?",
     "mode_topic": "Obter um tema",
     "mode_topic_desc": "Diz-nos os teus interesses e sugerimos temas",
     "mode_passage": "Ler uma passagem",
@@ -949,7 +949,7 @@
     "loading_topics": "A encontrar temas para ti...",
     "new_passage": "Nova passagem",
     "clear": "Limpar",
-    "error": "Não foi possível gerar uma passagem. Tenta novamente.",
+    "error": "Não foi possível criar a passagem. Tenta novamente.",
     "your_passage": "A tua passagem de leitura",
     "topic_interest_label": "O que te interessa?",
     "topic_interest_placeholder": "ex.: culinária, viagens, desporto...",
@@ -970,8 +970,8 @@
     "reading_prompt_topic_interest_label": "Escolhe um tema que te interesse"
   },
   "observation": {
-    "default_instructions": "Assiste ao vídeo com atenção e avalia o comunicador em cada dimensão.",
-    "encouragement": "Não há respostas certas ou erradas. Avalia o que observas.",
+    "default_instructions": "Vê o vídeo com atenção e avalia o comunicador em cada dimensão.",
+    "encouragement": "Avalia o que observas no vídeo.",
     "grid_title": "Grelha de observação",
     "progress": "{{rated}} de {{total}} avaliados",
     "submit": "Guardar observação",
@@ -989,12 +989,12 @@
     "effort_label": "Esforço ao usar a técnica",
     "effort_low": "Sem esforço",
     "effort_high": "Esforço máximo",
-    "naturalness_label": "Quão natural a fala pareceu",
+    "naturalness_label": "Como sentiste a naturalidade da fala",
     "naturalness_low": "Muito artificial",
     "naturalness_high": "Completamente natural",
     "choose_value": "Escolhe um valor para continuar",
     "submit": "Continuar",
-    "label": "Avaliação da Técnica"
+    "label": "Avaliação da técnica"
   },
   "recording_duration_hint": "Gravações mais longas (3+ minutos) ajudam o teu terapeuta a dar melhor feedback.",
   "recording_duration_hint_named": "Gravações mais longas (3+ minutos) ajudam {{therapist, o}} a dar melhor feedback.",
@@ -1008,11 +1008,11 @@
       "background_noise": "Demasiado ruído de fundo",
       "wanted_practice": "Queria praticar mais primeiro",
       "mistake": "Cometi um erro",
-      "not_ready": "Não me sentia preparado/a",
+      "not_ready": "Faltava-me preparação",
       "poor_quality": "Má qualidade de áudio/vídeo",
       "other": "Outro motivo"
     },
-    "other_describe": "Por favor descreve",
+    "other_describe": "Diz-nos o que aconteceu",
     "comment_placeholder": "Conta-nos mais...",
     "re_record": "Regravar",
     "skip": "Saltar",
@@ -1043,7 +1043,7 @@
     "grant_access": "Permitir acesso para ver nomes dos dispositivos"
   },
   "learning_path": {
-    "recap_fallback": "Prefere ler ou ouvir?",
+    "recap_fallback": "Preferes ler ou ouvir?",
     "read_recap": "Ler o resumo",
     "hierarchy_easiest": "Mais fácil",
     "hierarchy_hardest": "Mais difícil",
@@ -1068,7 +1068,7 @@
     "technique_submit": "Enviar gravação",
     "speech_rate_warmup_reading": {
       "title": "Aquecimento de leitura lenta",
-      "pause_legend": "Cada corte é uma pausa: mantém-na e estica as sílabas de cada lado.",
+      "pause_legend": "Cada corte é uma pausa. Mantém-na e estica as sílabas de cada lado.",
       "passage": [
         "O sol da manhã",
         "entrou devagar",
@@ -1082,7 +1082,7 @@
       "with_tension": "Com tensão",
       "without_tension": "Sem tensão",
       "soften_only": "Só suavizar",
-      "hint": "Diz cada um duas vezes: primeiro com tensão e depois deixa-o suave. Na frase, suaviza só a palavra difícil.",
+      "hint": "Diz cada um duas vezes, primeiro com tensão e depois suave. Nas frases, suaviza só a palavra difícil.",
       "levels": [
         {
           "label": "Sílabas",
@@ -1146,7 +1146,7 @@
     "video_choose": "Escolher um vídeo",
     "video_replace": "Substituir vídeo",
     "video_remove": "Remover vídeo",
-    "video_failed": "O exercício ficou atribuído, mas o vídeo não subiu. Tenta outra vez, ou fecha e junta-o mais tarde.",
+    "video_failed": "O exercício ficou atribuído, mas não foi possível carregar o vídeo. Tenta outra vez ou adiciona-o mais tarde.",
     "video_helper": "Opcional. MP4 ou WebM, até 100 MB. Quem cuida vê-o antes da primeira tentativa.",
     "dose": "Dose",
     "dose_helper": "Quanta prática, durante quanto tempo.",
@@ -1187,7 +1187,7 @@
     "days_hint": "Escolhe {{count}} dias. Podes mudá-los quando quiseres.",
     "days_hint_one": "Escolhe {{count}} dia. Podes mudá-lo quando quiseres.",
     "days_hint_zero": "Escolhe {{count}} dias. Podes mudá-los quando quiseres.",
-    "days_save_failed": "Os dias não ficaram guardados. Tenta outra vez.",
+    "days_save_failed": "Não foi possível guardar os dias. Tenta outra vez.",
     "sessions_progress": "{{done}} de {{total}} práticas",
     "practised_button": "Praticámos hoje",
     "already_today": "Já registado hoje. Até amanhã.",
@@ -1224,7 +1224,7 @@
     "homework_pill_times": "{{count}}× por semana",
     "homework_pill_times_one": "{{count}}× por semana",
     "homework_pill_times_zero": "{{count}}× por semana",
-    "report_failed": "O registo não seguiu. Tenta outra vez.",
+    "report_failed": "Não foi possível enviar o registo. Tenta outra vez.",
     "homework_offapp_note": "Pousa o telemóvel durante a prática. Volta aqui quando acabarem.",
     "week_caption": "{{done}} dias com prática esta semana, {{planned}} escolhidos",
     "assigned": "Trabalho de casa atribuído"
@@ -1281,7 +1281,7 @@
   },
   "practice": {
     "unavailable_title": "A prática ainda não está configurada na tua clínica",
-    "unavailable_action": "Ir para a minha jornada"
+    "unavailable_action": "Ir para o meu percurso"
   },
   "games": {
     "speech": {
@@ -1483,7 +1483,7 @@
   },
   "technique_names": {
     "voluntary_stuttering": "Gaguez voluntária (gaguejar de propósito)",
-    "holding": "Prolongamento (ficar na gaguez)",
+    "holding": "Retenção (ficar na gaguez)",
     "pull_out": "Pull-out (sair suavemente da gaguez)",
     "cancellation": "Cancelamento (pausar e tentar de novo suavemente)",
     "easy_onset": "Início suave (começar as palavras com calma)",
@@ -1522,7 +1522,7 @@
     "uploading": "A carregar gravação...",
     "re_record": "Regravar",
     "written_answer_placeholder": "Escreve a resposta aqui...",
-    "not_available": "Este tipo de exercício ainda não está disponível na aplicação móvel. Usa a aplicação web para o completar.",
+    "not_available": "Este exercício ainda não está na aplicação móvel. Completa-o na aplicação web.",
     "all_completed": "Todas completas",
     "n_completed": "{{count}} completas",
     "technique_practice_instructions": "Diz em voz alta, pelas tuas palavras."
@@ -1589,6 +1589,6 @@
     "label": "Esforço ao usar a técnica"
   },
   "naturalness": {
-    "label": "Quão natural pareceu a fala"
+    "label": "Como sentiste a naturalidade da fala"
   }
 }

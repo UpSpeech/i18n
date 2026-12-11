@@ -1,5 +1,5 @@
 {
-  "required": "{{field}} es requerido",
+  "required": "{{field}} es obligatorio",
   "min_length": "{{field}} debe tener al menos {{min}} caracteres",
   "max_length": "{{field}} debe tener como máximo {{max}} caracteres",
   "invalid_email": "Introduce un email válido.",
