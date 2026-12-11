@@ -9,7 +9,7 @@
   "message_count": "{{count}} mensajes",
   "message_count_one": "{{count}} mensaje",
   "close_chat": "Cerrar chat",
-  "start_speaking": "Comienza a hablar para iniciar la conversación",
+  "start_speaking": "Habla para empezar la conversación",
   "you": "Tú",
   "ai": "IA",
   "stop": "Detener",
@@ -19,25 +19,25 @@
   "categoryLabel": "Categoría",
   "start": "Empezar a practicar",
   "quickStart": {
-    "clickToStart": "Haz clic para empezar",
+    "clickToStart": "Empezar",
     "templates": {
       "doctorAppointment": {
-        "title": "Programar una cita médica",
-        "description": "Estás llamando al consultorio de tu médico para programar un chequeo de rutina. La recepcionista contestará y te ayudará a encontrar un horario disponible. Prepárate para proporcionar tu disponibilidad y preguntar sobre cualquier preparación necesaria."
+        "title": "Pedir una cita médica",
+        "description": "Llamas a la consulta de tu médico para pedir una revisión rutinaria. La recepcionista te ayuda a encontrar hueco. Dile cuándo puedes ir y pregunta si hace falta preparar algo."
       },
       "jobInterview": {
         "title": "Háblame de ti",
-        "description": "Estás en una entrevista de trabajo y el entrevistador te pide que te presentes. Es tu oportunidad de resumir en 2 minutos tu experiencia, tus habilidades y por qué te interesa este puesto. El entrevistador puede hacer preguntas de seguimiento."
+        "description": "Estás en una entrevista de trabajo y te piden que te presentes. Haz un breve resumen de tu experiencia, habilidades y por qué te interesa el puesto. Te harán algunas preguntas de seguimiento."
       },
       "coffeeShop": {
         "title": "Pedir en una cafetería",
-        "description": "Estás en una cafetería concurrida y a punto de pedir. El barista es amable pero la fila avanza rápido. Pide tu bebida preferida con las personalizaciones deseadas (tamaño, tipo de leche, extras) y quizás un pastel. Responde a cualquier pregunta sobre tu pedido.",
-        "description_he": "Estás en una cafetería concurrida y listo para pedir. El barista es amable pero la fila avanza rápido. Pide tu bebida preferida con las personalizaciones deseadas (tamaño, tipo de leche, extras) y quizás un pastel. Responde a cualquier pregunta sobre tu pedido.",
-        "description_she": "Estás en una cafetería concurrida y lista para pedir. El barista es amable pero la fila avanza rápido. Pide tu bebida preferida con las personalizaciones deseadas (tamaño, tipo de leche, extras) y quizás un pastel. Responde a cualquier pregunta sobre tu pedido."
+        "description": "Estás en una cafetería concurrida y es tu turno para pedir. El barista es amable, pero la cola avanza rápido. Pide tu bebida como te gusta (tamaño, leche, extras) y quizá algo de bollería, y responde a las preguntas sobre tu pedido.",
+        "description_he": "Estás en una cafetería concurrida y listo para pedir. El barista es amable, pero la cola avanza rápido. Pide tu bebida como te gusta (tamaño, leche, extras) y quizá algo de bollería, y responde a las preguntas sobre tu pedido.",
+        "description_she": "Estás en una cafetería concurrida y lista para pedir. El barista es amable, pero la cola avanza rápido. Pide tu bebida como te gusta (tamaño, leche, extras) y quizá algo de bollería, y responde a las preguntas sobre tu pedido."
       },
       "newColleague": {
         "title": "Conocer a un nuevo compañero",
-        "description": "Es tu primer día en un nuevo trabajo y estás conociendo a un compañero en la sala de descanso. Preséntate, haz conversación sobre el lugar de trabajo e intenta crear una conexión amigable. Haz preguntas para mostrar interés en ellos."
+        "description": "Es tu primer día en un trabajo nuevo y conoces a un compañero en la sala de descanso. Preséntate, charla sobre el trabajo y hazle algunas preguntas para conocerlo mejor."
       }
     }
   },
@@ -50,28 +50,28 @@
   "completed_count": "{{count}} completados",
   "practice_real": "Practica escenarios reales",
   "endedEarly": "Terminada antes",
-  "no_session_id": "ID de sesión no proporcionado",
-  "load_error": "Error al cargar la sesión de escenario",
-  "begin_failed": "No se pudo iniciar el escenario. Inténtalo de nuevo.",
+  "no_session_id": "Falta el ID de sesión",
+  "load_error": "No se ha podido cargar el escenario",
+  "begin_failed": "No se ha podido iniciar el escenario. Inténtalo de nuevo.",
   "loading": "Cargando escenario...",
   "finalizing": "Finalizando tu sesión...",
-  "unable_to_load": "No se pudo cargar el escenario",
+  "unable_to_load": "No se ha podido cargar el escenario",
   "back_to_practice": "Volver a práctica",
   "view_conversation": "Ver conversación",
   "view_analysis": "Ver análisis",
   "session_duration": "Sesión: {{minutes}}m {{seconds}}s",
-  "objectives_loading": "Practica este escenario de manera natural. Concéntrate en una comunicación clara y en mantener la calma.",
+  "objectives_loading": "Habla con naturalidad y céntrate en transmitir tu mensaje.",
   "objectives_in_call_hint": "Habla con naturalidad. La IA te guiará hacia tus objetivos.",
   "tab": {
     "title": "Práctica de escenarios",
-    "subtitle": "Practica conversaciones del mundo real, sin presión",
+    "subtitle": "Practica conversaciones del día a día",
     "browseCategories": "Explorar categorías",
     "quickStart": "Plantillas de inicio rápido",
     "yourSessions": "Tus sesiones",
     "newScenario": "Nuevo escenario",
     "showAll": "Mostrar todo",
     "noSessionsTitle": "Sin escenarios aún",
-    "noSessionsDescription": "Comienza a practicar conversaciones del mundo real creando tu primer escenario",
+    "noSessionsDescription": "Crea tu primer escenario para practicar una conversación cotidiana.",
     "startPracticing": "Empezar a practicar",
     "scenariosCount": "{{count}} escenarios",
     "scenariosCount_one": "{{count}} escenario"
@@ -88,13 +88,13 @@
   },
   "categoryDescriptions": {
     "job_interview": "Practica preguntas de entrevista y respuestas profesionales",
-    "phone_call": "Gana confianza para conversaciones telefónicas",
+    "phone_call": "Practica llamadas telefónicas cotidianas",
     "social_interaction": "Practica situaciones sociales cotidianas",
     "ordering_food": "Practica pedidos en restaurantes y cafeterías",
-    "medical_appointment": "Prepárate para conversaciones de salud",
-    "public_speaking": "Desarrolla habilidades de presentación y oratoria",
-    "customer_service": "Practica el trato con el personal de atención",
-    "other": "Crea tus propios escenarios personalizados"
+    "medical_appointment": "Prepárate para consultas médicas y temas de salud",
+    "public_speaking": "Practica presentaciones y hablar ante un grupo",
+    "customer_service": "Practica conversaciones en tiendas y atención al cliente",
+    "other": "Crea tu propio escenario"
   },
   "templates": {
     "jobInterview": {
@@ -102,16 +102,16 @@
       "description": "Practica la pregunta clásica de entrevista"
     },
     "phoneCall": {
-      "title": "Programar una cita",
-      "description": "Llama para reservar una cita de servicio"
+      "title": "Pedir una cita",
+      "description": "Llama para pedir una cita"
     },
     "socialInteraction": {
       "title": "Conocer a alguien nuevo",
-      "description": "Practica presentaciones y conversación casual"
+      "description": "Practica presentaciones y charla informal"
     },
     "orderingFood": {
       "title": "Pedido en restaurante",
-      "description": "Pide una comida y haz solicitudes especiales"
+      "description": "Pide una comida y haz peticiones especiales"
     },
     "medicalAppointment": {
       "title": "Describir síntomas",
@@ -119,11 +119,11 @@
     },
     "publicSpeaking": {
       "title": "Presentación breve",
-      "description": "Realiza una presentación corta sobre un tema"
+      "description": "Haz una presentación breve sobre un tema"
     },
     "customerService": {
       "title": "Devolver un artículo",
-      "description": "Procesa una devolución o cambio de producto"
+      "description": "Devuelve o cambia un artículo"
     }
   },
   "briefing": {
@@ -152,14 +152,14 @@
     "start": "Iniciar conversación",
     "tipsTitle": "Prepara el ambiente",
     "tips": {
-      "job_interview": "Siéntate derecho, con las manos sobre la mesa o en el regazo. Mira a la cámara como si hicieras contacto visual.",
+      "job_interview": "Siéntate con la espalda recta, con las manos sobre la mesa o en el regazo. Mira a la cámara como si hicieras contacto visual.",
       "phone_call": "Coge el teléfono y póntelo junto al oído. Habla directamente hacia él, no a la pantalla.",
       "social_interaction": "Inclínate un poco hacia delante, como si empezaras una conversación real. Mantén las manos relajadas.",
-      "ordering_food": "Siéntate o ponte de pie. Ten cerca una bebida o un snack de verdad si puedes, y decide tu pedido antes de pulsar Iniciar.",
+      "ordering_food": "Siéntate o ponte de pie. Si puedes, ten una bebida cerca y decide qué vas a pedir antes de pulsar Iniciar.",
       "medical_appointment": "Recuéstate con los pies en el suelo. Estás en la silla frente al médico.",
       "public_speaking": "Ponte de pie si puedes, mira de frente a la cámara y separa los pies a la altura de los hombros.",
       "customer_service": "Siéntate o ponte de pie como si estuvieras en un mostrador. Puedes tomarte un momento antes de hablar.",
-      "other": "Ponte cómodo y respira una vez antes de empezar. Habla en voz alta, como si la conversación ocurriera de verdad."
+      "other": "Ponte en una postura cómoda y respira una vez antes de empezar. Habla en voz alta, como si la conversación ocurriera de verdad."
     }
   },
   "realtime": {
@@ -186,13 +186,13 @@
     "fallback": {
       "title": "Cambiaste al modo guiado",
       "description": "Hubo un problema con la llamada en directo. Puedes continuar en modo guiado.",
-      "generic": "No pudimos mantener la llamada en vivo. Cambiando a modo guiado.",
-      "ws_open_failed": "No se pudo contactar el servicio de IA. Cambiando a modo guiado.",
+      "generic": "No hemos podido mantener la llamada en directo. Cambiando a modo guiado.",
+      "ws_open_failed": "No se ha podido conectar con la IA. Cambiando a modo guiado.",
       "ws_closed_without_complete": "La conexión se cayó durante la llamada. Cambiando a modo guiado.",
       "rate_limited": "Demasiadas llamadas ahora mismo. Cambiando a modo guiado.",
-      "audio_init_failed": "El audio no pudo iniciar en este dispositivo. Cambiando a modo guiado.",
-      "session_invalid": "Esta sesión no puede ejecutarse en vivo. Cambiando a modo guiado.",
-      "server_error": "El servicio de IA encontró un error. Cambiando a modo guiado."
+      "audio_init_failed": "El audio no ha podido iniciarse en este dispositivo. Cambiando a modo guiado.",
+      "session_invalid": "Esta sesión no funciona en directo. Cambiando a modo guiado.",
+      "server_error": "Hubo un problema con la llamada en directo. Cambiando a modo guiado."
     },
     "status": {
       "preparing": "Preparando…",
@@ -201,21 +201,21 @@
       "listening": "Escuchando…",
       "ended": "Llamada terminada",
       "completed": "Conversación completada",
-      "error": "Algo salió mal"
+      "error": "Algo ha salido mal"
     },
     "errors": {
-      "missing_session": "No encontramos esta sesión de escenario",
-      "ticket_failed": "No pudimos obtener permiso para iniciar la llamada",
-      "ws_open_failed": "No se pudo abrir la conexión en tiempo real",
-      "ws_failed": "La conexión en directo falló",
-      "mic_denied": "Permiso de micrófono denegado",
-      "audio_unsupported": "Tu navegador no soporta audio en tiempo real"
+      "missing_session": "No hemos encontrado este escenario.",
+      "ticket_failed": "No se ha podido iniciar la llamada en directo.",
+      "ws_open_failed": "No se ha podido conectar a la llamada en directo.",
+      "ws_failed": "La conexión en directo ha fallado.",
+      "mic_denied": "El acceso al micrófono está desactivado.",
+      "audio_unsupported": "Este navegador no admite llamadas en directo."
     },
     "audioLiveHint": "Habla con naturalidad. Estamos escuchando.",
     "ready_title": "Cuando quieras",
-    "ready_subtitle": "Te conectaremos con la IA para una conversación en vivo. Tómate tu tiempo y tartamudea con libertad.",
+    "ready_subtitle": "Hablarás con la IA en una conversación en directo. Tómate tu tiempo y tartamudea con libertad.",
     "ready_tip_title": "Prepara el ambiente",
-    "ready_tip": "Ponte cómodo y respira una vez antes de empezar. Habla en voz alta, como si la conversación ocurriera de verdad.",
+    "ready_tip": "Ponte en una postura cómoda y respira una vez antes de empezar. Habla en voz alta, como si la conversación ocurriera de verdad.",
     "start": "Iniciar llamada",
     "headphones_hint": "Recomendamos auriculares para un audio más limpio.",
     "status_bot_speaking": "IA hablando",
@@ -226,8 +226,8 @@
     "end_subtitle_named": "Elige un motivo. {{therapist}} lo ve junto a la sesión.",
     "switch_to_guided": "Cambiar a modo guiado",
     "speak_naturally": "Habla con naturalidad. Te escuchamos, no hace falta que leas.",
-    "notice_connection_lost": "La conexión con la llamada se cortó. Termina la llamada y empiézala de nuevo.",
-    "notice_bot_stalled": "No llegó ninguna respuesta. Puedes repetirlo cuando quieras."
+    "notice_connection_lost": "Se ha cortado la llamada. Termínala y empiézala de nuevo.",
+    "notice_bot_stalled": "No ha llegado ninguna respuesta. Repítelo cuando quieras."
   },
   "session": {
     "title": "Práctica de escenario",
@@ -239,16 +239,16 @@
     "abandoned": "Abandonado",
     "scenario": "Escenario",
     "objectives": "Objetivos",
-    "startConversation": "Comienza la conversación escribiendo o grabando tu primer mensaje.",
+    "startConversation": "Escribe o graba tu primer mensaje para empezar.",
     "speakNaturally": "Tómate tu tiempo y habla con naturalidad.",
     "text": "Texto",
     "voice": "Voz",
     "textPlaceholder": "Escribe tu mensaje... (Enter para enviar, Shift+Enter para nueva línea)",
     "send": "Enviar",
     "recording": "Grabando: {{duration}}",
-    "recordingReady": "Grabación lista. Haz clic en \"Enviar\" para continuar",
-    "clickToRecord": "Haz clic en el micrófono para empezar a grabar",
-    "voiceNote": "Nota: Transcripción de voz próximamente. Usa entrada de texto por ahora.",
+    "recordingReady": "Grabación lista. Pulsa \"Enviar\" para continuar.",
+    "clickToRecord": "Pulsa el micrófono para grabar",
+    "voiceNote": "La transcripción de voz llegará pronto. Por ahora, escribe tu mensaje.",
     "stop": "Detener",
     "record": "Grabar",
     "sending": "Enviando...",
@@ -257,19 +257,19 @@
     "viewResults": "Ver resultados",
     "continuePractice": "Continuar",
     "startNew": "Iniciar nuevo",
-    "pleaseEnterMessage": "Por favor introduce un mensaje",
-    "voiceComingSoon": "Transcripción de voz próximamente. Usa entrada de texto por ahora.",
-    "pleaseRecordMessage": "Por favor graba un mensaje primero",
-    "failedToSend": "Error al enviar mensaje. Por favor intenta de nuevo.",
-    "failedToAbandon": "Error al abandonar sesión",
+    "pleaseEnterMessage": "Escribe un mensaje primero",
+    "voiceComingSoon": "La transcripción de voz llegará pronto. Por ahora, escribe tu mensaje.",
+    "pleaseRecordMessage": "Graba un mensaje primero",
+    "failedToSend": "No se ha enviado el mensaje. Inténtalo de nuevo.",
+    "failedToAbandon": "No se ha podido abandonar la sesión.",
     "stopTts": "Detener",
     "listen": "Escuchar",
     "processing": "Procesando...",
     "transcribingAudio": "Transcribiendo tu voz",
-    "emptyTranscription": "No se pudo detectar voz en la grabación. Por favor intenta de nuevo.",
-    "transcriptionError": "Error al procesar tu grabación. Por favor intenta de nuevo.",
+    "emptyTranscription": "No se ha oído voz en la grabación. Inténtalo de nuevo.",
+    "transcriptionError": "No se ha podido procesar tu grabación. Inténtalo de nuevo.",
     "tap_to_speak": "Toca para hablar",
-    "speak_naturally": "Tómate tu tiempo, habla naturalmente",
+    "speak_naturally": "Tómate tu tiempo y habla con naturalidad",
     "tap_to_play_greeting_title": "¿No oyes la IA? Toca para reproducir el saludo.",
     "tap_to_play_greeting_button": "Reproducir saludo",
     "status": {
@@ -285,30 +285,30 @@
     "keepPracticing": "Seguir practicando",
     "deleteSession": "Eliminar sesión",
     "endReasons": {
-      "done_for_now": "Ya terminé por ahora",
+      "done_for_now": "Ya he terminado por ahora",
       "feeling_overwhelmed": "Siento que es demasiado",
       "technical_issue": "Problema técnico",
-      "try_again_later": "Quiero intentar más tarde"
+      "try_again_later": "Quiero intentarlo más tarde"
     },
     "sessionSaved": "Sesión guardada",
-    "sessionSavedSubtitle": "Revisa lo que hiciste en esta sesión.",
-    "endEarlyError": "Error al guardar la sesión. Por favor intenta de nuevo.",
+    "sessionSavedSubtitle": "Revisa lo que has hecho en esta sesión.",
+    "endEarlyError": "No se ha guardado la sesión. Inténtalo de nuevo.",
     "endReasonLabel": "Sesión terminada: {{reason}}",
     "leaveSession": "¿Salir de la sesión?",
-    "leaveSessionWarning": "Si sales ahora, esta sesión de práctica será eliminada y no podrá ser retomada. Tu progreso se perderá.",
+    "leaveSessionWarning": "Si sales ahora, esta sesión se eliminará y no podrás retomarla.",
     "leaveAndDelete": "Salir y eliminar",
-    "abandonError": "Error al terminar sesión. Por favor intenta de nuevo.",
+    "abandonError": "No se ha podido terminar la sesión. Inténtalo de nuevo.",
     "end_session": "Terminar sesión",
     "objectives_met": "objetivos",
-    "recordingTooShort": "Grabación demasiado corta. Por favor graba durante al menos 1 segundo.",
+    "recordingTooShort": "Grabación demasiado corta. Graba durante al menos 1 segundo.",
     "session_complete": "Sesión completada",
-    "session_complete_subtitle": "Revisa tu desempeño a continuación.",
+    "session_complete_subtitle": "Mira cómo ha ido la sesión abajo.",
     "turns_count": "{{count}} turnos",
     "turns_count_one": "{{count}} turno",
     "ambientMute": "Silenciar sonido de fondo",
     "ambientUnmute": "Activar sonido de fondo",
     "ambientVolume": "Volumen del sonido de fondo",
-    "genericMediaError": "No se pudo acceder al dispositivo de grabación.",
+    "genericMediaError": "No se ha podido acceder al micrófono.",
     "end_reason_labels": {
       "done_for_now": "Suficiente por ahora",
       "feeling_overwhelmed": "Siento que es demasiado",
@@ -333,16 +333,16 @@
     "confidence": "Confianza",
     "goalAchievement": "Logro de objetivos",
     "disfluencyPatterns": "Patrones de disfluencia",
-    "instances": "{{count}} instancias",
-    "instances_one": "{{count}} instancia",
+    "instances": "{{count}} casos",
+    "instances_one": "{{count}} caso",
     "whatYouDidWell": "Lo que hiciste bien",
     "areasToFocus": "Áreas a mejorar",
     "recommendations": "Recomendaciones",
     "analysisNotAvailable": "Análisis no disponible para esta sesión.",
     "noMessages": "Sin mensajes en esta conversación.",
     "personalReflections": "Reflexiones personales",
-    "notesHelperText": "Anota qué salió bien, qué harías diferente o cualquier otra cosa que hayas notado.",
-    "notesPlaceholder": "¿Qué aprendiste de este escenario? ¿Qué harías diferente la próxima vez?",
+    "notesHelperText": "Anota qué ha salido bien, qué harías distinto o cualquier otra cosa que hayas notado.",
+    "notesPlaceholder": "¿Qué has aprendido con este escenario? ¿Qué harías distinto la próxima vez?",
     "clinicalNotes": "Notas clínicas",
     "notesHelperTextTherapist": "Añade observaciones, comentarios o notas de seguimiento para la sesión de este paciente.",
     "notesPlaceholderTherapist": "Anota patrones, progresos o áreas a tratar en la próxima sesión...",
@@ -360,9 +360,9 @@
     "resume": "Reanudar",
     "aiSummary": "Resumen IA",
     "audioAvailable": "Audio disponible",
-    "browserTtsOnly": "Solo TTS del navegador",
+    "browserTtsOnly": "Solo voz del navegador",
     "computerVoice": "Voz del ordenador",
-    "computerVoiceHint": "Audio real aún cargándose. Recarga en un momento para oírlo.",
+    "computerVoiceHint": "Tu grabación todavía se está subiendo. Recarga en un momento para oírla.",
     "playAll": "Reproducir todo",
     "playRecording": "Reproducir",
     "replay": "Repetir",
@@ -373,22 +373,22 @@
   },
   "create": {
     "title": "Crear nuevo escenario",
-    "description": "Describe una situación del mundo real que te gustaría practicar. Sé específico sobre el contexto, con quién estás hablando y qué quieres lograr.",
+    "description": "Describe una situación cotidiana que quieras practicar. Incluye dónde estás, con quién hablas y qué quieres conseguir.",
     "languageLabel": "Idioma de práctica",
     "languageHelperText": "Idioma para el habla y las respuestas",
     "selectCategory": "Selecciona una categoría (opcional)",
     "categoryLabel": "Categoría del escenario",
     "categoryHelperText": "Elige una categoría para guiar la conversación",
     "descriptionLabel": "Descripción del escenario",
-    "descriptionHelperText": "Ejemplo: 'Estoy llamando para programar una cita médica. Necesito describir mis síntomas y preguntar sobre horarios disponibles.'",
+    "descriptionHelperText": "Ejemplo: 'Llamo para pedir cita en el médico. Necesito explicar mis síntomas y preguntar qué huecos tienen.'",
     "descriptionPlaceholder": "Describe el escenario que quieres practicar...",
-    "descriptionRequired": "Por favor describe el escenario que quieres practicar",
-    "failedToCreate": "Error al crear escenario. Por favor intenta de nuevo.",
+    "descriptionRequired": "Describe el escenario que quieres practicar",
+    "failedToCreate": "No se ha podido crear el escenario. Inténtalo de nuevo.",
     "tipsTitle": "Consejos para un buen escenario:",
-    "tip1": "Sé específico sobre la situación y el contexto",
+    "tip1": "Describe el lugar y la situación",
     "tip2": "Incluye con quién estás hablando (recepcionista, entrevistador, etc.)",
-    "tip3": "Indica tu objetivo (programar, pedir información, etc.)",
-    "tip4": "Menciona cualquier desafío que quieras practicar",
+    "tip3": "Di qué quieres hacer (pedir una cita, pedir información, etc.)",
+    "tip4": "Menciona cualquier parte difícil que quieras practicar",
     "creating": "Creando...",
     "startScenario": "Iniciar escenario"
   },
@@ -399,69 +399,69 @@
     "customPlaceholder": "Describe tu escenario...",
     "examples": {
       "job_interview": [
-        "Practicar responder a 'Háblame de ti' en una entrevista profesional",
-        "Prepararte para preguntas de comportamiento como 'Describe un desafío que superaste'",
-        "Practicar negociar salario y beneficios con un reclutador"
+        "Responder a 'Háblame de ti' en una entrevista de trabajo",
+        "Responder a preguntas como 'Cuéntame un reto que superaste'",
+        "Negociar el salario y las condiciones con un responsable de selección"
       ],
       "phone_call": [
-        "Llamar para programar una cita médica y describir tus síntomas",
-        "Llamar al servicio al cliente para resolver un problema de facturación",
-        "Hacer una reserva en un restaurante para una ocasión especial"
+        "Llamar para pedir una cita médica y describir tus síntomas",
+        "Llamar a atención al cliente por un error en la factura",
+        "Reservar mesa en un restaurante para una ocasión especial"
       ],
       "social_interaction": [
-        "Presentarte en un evento de networking y hacer conversación casual",
-        "Iniciar una conversación con un vecino que acabas de conocer",
-        "Unirte a una conversación grupal en una fiesta"
+        "Presentarte en un evento de networking y charlar un rato",
+        "Empezar una conversación con un vecino que acabas de conocer",
+        "Unirte a una conversación de grupo en una fiesta"
       ],
       "ordering_food": [
-        "Pedir un café con personalizaciones específicas en una cafetería concurrida",
-        "Pedir la cena en un restaurante y preguntar sobre los platos del menú",
-        "Hacer un pedido de comida para recoger por teléfono"
+        "Pedir un café a tu gusto en una cafetería concurrida",
+        "Pedir la cena en un restaurante y preguntar por la carta",
+        "Pedir comida para llevar por teléfono"
       ],
       "medical_appointment": [
-        "Describir tus síntomas claramente al médico durante una consulta",
+        "Explicar tus síntomas al médico en una consulta",
         "Hacer preguntas sobre un diagnóstico y opciones de tratamiento",
-        "Discutir efectos secundarios de medicamentos con un farmacéutico"
+        "Preguntar a un farmacéutico por los efectos secundarios de un medicamento"
       ],
       "public_speaking": [
-        "Hacer una breve presentación de ti mismo a un grupo",
+        "Presentarte brevemente ante un grupo",
         "Presentar una actualización de proyecto a tu equipo",
-        "Dar un breve brindis en una celebración"
+        "Hacer un breve brindis en una celebración"
       ],
       "customer_service": [
-        "Devolver un artículo y explicar por qué no cumplió tus expectativas",
+        "Devolver un artículo y explicar cuál es el problema",
         "Pedir ayuda para encontrar un producto en una tienda",
-        "Quejarte educadamente sobre un mal servicio y pedir una solución"
+        "Quejarte educadamente de un mal servicio y pedir una solución"
       ],
       "other": [
-        "Practicar una conversación que tienes en mente",
-        "Ensayar para una discusión importante que se aproxima",
-        "Trabajar en un escenario de comunicación desafiante"
+        "Practicar una conversación que tienes pendiente",
+        "Ensayar para una conversación importante que se acerca",
+        "Practicar una conversación difícil"
       ]
     }
   },
   "submissions": {
-    "page_title": "Envíos de escenarios",
+    "page_title": "Entregas de escenarios",
     "page_subtitle": "Revisar sesiones de práctica de escenarios de los pacientes",
     "filter_title": "Filtrar escenarios",
     "empty_title": "Sin sesiones de escenario",
     "empty_description": "Los pacientes aún no han completado sesiones de práctica de escenarios. Asigna escenarios para empezar.",
     "empty_filtered_title": "Sin sesiones coincidentes",
-    "empty_filtered_description": "Ninguna sesión de escenario coincide con los filtros actuales. Intenta ajustar los criterios.",
-    "error_title": "Error al cargar sesiones",
-    "error_description": "Algo salió mal al cargar las sesiones de escenario. Por favor, inténtalo de nuevo.",
+    "empty_filtered_description": "Ninguna sesión coincide con estos filtros. Prueba a cambiarlos.",
+    "error_title": "Las sesiones no se han cargado",
+    "error_description": "No se han podido cargar las sesiones de escenario. Inténtalo de nuevo.",
     "needs_review": "Necesita revisión",
     "review": "Revisar"
   },
   "assigned": "Asignado",
   "create_first": "Crea tu primer escenario",
   "due_date": "Plazo: {{date}}",
-  "empty_description_create": "Practica conversaciones del mundo real para ganar confianza. Elige una categoría arriba o crea un escenario personalizado.",
+  "empty_description_create": "Elige una categoría arriba o crea tu propio escenario para practicar una conversación cotidiana.",
   "empty_title": "¿Practicamos?",
   "empty_title_he": "¿Listo para practicar?",
   "empty_title_she": "¿Lista para practicar?",
-  "error_title": "Error al cargar escenarios",
-  "load_details_error": "Error al cargar los detalles de la sesión. Por favor, inténtalo de nuevo.",
+  "error_title": "Los escenarios no se han cargado",
+  "load_details_error": "Los detalles de la sesión no se han cargado. Inténtalo de nuevo.",
   "overdue": "Atrasado",
   "reviewed": "Revisado",
   "scenarios_to_complete": "{{count}} escenarios para completar",
@@ -510,15 +510,15 @@
     "empty": "¿Practicamos conversaciones?",
     "empty_he": "¿Listo para practicar conversaciones?",
     "empty_she": "¿Lista para practicar conversaciones?",
-    "empty_description": "Tu terapeuta asignará práctica de escenarios con IA cuando llegue el momento.",
-    "empty_description_named": "{{therapist}} asignará práctica de escenarios con IA cuando llegue el momento.",
+    "empty_description": "Tu terapeuta añadirá práctica de escenarios cuando llegue el momento.",
+    "empty_description_named": "{{therapist}} añadirá práctica de escenarios cuando llegue el momento.",
     "new": "Nueva sesión",
     "send": "Enviar",
     "type_message": "Escribe tu mensaje...",
     "thinking": "Pensando...",
     "session_complete": "Sesión completa",
     "begin": "Comenzar conversación",
-    "begin_failed": "No se pudo iniciar el escenario. Inténtalo de nuevo.",
+    "begin_failed": "No se ha podido iniciar el escenario. Inténtalo de nuevo.",
     "demo_begin_notice": "Los escenarios están desactivados en la demostración.",
     "create_title": "Nuevo escenario",
     "create_quick_start": "Inicio rápido",
@@ -526,24 +526,24 @@
     "create_or_custom": "O describe el tuyo propio",
     "create_custom_placeholder": "Describe el escenario que quieres practicar...",
     "create_start": "Iniciar escenario",
-    "create_description_required": "Por favor describe el escenario que quieres practicar",
-    "create_failed": "Error al crear el escenario. Inténtalo de nuevo.",
+    "create_description_required": "Describe el escenario que quieres practicar",
+    "create_failed": "No se ha podido crear el escenario. Inténtalo de nuevo.",
     "create_language": "Idioma de práctica",
-    "quick_doctor": "Programar una cita médica",
-    "quick_doctor_desc": "Llama para programar un chequeo de rutina. La recepcionista te ayudará a encontrar un horario disponible.",
+    "quick_doctor": "Pedir una cita médica",
+    "quick_doctor_desc": "Llama para pedir una revisión rutinaria. La recepcionista te ayuda a encontrar hueco.",
     "quick_interview": "Háblame de ti",
-    "quick_interview_desc": "Practica la pregunta clásica de entrevista. Haz un resumen convincente de tu experiencia y habilidades.",
+    "quick_interview_desc": "Practica la pregunta clásica de entrevista. Resume tu experiencia y habilidades.",
     "quick_coffee": "Pedir en una cafetería",
-    "quick_coffee_desc": "Pide tu bebida preferida con personalizaciones en una cafetería concurrida. Responde a preguntas sobre tu pedido.",
+    "quick_coffee_desc": "Pide tu bebida como te gusta en una cafetería concurrida y responde a preguntas sobre tu pedido.",
     "quick_colleague": "Conocer a un nuevo compañero",
-    "quick_colleague_desc": "Primer día en un nuevo trabajo. Preséntate y haz algo de conversación.",
+    "quick_colleague_desc": "Primer día en un trabajo nuevo. Preséntate y charla un rato.",
     "tap_to_speak": "Toca para hablar",
     "transcribing": "Transcribiendo...",
     "still_thinking": "Aún pensando",
     "thinking_timeout": "Esto está tardando más de lo esperado.",
     "playing_response": "Reproduciendo su respuesta",
     "playing_skip": "Continuar sin ella",
-    "playing_stalled": "Su respuesta no se reprodujo",
+    "playing_stalled": "Su respuesta no se ha reproducido",
     "playing_retry": "Reproducir de nuevo",
     "playing_read": "Leerla en vez de oírla",
     "reply_heading": "Su respuesta",
@@ -554,21 +554,21 @@
     "turn": "Turno {{count}}",
     "messages_one": "{{count}} mensaje",
     "messages_other": "{{count}} mensajes",
-    "recording_failed": "La grabación no se guardó. Acércate al dispositivo e inténtalo de nuevo.",
-    "transcription_failed": "No se detectó tu voz. Habla un poco más alto e inténtalo de nuevo.",
+    "recording_failed": "La grabación no se ha guardado. Acércate al dispositivo e inténtalo de nuevo.",
+    "transcription_failed": "No hemos oído tu voz. Habla un poco más alto e inténtalo de nuevo.",
     "end_session": "Terminar sesión",
     "abandon": "Eliminar sesión",
-    "abandon_confirm": "Esto eliminará permanentemente esta sesión de escenario. ¿Quieres continuar?",
+    "abandon_confirm": "¿Eliminar esta sesión de escenario? Esta acción no se puede deshacer.",
     "notes": "Notas de la sesión",
     "notes_placeholder": "Añade notas sobre esta sesión...",
     "notes_saved": "Notas guardadas",
     "playback_title": "Reproducción de la conversación",
     "playback_no_audio": "Sin audio disponible para esta sesión.",
     "playback_demo_no_audio": "En la demostración, las conversaciones se muestran como texto.",
-    "playback_processing": "Tu grabación todavía se está preparando. Puede tardar unos segundos después de terminar la sesión.",
+    "playback_processing": "Tu grabación todavía se está preparando. Puede tardar unos segundos.",
     "recording_mode": "Modo de grabación",
     "audio_only": "Solo audio",
-    "video_and_audio": "Video y audio",
+    "video_and_audio": "Vídeo y audio",
     "show_avatar": "Mostrar avatar IA",
     "objectives": "Tus objetivos",
     "show_details": "Detalles",

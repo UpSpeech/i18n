@@ -1,14 +1,14 @@
 {
   "page_title": "Special access",
-  "page_subtitle": "Grant additional capabilities to individual therapists beyond their standard role permissions.",
+  "page_subtitle": "Give individual therapists access beyond their standard role.",
   "permissions": {
     "control_room_access": {
       "title": "Recording reviews access",
-      "description": "Access the Recording Reviews dashboard to review patient recordings across the organisation."
+      "description": "Review patient recordings across the organisation."
     }
   },
   "granted_users": {
-    "empty": "No therapists have been granted this permission yet.",
+    "empty": "No therapists have this access yet.",
     "granted_by": "Granted by {{name}}",
     "therapist_singular": "therapist",
     "therapist_plural": "therapists"
@@ -23,11 +23,11 @@
   },
   "select_therapist": "Select a therapist...",
   "select_therapist_label": "Therapist",
-  "no_therapists_available": "All therapists already have this permission.",
+  "no_therapists_available": "All therapists already have this access.",
   "success": {
     "granted": "Access granted.",
     "revoked": "Access revoked."
   },
-  "confirm_revoke": "Are you sure you want to revoke access from {{name}}? They will no longer be able to use this feature.",
-  "inherent_access_note": "Admins and owners always have this access. Use this section to grant it to specific therapists."
+  "confirm_revoke": "Revoke access for {{name}}? They will lose access to this feature.",
+  "inherent_access_note": "Admins and owners already have this access. Grant it here to specific therapists."
 }

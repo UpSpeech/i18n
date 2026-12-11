@@ -11,7 +11,7 @@
   "voteChanged": "Vote changed",
   "wasReportHelpful": "Was this report helpful?",
   "page_title": "Feedback management",
-  "page_description": "Manage all feedback submissions across the platform",
+  "page_description": "All feedback submitted across UpSpeech",
   "navigation": {
     "general_feedback": "General feedback",
     "general_feedback_short": "General",
@@ -60,16 +60,16 @@
   "successMessage": "We've received your feedback. We'll review it soon.",
   "feedbackId": "Feedback ID",
   "sendFeedback": "Send feedback",
-  "submitError": "Failed to submit feedback. Please try again.",
+  "submitError": "Couldn't send your feedback. Try again.",
   "image": {
     "label": "Screenshot (optional)",
     "helper": "Attach a screenshot to show us what you mean (PNG, JPEG or WebP, up to 5 MB).",
     "uploading": "Uploading...",
     "remove": "Remove",
     "previewAlt": "Attached screenshot",
-    "invalidType": "Please choose a PNG, JPEG or WebP image.",
+    "invalidType": "Choose a PNG, JPEG or WebP image.",
     "tooLarge": "Image must be under 5 MB.",
-    "uploadError": "Could not upload the image. Please try again."
+    "uploadError": "Couldn't upload the image. Try again."
   },
   "placeholders": {
     "bug": "What went wrong?",
@@ -80,7 +80,7 @@
   "categoryDescriptions": {
     "bug": "Report a problem or error",
     "feature_request": "Suggest a new feature",
-    "improvement": "Suggest an enhancement",
+    "improvement": "Suggest an improvement",
     "other": "General feedback"
   },
   "annotations": {
@@ -98,9 +98,9 @@
     "feedback": "Loading feedback..."
   },
   "errors": {
-    "update_failed": "Failed to update feedback",
-    "delete_annotation_failed": "Failed to delete annotation",
-    "load_failed": "Failed to load feedback"
+    "update_failed": "Couldn't update feedback.",
+    "delete_annotation_failed": "Couldn't delete the annotation.",
+    "load_failed": "Feedback didn't load."
   },
   "filters_title": "Filters",
   "clear_all": "Clear all",
@@ -115,7 +115,7 @@
   "all_tenants": "All tenants",
   "metrics": {
     "overview_title": "Report feedback overview",
-    "no_feedback": "No feedback received yet",
+    "no_feedback": "No feedback yet",
     "helpful": "Helpful",
     "not_helpful": "Not helpful",
     "total_votes": "Total votes",
@@ -128,7 +128,7 @@
     "showing_reports_with_feedback": "Showing {{count}} reports with feedback",
     "showing_reports_with_feedback_one": "Showing {{count}} report with feedback",
     "loading_report_feedback": "Loading report feedback...",
-    "failed_load_message": "Failed to load report feedback. Please try again.",
+    "failed_load_message": "Report feedback didn't load. Try again.",
     "try_again": "Try again",
     "search_placeholder": "Search by report title or comment...",
     "filter_report_label": "Report",
@@ -138,7 +138,7 @@
     "grouped_by_report": "Grouped by report",
     "flat_list": "Flat list",
     "no_report_feedback_yet": "No report feedback yet",
-    "feedback_will_appear": "Feedback will appear here once users start rating reports",
+    "feedback_will_appear": "Feedback appears here once people rate reports.",
     "no_feedback_found": "No feedback found",
     "try_adjusting_filters": "Try adjusting your filters",
     "clear_filters": "Clear filters",
@@ -154,7 +154,7 @@
   "try_again": "Try again",
   "no_feedback_found": "No feedback found",
   "try_adjusting_filters": "Try adjusting your filters",
-  "no_feedback_submitted": "No feedback has been submitted yet",
+  "no_feedback_submitted": "No feedback yet",
   "previous": "← Previous",
   "next": "Next →",
   "entity_annotation": "Annotation",
@@ -189,7 +189,7 @@
     "yesterday_lower": "yesterday",
     "status_changed": "Status changed to {{status}}.",
     "status_changed_from": "Status changed from {{from}} to {{to}}.",
-    "empty_mine": "You have not sent any feedback yet.",
+    "empty_mine": "You haven't sent any feedback yet.",
     "load_failed": "Your feedback didn't load.",
     "thread_load_failed": "This conversation didn't load.",
     "send_failed": "Your reply wasn't sent. Try again.",

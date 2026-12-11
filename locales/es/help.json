@@ -1,5 +1,5 @@
 {
-  "video_coming_soon": "Próximamente",
+  "video_coming_soon": "Vídeo próximamente",
   "play_video": "Reproducir vídeo",
   "video_unavailable": "Vídeo no disponible",
   "subtitle": "Las preguntas que más nos hacen, y seis vídeos debajo de ellas.",
@@ -7,7 +7,7 @@
   "search_placeholder": "Buscar ayuda...",
   "video_library": "Biblioteca de vídeos",
   "faq_title": "Preguntas frecuentes",
-  "no_results": "No se encontraron resultados. Intenta con otro término de búsqueda.",
+  "no_results": "Sin resultados. Prueba con otras palabras.",
   "show_more_videos": "Mostrar más vídeos",
   "show_less": "Mostrar menos",
   "more": "más",
@@ -26,7 +26,7 @@
     "ai_scenarios": "Escenarios con IA",
     "reports": "Informes",
     "annotations": "Anotaciones",
-    "patient_linking": "Conexión paciente-terapeuta",
+    "patient_linking": "Paciente y terapeuta",
     "progress": "Progreso",
     "settings": "Configuración y cuenta",
     "technical": "Audio y vídeo",
@@ -38,36 +38,36 @@
       "description": "Lo que puedes cambiar en tu cuenta, y dónde"
     },
     "my_journey": {
-      "title": "Tu recorrido terapéutico",
+      "title": "Tu ruta de aprendizaje",
       "description": "Cómo está montada tu ruta, y cómo abrir un paso"
     },
     "complete_exercise": {
-      "title": "Cómo completar un ejercicio",
+      "title": "Completar un ejercicio",
       "description": "Lo que ves en un ejercicio diario antes de grabar"
     },
     "practice_scenarios": {
-      "title": "Practicar con escenarios IA",
+      "title": "Practicar con escenarios con IA",
       "description": "Cómo es una sesión de escenario desde la primera frase"
     },
     "review_history": {
       "title": "Revisar tu historial de práctica",
-      "description": "Dónde vive tu práctica pasada, y lo que tu terapeuta escribió en ella"
+      "description": "Dónde está tu práctica anterior y lo que tu terapeuta escribió sobre ella"
     },
     "manage_patients": {
-      "title": "Gestión de tus pacientes",
+      "title": "Gestionar tus pacientes",
       "description": "De la lista de pacientes al progreso de uno de ellos"
     },
     "generate_report": {
       "title": "Generar un informe con IA",
-      "description": "Subir grabación y generar informe terapéutico con IA"
+      "description": "Sube una grabación de sesión y genera un borrador de informe con IA"
     },
     "edit_report": {
       "title": "Editar un informe",
-      "description": "Cambiar las palabras de un informe antes de firmarlo"
+      "description": "Editar un informe antes de confirmarlo"
     },
     "assign_exercise": {
       "title": "Asignar un ejercicio",
-      "description": "Explorar biblioteca de ejercicios y asignar un juego a un paciente"
+      "description": "Elige un ejercicio de la biblioteca y asígnalo a un paciente"
     },
     "review_submission": {
       "title": "Revisar un envío de paciente",
@@ -75,23 +75,23 @@
     },
     "learning_paths": {
       "title": "Gestionar rutas de aprendizaje",
-      "description": "Ver rutas, ver pacientes asignados y su progreso"
+      "description": "Ver rutas y seguir el progreso de los pacientes asignados"
     },
     "user_management": {
       "title": "Gestionar usuarios",
-      "description": "Invitar a alguien, y definir lo que puede hacer"
+      "description": "Invitar a alguien y definir qué puede hacer"
     },
     "tenant_settings": {
       "title": "Configuración de la organización",
       "description": "La marca y el idioma que usa tu clínica"
     },
     "analytics": {
-      "title": "Comprender análisis",
-      "description": "Leer los gráficos, y cambiar el período que cubren"
+      "title": "Entender los análisis",
+      "description": "Leer los gráficos y cambiar el periodo que cubren"
     },
     "control_room": {
       "title": "Sala de revisión de grabaciones",
-      "description": "Revisar grabaciones y ver la estación de anotaciones"
+      "description": "Revisar y anotar grabaciones"
     },
     "welcome_patient": {
       "title": "Te damos la bienvenida a UpSpeech",
@@ -115,47 +115,47 @@
   "faq": {
     "what_is_upspeech": {
       "question": "¿Qué es UpSpeech y para quién es?",
-      "answer": "UpSpeech es una plataforma de logopedia construida para terapeutas y sus pacientes, con enfoque en la terapia de la tartamudez. Los terapeutas la usan para asignar ejercicios, gestionar rutas de aprendizaje, generar informes clínicos con IA y hacer seguimiento del progreso de los pacientes. Los pacientes la usan para practicar ejercicios diarios, seguir rutas de aprendizaje estructuradas y grabar sesiones de práctica."
+      "answer": "UpSpeech es una plataforma de logopedia para terapeutas y pacientes, centrada en la terapia de la tartamudez. Los terapeutas asignan ejercicios, gestionan rutas de aprendizaje, redactan borradores de informes con IA y siguen el progreso. Los pacientes siguen su ruta, practican ejercicios diarios y graban sesiones entre consultas."
     },
     "what_are_learning_paths": {
       "question": "¿Qué son las rutas de aprendizaje?",
-      "answer": "Las rutas de aprendizaje son programas terapéuticos estructurados con hitos. Cada hito contiene múltiples pasos con diferentes tipos de ejercicios (práctica estándar, escenarios, cuestionarios, reflexiones y modelado). Los pacientes siguen la ruta secuencialmente, y los terapeutas controlan cuándo se completan o se saltan los pasos."
+      "answer": "Las rutas de aprendizaje son programas de terapia paso a paso organizados en hitos. Los pasos pueden ser práctica habitual, escenarios, cuestionarios, reflexiones o modelado. Los pacientes avanzan en orden y el terapeuta decide cuándo completar o saltar un paso."
     },
     "learning_path_progression": {
       "question": "¿Cómo funciona la progresión en una ruta de aprendizaje?",
-      "answer": "Los pacientes practican cada paso tantas veces como quieran, pero solo el terapeuta puede marcar un paso como completo o saltarlo. Cuando el terapeuta completa un paso, se abre el siguiente. Los terapeutas también pueden reabrir pasos completados o saltados si es necesario. UpSpeech lleva el progreso por hito y en general."
+      "answer": "Los pacientes pueden practicar cada paso tantas veces como quieran, pero solo el terapeuta puede marcarlo como completado o saltarlo. Cuando un paso se completa, se abre el siguiente. El terapeuta también puede reabrir pasos completados o saltados cuando haga falta. El progreso se registra por hito y en total."
     },
     "learning_path_access": {
       "question": "¿Cómo accedo a mi ruta de aprendizaje?",
-      "answer": "Los pacientes pueden acceder a su ruta de aprendizaje desde la página Mi recorrido en la barra lateral. Los terapeutas pueden ver y gestionar las rutas de aprendizaje de los pacientes desde la página Pacientes, seleccionando un paciente y abriendo la pestaña de ruta de aprendizaje."
+      "answer": "Los pacientes abren su ruta de aprendizaje desde la barra lateral. Los terapeutas pueden ver y gestionar la ruta de un paciente desde la página Pacientes, abriendo su ficha y eligiendo la pestaña de ruta de aprendizaje."
     },
     "exercise_types": {
       "question": "¿Qué tipos de ejercicios están disponibles?",
-      "answer": "Hay dos tipos principales. Los mini juegos son ejercicios de práctica diaria asignados por tu terapeuta que completas en casa, con seguimiento de rachas. Los escenarios de IA te permiten practicar conversaciones de la vida real (entrevistas de trabajo, llamadas telefónicas, etc.) con un compañero de IA."
+      "answer": "Hay dos tipos principales. Los minijuegos son ejercicios diarios que te asigna tu terapeuta para practicar en casa, con seguimiento de rachas. Los escenarios con IA te permiten practicar conversaciones cotidianas, como entrevistas de trabajo o llamadas telefónicas, con un compañero de IA."
     },
     "complete_daily_exercise": {
       "question": "¿Cómo completo un ejercicio diario?",
-      "answer": "Ve a Asignaciones en la barra lateral, selecciona un ejercicio pendiente y sigue las instrucciones. Cada asignación permite una finalización por día. Un ejercicio completado cuenta para tu racha. Tu terapeuta establece un plazo y número objetivo de finalizaciones para cada asignación."
+      "answer": "Abre Asignaciones en la barra lateral, elige un ejercicio pendiente y sigue las instrucciones. Puedes completar cada asignación una vez al día, y cada una suma para tu racha. Tu terapeuta fija el plazo y cuántas veces hay que completarla."
     },
     "exercise_streaks": {
       "question": "¿Cómo funcionan las rachas de ejercicios?",
-      "answer": "Las rachas cuentan los días consecutivos en que completas ejercicios. Si pierdes un día, tu racha vuelve a cero. Tu terapeuta puede ver tu racha."
+      "answer": "Las rachas cuentan cuántos días seguidos completas ejercicios. Si fallas un día, la racha vuelve a cero. Tu terapeuta puede ver tu racha."
     },
     "custom_exercises": {
       "question": "¿Pueden los terapeutas crear ejercicios personalizados?",
-      "answer": "Sí. Los terapeutas pueden crear mini juegos personalizados en la Biblioteca de Ejercicios. Puedes establecer una técnica, nivel de dificultad (1-5), instrucciones y cargar vídeos de referencia."
+      "answer": "Sí. Los terapeutas pueden crear minijuegos personalizados en la Biblioteca de Ejercicios, con técnica, nivel de dificultad (1-5), instrucciones y vídeos de referencia."
     },
     "exercise_assignment": {
       "question": "¿Cómo asigno ejercicios a los pacientes?",
-      "answer": "Ve a Mini Juegos en la sección Ejercicios, navega o busca ejercicios y haz clic en Asignar. Selecciona el paciente, establece un plazo y número objetivo de finalizaciones y, opcionalmente, añade instrucciones o vídeos de referencia. El paciente lo verá en su página de Asignaciones."
+      "answer": "Abre Minijuegos en Ejercicios, busca el ejercicio que quieras y pulsa Asignar. Elige al paciente, fija el plazo y el número de sesiones y añade instrucciones o vídeos de referencia si hace falta. Aparecerá en la página Asignaciones del paciente."
     },
     "what_are_scenarios": {
       "question": "¿Qué son los escenarios de práctica con IA?",
-      "answer": "Los escenarios de IA te permiten practicar conversaciones de la vida real en un entorno seguro. Puedes practicar situaciones como entrevistas de trabajo, llamadas telefónicas, pedir comida, citas médicas, hablar en público y más. La IA responde con naturalidad y tú usas tus técnicas de fluidez mientras hablas."
+      "answer": "Los escenarios con IA te permiten practicar conversaciones cotidianas, como entrevistas de trabajo, llamadas telefónicas, pedir comida, citas médicas o hablar en público. La IA responde con naturalidad mientras practicas tus técnicas de fluidez."
     },
     "how_scenarios_work": {
       "question": "¿Cómo funcionan los escenarios de IA?",
-      "answer": "Tu terapeuta asigna un escenario, o puede ser parte de tu ruta de aprendizaje. Cuando inicias la sesión, la IA abre una conversación basada en el escenario. Respondes por texto o audio. Cuando termines, la IA te da retroalimentación y un análisis de tu sesión."
+      "answer": "Tu terapeuta te asigna un escenario, o aparece en tu ruta de aprendizaje. Al empezar, la IA inicia la conversación y respondes por voz o texto. Al terminar, recibes comentarios y un resumen de la sesión."
     },
     "report_generation": {
       "question": "¿Cómo funciona la generación de informes por IA?",
@@ -163,23 +163,23 @@
     },
     "report_types": {
       "question": "¿Qué tipos de informe están disponibles?",
-      "answer": "Hay dos tipos: Informes de Evaluación para evaluaciones iniciales e Informes de Sesión para documentar sesiones de terapia individuales. Elige el tipo que corresponda al propósito de tu sesión al cargar la grabación de audio."
+      "answer": "Hay dos tipos: Informes de evaluación para evaluaciones iniciales e Informes de sesión para sesiones individuales de terapia. Elige el que corresponda cuando grabes o subas el audio."
     },
     "edit_report": {
-      "question": "¿Puedo editar un informe después de ser generado?",
+      "question": "¿Puedo editar un informe una vez generado?",
       "answer": "Sí. Puedes editar cualquier campo del informe, añadir notas y anotar secciones específicas. Los cambios se guardan automáticamente. También puedes exportar la versión final como PDF."
     },
     "report_templates": {
       "question": "¿Cómo funcionan las plantillas de informes?",
-      "answer": "Los informes usan plantillas que coinciden con la marca de tu organización, incluyendo colores y logo. Las plantillas pueden personalizarse por organización. Los administradores pueden configurarlas en Configuración de la Organización."
+      "answer": "Los informes usan la imagen de tu organización, incluidos los colores y el logotipo. Los administradores pueden personalizar la plantilla en Configuración de la organización."
     },
     "disfluency_annotations": {
       "question": "¿Qué son las anotaciones de disfluencia?",
-      "answer": "Las anotaciones de disfluencia marcan momentos específicos en una grabación donde ocurren interrupciones del habla. Puedes anotar repeticiones, prolongaciones, bloqueos, comportamientos de escape, comportamientos de evitación y patrones de inicio/aplazamiento. Cada anotación lleva la marca temporal del momento exacto de la grabación, así los patrones se ven a lo largo del tiempo."
+      "answer": "Las anotaciones de disfluencia marcan momentos de una grabación en los que se producen interrupciones del habla: repeticiones, prolongaciones, bloqueos, conductas de escape, conductas de evitación y patrones de inicio o aplazamiento. Cada anotación guarda la marca de tiempo exacta en la grabación."
     },
     "technique_annotations": {
       "question": "¿Qué son las anotaciones de técnica?",
-      "answer": "Las anotaciones de técnica marcan cuándo usas estrategias de fluidez específicas en una grabación, como tartamudeo voluntario, mantenerse en el tartamudeo, pull-outs o cancelación. Te ayudan a ti y a tu terapeuta a ver qué técnicas estás practicando y a hacer seguimiento de su uso a lo largo del tiempo."
+      "answer": "Las anotaciones de técnica marcan cuándo usas estrategias de fluidez en una grabación, como tartamudeo voluntario, mantenerse en el tartamudeo, pull-outs o cancelación. Tú y tu terapeuta podéis ver qué técnicas practicas a lo largo del tiempo."
     },
     "edit_annotations": {
       "question": "¿Puedo editar anotaciones después de guardar?",
@@ -187,11 +187,11 @@
     },
     "recording_reviews": {
       "question": "¿Qué es la función de Revisión de Grabaciones?",
-      "answer": "La Revisión de Grabaciones (disponible para administradores y usuarios con acceso especial) es una herramienta dedicada para evaluar grabaciones de pacientes en toda la organización. Los revisores pueden anotar disfluencias y técnicas, añadir notas clínicas y trabajar a través de una cola de revisión."
+      "answer": "La Revisión de Grabaciones permite a administradores y revisores con acceso especial recorrer una cola de grabaciones de pacientes de toda la organización, anotar disfluencias y técnicas y añadir notas clínicas."
     },
     "accept_invite": {
       "question": "¿Cómo me uno a la organización de mi terapeuta?",
-      "answer": "Tu terapeuta te enviará una invitación por correo electrónico con un enlace. Haz clic en el enlace para crear tu cuenta y serás vinculado automáticamente a tu terapeuta. Los enlaces de invitación caducan a los 7 días, así que regístrate antes."
+      "answer": "Tu terapeuta te envía una invitación por correo electrónico con un enlace. Abre el enlace para crear tu cuenta y quedarás vinculado automáticamente. Los enlaces de invitación caducan a los 7 días."
     },
     "therapist_add_patient": {
       "question": "¿Cómo añado pacientes como terapeuta?",
@@ -199,23 +199,23 @@
     },
     "therapist_visibility": {
       "question": "¿Qué puede ver mi terapeuta sobre mi progreso?",
-      "answer": "Tu terapeuta puede ver tus ejercicios completados, rachas de ejercicios, grabaciones de práctica, anotaciones de disfluencia y técnica, progreso en la ruta de aprendizaje y estadísticas generales de actividad. No pueden ver tu contraseña de cuenta."
+      "answer": "Tu terapeuta puede ver tus ejercicios completados, rachas, grabaciones de práctica, anotaciones, progreso en la ruta de aprendizaje y estadísticas de actividad. No puede ver tu contraseña."
     },
     "view_progress": {
       "question": "¿Dónde puedo hacer seguimiento de mi progreso?",
-      "answer": "Tu Panel muestra una visión general de tu actividad, rachas y ejercicios recientes. La página de Asignaciones rastrea tus finalizaciones de ejercicios y plazos. Mi Jornada muestra tu progreso en la ruta de aprendizaje a través de los hitos. Los terapeutas pueden ver el progreso detallado de los pacientes en la página Pacientes."
+      "answer": "Tu Panel muestra tu actividad, rachas y ejercicios recientes. En Asignaciones ves entregas y plazos, y en tu ruta ves el progreso por hitos. Los terapeutas pueden ver el progreso detallado en la página de cada paciente."
     },
     "view_recordings_reports": {
       "question": "¿Dónde puedo ver mis grabaciones e informes?",
-      "answer": "Los pacientes pueden ver envíos de ejercicios anteriores en la página Historial en Ejercicios. Los terapeutas pueden acceder a la página de Informes para ver todos los informes terapéuticos y a la página de Envíos para revisar grabaciones de ejercicios de los pacientes."
+      "answer": "Los pacientes pueden ver sus grabaciones anteriores en la página Historial dentro de Ejercicios. Los terapeutas encuentran los informes en la página Informes y las grabaciones de los pacientes en la página Entregas."
     },
     "analytics": {
       "question": "¿Qué análisis están disponibles?",
-      "answer": "Los administradores y propietarios pueden acceder a la página de Análisis para métricas a nivel de organización, incluyendo actividad de usuarios, tendencias de crecimiento y estadísticas de uso. Los terapeutas ven datos de progreso específicos de cada paciente en la página de perfil del paciente."
+      "answer": "Administradores y propietarios pueden abrir Análisis para ver métricas de la organización, como actividad de usuarios, tendencias de crecimiento y uso. Los terapeutas ven el progreso individual en la página de cada paciente."
     },
     "change_language": {
       "question": "¿Cómo cambio mi idioma?",
-      "answer": "Ve a Configuración de Cuenta en la barra lateral y selecciona tu idioma preferido. La plataforma está disponible en inglés, portugués y español. Tu elección se guarda y se aplica en todas las páginas."
+      "answer": "Abre Configuración de cuenta en la barra lateral y elige inglés, portugués o español. Tu elección se aplica a toda la aplicación."
     },
     "dark_mode": {
       "question": "¿Tiene UpSpeech modo oscuro?",
@@ -223,23 +223,23 @@
     },
     "user_roles": {
       "question": "¿Cuáles son los diferentes roles de usuario?",
-      "answer": "Hay cinco roles: Propietario gestiona toda la plataforma. Administrador gestiona usuarios y configuración de la organización. Terapeuta gestiona pacientes, ejercicios, informes y rutas de aprendizaje. Paciente y Miembro son ambos roles de paciente con los mismos permisos: completan ejercicios y siguen programas de terapia."
+      "answer": "Hay cinco roles. Propietario gestiona toda la plataforma. Administrador gestiona usuarios y configuración de la organización. Terapeuta gestiona pacientes, ejercicios, informes y rutas de aprendizaje. Paciente y Miembro tienen los mismos permisos de paciente para hacer ejercicios y seguir programas de terapia."
     },
     "audio_formats": {
-      "question": "¿Qué formatos de audio y vídeo son soportados?",
-      "answer": "La plataforma acepta WAV, MP3, M4A y otros formatos de audio comunes para grabaciones de sesiones. También puedes grabar audio directamente en el navegador. El vídeo (MP4, WebM) sirve para los vídeos de referencia de los ejercicios y las grabaciones de práctica."
+      "question": "¿Qué formatos de audio y vídeo son compatibles?",
+      "answer": "UpSpeech acepta WAV, MP3, M4A y otros formatos de audio habituales para grabaciones de sesiones, o puedes grabar directamente en el navegador. MP4 y WebM sirven para vídeos de referencia y grabaciones de práctica."
     },
     "transcription_process": {
       "question": "¿Cómo funciona el proceso de transcripción?",
-      "answer": "Después de cargar una grabación de sesión, el reconocimiento de voz con IA transcribe automáticamente tu audio. El proceso toma unos minutos dependiendo de la duración de la grabación. Puedes hacer seguimiento del estado (pendiente, procesando, procesado) en la página del informe. Cuando termina, UpSpeech usa la transcripción para generar tu informe terapéutico."
+      "answer": "Cuando subes una grabación de sesión, la IA la transcribe automáticamente. Tarda unos minutos según la duración y puedes seguir el estado (pendiente, procesando o procesado) en la página del informe. Al terminar, UpSpeech redacta el informe a partir de la transcripción."
     },
     "support": {
       "question": "¿Cómo contacto con soporte?",
-      "answer": "Envíanos un correo a support@upspeech.com o usa el botón Enviar correo a soporte a continuación. Normalmente respondemos en 24 horas."
+      "answer": "Escribe a support@upspeech.com o usa el botón Enviar correo a soporte de abajo. Normalmente respondemos en 24 horas."
     },
     "expert_reviews": {
       "question": "¿Qué son las Revisiones de grabaciones?",
-      "answer": "Las Revisiones de grabaciones (disponibles para administradores y usuarios con acceso especial) son una herramienta propia para evaluar grabaciones de pacientes en toda la organización. Quien revisa puede anotar disfluencias y técnicas, añadir notas clínicas y trabajar una cola de revisión."
+      "answer": "Las Revisiones de grabaciones permiten a administradores y revisores con acceso especial recorrer una cola de grabaciones de pacientes de toda la organización, anotar disfluencias y técnicas y añadir notas clínicas."
     }
   },
   "documentation": {
@@ -296,9 +296,9 @@
       }
     },
     "my_journey": {
-      "title": "Sigue tu progreso",
+      "title": "Sigue tu ruta",
       "web": {
-        "1": "Abre tu recorrido desde el menú.",
+        "1": "Abre tu ruta desde el menú.",
         "2": "Consulta aquí tu paso actual.",
         "3": "Abre una etapa para ver sus pasos.",
         "4": "Mira qué pasos ya has terminado.",
@@ -326,7 +326,7 @@
         "7": "Valora el esfuerzo y lo natural que te pareció tu habla.",
         "8": "Continúa cuando hayas valorado los dos.",
         "9": "Marca el paso como completado.",
-        "10": "El paso está terminado y tu recorrido avanza."
+        "10": "El paso está terminado y tu ruta avanza."
       },
       "ios": {
         "1": "Elige los días en que vas a practicar.",
@@ -339,7 +339,7 @@
         "8": "Valora el esfuerzo y lo natural que te pareció tu habla.",
         "9": "Continúa cuando hayas valorado los dos.",
         "10": "Marca el paso como completado.",
-        "11": "El paso está terminado y tu recorrido avanza."
+        "11": "El paso está terminado y tu ruta avanza."
       }
     },
     "review_history": {
@@ -362,7 +362,7 @@
         "3": "Comprueba el idioma y cómo vas a grabar, y continúa.",
         "4": "Elige el modo guiado y empieza.",
         "5": "Lee el resumen y empieza la conversación.",
-        "6": "La otra persona habla primero, así que escúchala.",
+        "6": "La otra persona habla primero.",
         "7": "Haz clic para empezar a responder.",
         "8": "Di tu respuesta y vuelve a hacer clic para enviarla.",
         "9": "Abre el Chat para leer la conversación.",
@@ -398,7 +398,7 @@
         "2": "Mira cómo llega la práctica a tu terapeuta.",
         "3": "Acepta que se grabe la voz de tu hijo o hija para tu terapeuta.",
         "4": "Permite el micrófono.",
-        "5": "Dale el teléfono a tu hijo o hija y continúa.",
+        "5": "Dale el móvil a tu hijo o hija y continúa.",
         "6": "Deja que tu hijo o hija elija un compañero.",
         "7": "Continúa con el compañero.",
         "8": "Haz la pregunta y empieza a grabar.",
@@ -415,14 +415,14 @@
         "2": "Abre el registro de la práctica ya hecha.",
         "3": "Cambia al perfil de otro hijo o hija.",
         "4": "La página muestra ahora su práctica.",
-        "5": "Abre el recorrido de tu hijo o hija.",
-        "6": "Todos los pasos del recorrido de tu hijo o hija aparecen aquí."
+        "5": "Abre la ruta de tu hijo o hija.",
+        "6": "Todos los pasos de la ruta de tu hijo o hija aparecen aquí."
       },
       "ios": {
         "1": "Hoy muestra el paso que hacer con tu hijo o hija.",
         "2": "La tabla de pegatinas se llena a medida que practicáis juntos.",
         "3": "Abre Plan.",
-        "4": "Mira el recorrido de tu hijo o hija y lo que viene después.",
+        "4": "Mira la ruta de tu hijo o hija y lo que viene después.",
         "5": "Abre Mensajes para escribir a tu terapeuta.",
         "6": "Tus mensajes con tu terapeuta están aquí."
       }
@@ -460,7 +460,7 @@
       "web": {
         "1": "Abre tu lista de pacientes desde el menú.",
         "2": "Elige a un paciente para abrir su perfil.",
-        "3": "Mira en qué punto de su recorrido está.",
+        "3": "Mira en qué punto de su ruta está.",
         "4": "Abre todo lo que ha practicado.",
         "5": "Su práctica aparece aquí, de la más reciente a la más antigua."
       },
@@ -468,26 +468,26 @@
         "1": "Abre Pacientes.",
         "2": "Elige un paciente para abrir su página.",
         "3": "Mira el paso en el que está y lo que puedes hacer después.",
-        "4": "Sus etapas y pasos, y dónde está en el recorrido."
+        "4": "Sus etapas y pasos, y dónde está en la ruta."
       }
     },
     "learning_paths": {
-      "title": "Prepara el recorrido de un paciente",
+      "title": "Prepara la ruta de un paciente",
       "web": {
-        "1": "Abre el perfil del paciente que necesita un recorrido.",
-        "2": "Abre su recorrido.",
+        "1": "Abre el perfil del paciente que necesita una ruta.",
+        "2": "Abre su ruta.",
         "3": "Empieza desde una plantilla.",
         "4": "Elige la plantilla que quieres usar.",
-        "5": "Revisa los pasos y asigna el recorrido.",
-        "6": "El recorrido ya está activo, con el primer paso abierto."
+        "5": "Revisa los pasos y asigna la ruta.",
+        "6": "La ruta ya está activa, con el primer paso abierto."
       },
       "ios": {
         "1": "Abre Pacientes.",
         "2": "Abre el paciente.",
-        "3": "Abre su recorrido.",
+        "3": "Abre su ruta.",
         "4": "Añade un paso a una etapa.",
         "5": "Ponle un título al paso.",
-        "6": "Elige cómo lo hace el paciente y su etapa, y añádelo al recorrido."
+        "6": "Elige cómo lo hace el paciente y su etapa, y añádelo a la ruta."
       }
     },
     "review_submission": {
@@ -534,7 +534,7 @@
         "5": "Confirma que el paciente aceptó la grabación.",
         "6": "Empieza a grabar cuando empiece la sesión.",
         "7": "Para cuando termine la sesión.",
-        "8": "La grabación se sube sola y la IA redacta el informe."
+        "8": "La grabación se sube automáticamente y la IA redacta el informe."
       }
     },
     "edit_report": {
@@ -553,7 +553,7 @@
         "1": "Abre Informes.",
         "2": "Abre el informe.",
         "3": "Lee el borrador de la IA y confírmalo cuando esté bien.",
-        "4": "Confirma. La grabación se borra a continuación.",
+        "4": "Confirma. La grabación se elimina a continuación.",
         "5": "El informe muestra quién lo confirmó."
       }
     },
@@ -564,7 +564,7 @@
         "2": "Abre la lista de usuarios.",
         "3": "Empieza una nueva invitación.",
         "4": "Escribe el correo electrónico de la persona.",
-        "5": "Elige su función en la clínica.",
+        "5": "Elige su rol en la clínica.",
         "6": "Envía la invitación.",
         "7": "La invitación se envía y aparece en la lista de pendientes."
       }
@@ -610,7 +610,7 @@
         "web": {
           "1": {
             "1": "Empieza aquí el paso de hoy.",
-            "2": "Mira todos los pasos de tu recorrido.",
+            "2": "Mira todos los pasos de tu ruta.",
             "3": "Lee y responde los mensajes de tu terapeuta.",
             "4": "Pregunta lo que quieras sobre tu práctica."
           }
@@ -618,7 +618,7 @@
         "ios": {
           "1": {
             "1": "Empieza aquí el paso de hoy.",
-            "2": "Mira hasta dónde has llegado en tu recorrido.",
+            "2": "Mira hasta dónde has llegado en tu ruta.",
             "3": "Lee y responde los mensajes de tu terapeuta.",
             "4": "Pregunta lo que quieras sobre tu práctica."
           }
@@ -636,17 +636,17 @@
       "callouts": {
         "web": {
           "1": {
-            "1": "Empieza la actividad de hoy con el niño.",
-            "2": "El niño gana una pegatina por cada semana de práctica.",
+            "1": "Empieza la actividad de hoy con tu hijo o hija.",
+            "2": "Tu hijo o hija gana una pegatina por cada semana de práctica.",
             "3": "Mira todas las prácticas que has enviado.",
-            "4": "Abre el recorrido del niño y lo que viene después."
+            "4": "Abre la ruta de tu hijo o hija y lo que viene después."
           }
         },
         "ios": {
           "1": {
             "1": "Empieza la actividad de hoy con tu hijo o hija.",
             "2": "Las pegatinas que tu hijo o hija gana por practicar.",
-            "3": "Mira el recorrido de tu hijo o hija y lo que viene después.",
+            "3": "Mira la ruta de tu hijo o hija y lo que viene después.",
             "4": "Lee y responde los mensajes de tu terapeuta."
           }
         }
@@ -674,7 +674,7 @@
           "1": {
             "1": "Los pacientes que te necesitan hoy, los más urgentes primero.",
             "2": "Todos tus pacientes.",
-            "3": "Graba una sesión y recibe un borrador del informe.",
+            "3": "Graba una sesión y recibe un borrador de informe.",
             "4": "Pregunta cómo hacer cualquier cosa en UpSpeech."
           }
         }
@@ -684,29 +684,29 @@
   "sections": {
     "title": "Centro de ayuda",
     "getting_started": "Comenzar",
-    "getting_started_body": "¡Te damos la bienvenida a UpSpeech! Tu terapeuta asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_he": "¡Bienvenido a UpSpeech! Tu terapeuta asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_she": "¡Bienvenida a UpSpeech! Tu terapeuta asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_named": "¡Te damos la bienvenida a UpSpeech! {{therapist}} asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_named_he": "¡Bienvenido a UpSpeech! {{therapist}} asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_named_she": "¡Bienvenida a UpSpeech! {{therapist}} asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
+    "getting_started_body": "Te damos la bienvenida a UpSpeech. Tu terapeuta configura tu ruta de aprendizaje y asigna ejercicios. Abre la pestaña Inicio para ver la práctica de hoy.",
+    "getting_started_body_he": "Bienvenido a UpSpeech. Tu terapeuta configura tu ruta de aprendizaje y asigna ejercicios. Abre la pestaña Inicio para ver la práctica de hoy.",
+    "getting_started_body_she": "Bienvenida a UpSpeech. Tu terapeuta configura tu ruta de aprendizaje y asigna ejercicios. Abre la pestaña Inicio para ver la práctica de hoy.",
+    "getting_started_body_named": "Te damos la bienvenida a UpSpeech. {{therapist}} configura tu ruta de aprendizaje y asigna ejercicios. Abre la pestaña Inicio para ver la práctica de hoy.",
+    "getting_started_body_named_he": "Bienvenido a UpSpeech. {{therapist}} configura tu ruta de aprendizaje y asigna ejercicios. Abre la pestaña Inicio para ver la práctica de hoy.",
+    "getting_started_body_named_she": "Bienvenida a UpSpeech. {{therapist}} configura tu ruta de aprendizaje y asigna ejercicios. Abre la pestaña Inicio para ver la práctica de hoy.",
     "exercises": "¿Cómo funcionan los ejercicios?",
-    "exercises_body": "Cada ejercicio es parte de tu ruta de aprendizaje. Toca un paso para ver sus ejercicios, luego toca un ejercicio para comenzar. Algunos ejercicios implican grabar audio o video. Concede permisos de cámara y micrófono cuando se solicite.",
-    "recordings": "Grabaciones y cargas",
-    "recordings_body": "Cuando grabas audio o video durante un ejercicio, la grabación se carga automáticamente en segundo plano. Puedes enviar tu ejercicio mientras la carga aún está en progreso.",
+    "exercises_body": "Cada ejercicio forma parte de tu ruta de aprendizaje. Toca un paso para ver sus ejercicios y luego toca uno para empezar. Algunos graban audio o vídeo. Permite el acceso a la cámara y al micrófono cuando te lo pida.",
+    "recordings": "Grabaciones y subidas",
+    "recordings_body": "Las grabaciones de audio o vídeo se suben automáticamente en segundo plano. Puedes enviar tu ejercicio aunque la subida siga en marcha.",
     "progress": "Seguir tu progreso",
-    "progress_body": "Tu progreso se muestra en la pestaña Inicio (tasa de completados, racha) y en la pestaña Camino (línea de tiempo de hitos). Tu terapeuta puede ver tu progreso y darte retroalimentación.",
-    "progress_body_named": "Tu progreso se muestra en la pestaña Inicio (tasa de completados, racha) y en la pestaña Camino (línea de tiempo de hitos). {{therapist}} puede ver tu progreso y darte retroalimentación.",
+    "progress_body": "Consulta tu tasa de finalización y tu racha en Inicio, y los hitos en tu ruta. Tu terapeuta puede ver tu progreso y dejarte comentarios.",
+    "progress_body_named": "Consulta tu tasa de finalización y tu racha en Inicio, y los hitos en tu ruta. {{therapist}} puede ver tu progreso y dejarte comentarios.",
     "practice": "Práctica independiente",
-    "practice_body": "La pestaña Practicar te permite hacer práctica extra fuera de tu ruta de aprendizaje. Navega por los ejercicios por técnica y practica a tu propio ritmo.",
+    "practice_body": "Usa la pestaña Practicar para hacer práctica extra fuera de tu ruta. Explora ejercicios por técnica y practica a tu ritmo.",
     "notifications": "Notificaciones",
-    "notifications_body": "Activa las notificaciones push para recibir recordatorios sobre nuevos ejercicios, retroalimentación del terapeuta y rachas de práctica. Puedes gestionar los permisos de notificaciones en la configuración de tu dispositivo.",
+    "notifications_body": "Activa las notificaciones para recibir recordatorios de nuevos ejercicios, comentarios de tu terapeuta y rachas. Puedes cambiar los permisos en los ajustes del móvil.",
     "account": "Cuenta y configuración",
-    "account_body": "Desde la pestaña Perfil puedes editar tu nombre, cambiar tu contraseña, cambiar el idioma y alternar el modo oscuro. Tu terapeuta gestiona tu asignación a la clínica.",
-    "account_body_named": "Desde la pestaña Perfil puedes editar tu nombre, cambiar tu contraseña, cambiar el idioma y alternar el modo oscuro. {{therapist}} gestiona tu asignación a la clínica.",
+    "account_body": "En Perfil puedes editar tu nombre, cambiar la contraseña, cambiar el idioma y activar o desactivar el modo oscuro. Tu terapeuta gestiona tu asignación a la clínica.",
+    "account_body_named": "En Perfil puedes editar tu nombre, cambiar la contraseña, cambiar el idioma y activar o desactivar el modo oscuro. {{therapist}} gestiona tu asignación a la clínica.",
     "contact": "¿Necesitas más ayuda?",
-    "contact_body": "Contacta a tu terapeuta o clínica para preguntas sobre tu plan de terapia. Para problemas técnicos, contacta al administrador de tu clínica.",
-    "contact_body_named": "Contacta a {{therapist}} o a tu clínica para preguntas sobre tu plan de terapia. Para problemas técnicos, contacta al administrador de tu clínica."
+    "contact_body": "Consulta con tu terapeuta o tu clínica cualquier duda sobre tu plan de terapia. Para problemas técnicos, contacta con el administrador de tu clínica.",
+    "contact_body_named": "Consulta con {{therapist}} o tu clínica cualquier duda sobre tu plan de terapia. Para problemas técnicos, contacta con el administrador de tu clínica."
   },
   "walkthroughs_heading": "Paso a paso",
   "walkthroughs_load_failed": "No se pudieron cargar las guías. Inténtalo de nuevo.",

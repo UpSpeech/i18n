@@ -3,7 +3,7 @@
     "what_is_stuttering": {
       "q1": {
         "question": "La tartamudez es causada por el nerviosismo, la ansiedad o la falta de fuerza de voluntad.",
-        "explanation": "La ansiedad y el estrés pueden dificultar la tartamudez en el momento, pero no la causan. La tartamudez es una condición del neurodesarrollo con una base genética y neurológica."
+        "explanation": "La ansiedad y el estrés pueden empeorar la tartamudez en el momento, pero no la causan. La tartamudez es una condición del neurodesarrollo con una base genética y neurológica."
       },
       "q2": {
         "question": "¿Cuáles son los comportamientos centrales de la tartamudez?",
@@ -51,7 +51,7 @@
           "Reacciones aprendidas a los momentos de tartamudez",
           "Hábitos deliberados que la persona podría dejar"
         ],
-        "explanation": "Los comportamientos secundarios son reacciones físicas aprendidas que se superponen a la tartamudez central. No son su causa, y no son algo que la persona pueda apagar sin más."
+        "explanation": "Los comportamientos secundarios son reacciones físicas aprendidas que se superponen a la tartamudez central. No son su causa, y no son algo que la persona pueda dejar de hacer sin más."
       }
     },
     "how_speech_works": {
@@ -66,32 +66,32 @@
         "explanation": "El habla se construye a partir de tres sistemas coordinados: la respiración, la fonación en la laringe y la articulación con la lengua, el paladar y los labios, todo dirigido por el cerebro."
       },
       "q2": {
-        "question": "¿Dónde reside principalmente la diferencia que subyace a la tartamudez?",
+        "question": "¿Dónde está principalmente la diferencia que hay detrás de la tartamudez?",
         "options": [
           "En cuerdas vocales malformadas o dañadas",
           "En músculos respiratorios débiles y poco entrenados",
-          "En cómo el cerebro coordina el timing del habla",
+          "En cómo el cerebro sincroniza y coordina el habla",
           "En la forma y el tamaño de la lengua"
         ],
-        "explanation": "Los órganos del habla suelen ser normales. La tartamudez es una diferencia en el control cerebral del timing del habla, no un problema de los músculos en sí."
+        "explanation": "Los órganos del habla suelen ser normales. La tartamudez es una diferencia en el control cerebral de la sincronización del habla, no un problema de los músculos en sí."
       },
       "q3": {
         "question": "Los músculos del habla de las personas que tartamudean son físicamente anormales.",
-        "explanation": "No. Los músculos suelen ser normales. Lo que difiere es el timing y la coordinación neuronal que los dirige."
+        "explanation": "No. Los músculos suelen ser normales. Lo que difiere es la sincronización y la coordinación neuronal que los dirige."
       },
       "q4": {
-        "question": "Producir el habla requiere que varios procesos se coordinen con un timing preciso.",
-        "explanation": "Sí. La planificación lingüística, la planificación motora, la respiración, la fonación y la articulación tienen que funcionar juntas con un timing de fracciones de segundo."
+        "question": "Producir el habla requiere que varios procesos se coordinen con una sincronización precisa.",
+        "explanation": "Sí. La planificación lingüística, la planificación motora, la respiración, la fonación y la articulación tienen que funcionar juntas con una sincronización de fracciones de segundo."
       },
       "q5": {
         "question": "¿Por qué una persona que tartamudea suele ser más fluida al cantar o leer al unísono con otros?",
         "options": [
           "Cantar usa un conjunto de cuerdas vocales totalmente distinto",
-          "Un ritmo externo alivia la exigencia del propio timing",
+          "Un ritmo externo alivia la exigencia de sincronización",
           "La tartamudez se cura después de cantar",
           "Dejan de preocuparse por los errores"
         ],
-        "explanation": "Cantar, leer en coro y un ritmo externo estable alivian la exigencia sobre el propio control del timing del hablante, por eso la fluidez suele mejorar en esos momentos."
+        "explanation": "Cantar, leer en coro y un ritmo externo estable alivian la exigencia sobre el control de la sincronización del hablante, por eso la fluidez suele mejorar en esos momentos."
       },
       "q6": {
         "question": "¿Qué han encontrado los estudios de neuroimagen (fMRI, PET) en personas que tartamudean?",
@@ -111,7 +111,7 @@
           "La presión de tiempo, el lenguaje o la emoción",
           "Beber agua muy fría antes de hablar"
         ],
-        "explanation": "Pequeños aumentos de exigencia, como la presión de tiempo, el lenguaje complejo o una emoción intensa, pueden desestabilizar el sistema de timing. Por eso la fluidez fluctúa."
+        "explanation": "Pequeños aumentos de exigencia, como la presión de tiempo, el lenguaje complejo o una emoción intensa, pueden desestabilizar el sistema de sincronización. Por eso la fluidez fluctúa."
       }
     },
     "therapy_process": {
@@ -171,7 +171,7 @@
           "Nada, la terapia es puramente mecánica",
           "Los pensamientos y las emociones, como el miedo"
         ],
-        "explanation": "La terapia basada en la evidencia también trabaja la parte interna: reducir el miedo mediante la desensibilización, disminuir la evitación y la autodivulgación."
+        "explanation": "La terapia basada en la evidencia también trabaja la parte interna: reducir el miedo mediante la desensibilización, disminuir la evitación y la autorrevelación."
       }
     },
     "therapeutic_objectives": {
@@ -220,7 +220,7 @@
         "explanation": "Aumentar la disposición a hablar y participar, sea cual sea el nivel de fluidez, es un objetivo central y una respuesta directa a la evitación."
       },
       "q6": {
-        "question": "Los objetivos de la terapia son fijos y los mismos para toda persona que tartamudea.",
+        "question": "Los objetivos de la terapia son fijos e iguales para todas las personas que tartamudean.",
         "explanation": "No. Los objetivos son individuales y cambian con el tiempo. Se adaptan a las situaciones concretas que importan en la vida de cada persona."
       },
       "q7": {
@@ -228,7 +228,7 @@
         "options": [
           "Porque años de estigma afectan a la confianza",
           "Porque la vergüenza causa la tartamudez",
-          "Porque la ansiedad es la causa raíz",
+          "Porque la ansiedad es la causa principal",
           "No lo hace; la terapia ignora las emociones"
         ],
         "explanation": "Muchos adultos cargan vergüenza y autoestigma acumulados que afectan al ánimo y la participación, así que la terapia los trabaja junto con el habla. Es una consecuencia que hay que abordar, no la causa de la tartamudez."
@@ -263,7 +263,7 @@
           "La parte visible es pequeña; la oculta es la mayor",
           "La tartamudez se disuelve del todo con suficiente práctica diaria"
         ],
-        "explanation": "Lo que quien escucha ve u oye es solo una parte. El resto, la vergüenza, el miedo y la evitación, queda oculto y a menudo aumenta la tensión y el esfuerzo de la tartamudez."
+        "explanation": "Lo que quien escucha ve u oye es solo una parte. La vergüenza, el miedo y la evitación quedan ocultos y a menudo aumentan la tensión y el esfuerzo de la tartamudez."
       },
       "q4": {
         "question": "Evitar constantemente las palabras temidas puede hacer que la tartamudez sea más difícil de manejar con el tiempo.",
@@ -277,13 +277,13 @@
           "Está prácticamente curada a estas alturas",
           "En realidad solo tartamudea en momentos muy poco frecuentes"
         ],
-        "explanation": "La evitación puede enmascarar la gravedad real. La tartamudez encubierta y oculta puede ser tan importante como la que se ve abiertamente."
+        "explanation": "La evitación puede enmascarar la gravedad real. La tartamudez encubierta puede ser tan importante como la que se ve abiertamente."
       },
       "q6": {
         "question": "La terapia ayuda a la persona a alejarse de la evitación y avanzar hacia:",
         "options": [
           "Un ocultamiento de la tartamudez aún mayor que hasta ahora",
-          "La aproximación: tartamudear abiertamente y revelarlo",
+          "La aproximación, tartamudear abiertamente y revelarlo",
           "Hablar solo cuando uno se siente fluido",
           "Quedarse en silencio en situaciones difíciles"
         ],
@@ -305,29 +305,29 @@
     "see_results": "Ver resultados",
     "correct": "¡Correcto!",
     "incorrect": "No del todo",
-    "encouragement": "Tómate tu tiempo. Esto es para aprender.",
+    "encouragement": "Tómate tu tiempo.",
     "results": {
-      "title": "¡Cuestionario completo!",
+      "title": "¡Cuestionario completado!",
       "score": "Acertaste {{correct}} de {{total}}",
-      "passing": "Entiendes bien este tema.",
-      "needs_review": "Revisemos un poco más antes de continuar. Aprender lleva tiempo.",
+      "passing": "Conoces bien este tema.",
+      "needs_review": "Repasa las explicaciones de abajo e inténtalo de nuevo.",
       "retry": "Intentar de nuevo",
       "continue": "Continuar",
-      "needs_review_warm": "Algunos temas para repasar. Revisa las explicaciones a continuación e inténtalo de nuevo cuando quieras.",
+      "needs_review_warm": "Algunos puntos para repasar. Lee las explicaciones de abajo e inténtalo de nuevo.",
       "review_title": "Revisión de preguntas",
       "title_passed": "¡Muy bien!",
-      "title_review": "¡Casi lo logras!",
-      "save_failed": "Tus respuestas se verificaron localmente pero no se pudieron guardar. Inténtalo de nuevo cuando tengas conexión."
+      "title_review": "¡Ya casi!",
+      "save_failed": "Tus respuestas se han revisado, pero no se pudieron guardar. Inténtalo de nuevo cuando tengas conexión."
     },
     "correct_answer_label": "Respuesta correcta",
     "your_answer_label": "Tu respuesta",
     "passed": "¡Muy bien!",
-    "almost_there": "¡Casi lo logras!",
-    "review_hint": "Algunos temas para repasar. Es parte del aprendizaje. Revisa las explicaciones e intenta de nuevo cuando quieras.",
+    "almost_there": "¡Ya casi!",
+    "review_hint": "Algunos puntos para repasar. Lee las explicaciones e inténtalo de nuevo cuando quieras.",
     "try_again": "Repasar y practicar de nuevo",
-    "no_questions": "No hay preguntas configuradas para este paso.",
+    "no_questions": "Todavía no hay preguntas para este paso.",
     "question_of": "Pregunta {{current}} de {{total}}",
-    "exercise_quiz_encouragement": "Sin prisa, tómate tu tiempo.",
+    "exercise_quiz_encouragement": "Ve a tu ritmo.",
     "pick_answer": "Elige primero una respuesta."
   }
 }

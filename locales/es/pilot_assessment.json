@@ -8,18 +8,18 @@
   "step_monologue": "Habla libre",
   "reading": {
     "title": "Lectura en voz alta",
-    "instruction": "Lee el texto a continuación en voz alta, a tu ritmo natural. Grabaremos un vídeo mientras lees.",
+    "instruction": "Lee el texto de abajo en voz alta, a tu ritmo natural. Grabaremos un vídeo mientras lees.",
     "text": "El viento norte y el sol discutían cuál de los dos era el más fuerte, cuando acertó a pasar un viajero envuelto en una capa. Al verlo, se pusieron de acuerdo en que aquel que primero consiguiera obligar al viajero a quitarse la capa sería considerado el más fuerte. El viento norte comenzó a soplar con mucha furia, pero cuanto más soplaba, más se arropaba el viajero con su capa, hasta que el viento norte desistió. El sol brilló entonces con todo su esplendor, e inmediatamente el viajero se quitó la capa. El viento norte tuvo así que reconocer la superioridad del sol."
   },
   "monologue": {
     "title": "Habla libre",
-    "instruction": "Cuéntanos qué te interesa y te sugeriremos temas para hablar libremente. No hay respuestas correctas o incorrectas.",
+    "instruction": "Cuéntanos de qué te gusta hablar y te sugerimos algunos temas.",
     "interest_label": "¿De qué te gustaría hablar?",
     "interest_placeholder": "ej.: cocina, viajes, deportes...",
     "suggest": "Sugerir temas",
     "or_pick": "o elige uno:",
     "pick_topic": "Aquí tienes algunas ideas. Elige una o habla libremente:",
-    "loading_topics": "Buscando sugerencias de temas...",
+    "loading_topics": "Buscando temas...",
     "topics_error": "No se pudieron cargar los temas. Inténtalo de nuevo.",
     "quick_cooking": "Cocina",
     "quick_travel": "Viajes",
@@ -30,7 +30,7 @@
     "quick_pets": "Mascotas"
   },
   "recording": {
-    "duration_hint": "Tu grabación debe tener entre 2 y 3 minutos.",
+    "duration_hint": "Intenta grabar entre 2 y 3 minutos.",
     "idle_hint": "La vista previa de la cámara aparecerá aquí",
     "start": "Iniciar grabación",
     "stop": "Detener grabación",
@@ -38,33 +38,33 @@
     "continue": "Continuar",
     "submit": "Enviar grabación",
     "uploading": "Enviando...",
-    "upload_error": "La grabación no se envió. Verifica tu conexión e inténtalo de nuevo.",
-    "too_short": "Esta grabación tiene menos de 2 minutos. Recomendamos 2–3 minutos para mejores resultados.",
+    "upload_error": "La grabación no se envió. Comprueba tu conexión e inténtalo de nuevo.",
+    "too_short": "Esta grabación dura menos de 2 minutos. Lo ideal es entre 2 y 3 minutos.",
     "confirm_short_title": "Grabación corta",
-    "confirm_short_body": "Tu grabación tiene menos de los 2 minutos recomendados. ¿Quieres enviarla de todos modos, o seguir grabando?",
-    "confirm_short_submit": "Enviar de todos modos",
+    "confirm_short_body": "Esta grabación dura menos de 2 minutos. ¿Quieres enviarla igualmente o seguir grabando?",
+    "confirm_short_submit": "Enviar igualmente",
     "confirm_short_cancel": "Seguir grabando",
-    "min_reached": "Has pasado la marca de los 2 minutos. Puedes detenerte cuando quieras.",
+    "min_reached": "Has pasado los 2 minutos. Puedes parar cuando quieras.",
     "min_remaining": "Continúa. Faltan {{time}} para los 2 minutos"
   },
   "thank_you": {
     "title": "¡Gracias, {{name}}!",
-    "message": "Hemos recibido ambas grabaciones. Tu terapeuta las revisará y se pondrá en contacto pronto.",
-    "message_named": "Hemos recibido ambas grabaciones. {{therapist}} las revisará y se pondrá en contacto pronto.",
-    "stay_message": "Puedes cerrar esta página. Te avisaremos cuando tu acceso a la plataforma esté listo.",
+    "message": "Hemos recibido tus dos grabaciones. Tu terapeuta las revisará y se pondrá en contacto contigo pronto.",
+    "message_named": "Hemos recibido tus dos grabaciones. {{therapist}} las revisará y se pondrá en contacto contigo pronto.",
+    "stay_message": "Puedes cerrar esta página. Te avisaremos cuando tu acceso esté listo.",
     "logout": "Cerrar sesión",
     "go_to_app": "Ir a la aplicación"
   },
   "control_group": {
     "title": "Tu inscripción está confirmada, {{name}}",
-    "message": "Hemos recibido tus grabaciones. ¡Gracias por participar en este estudio! Tu terapeuta se pondrá en contacto sobre tu plan de práctica.",
-    "message_named": "Hemos recibido tus grabaciones. ¡Gracias por participar en este estudio! {{therapist}} se pondrá en contacto sobre tu plan de práctica.",
-    "practice_hint": "No necesitas hacer nada más aquí por ahora. Nos pondremos en contacto cuando el período del estudio haya concluido.",
-    "contact_hint": "¿Preguntas? Contacta directamente con tu terapeuta.",
-    "contact_hint_named": "¿Preguntas? Contacta directamente con {{therapist}}."
+    "message": "Hemos recibido tus grabaciones. Gracias por participar en este estudio. Tu terapeuta se pondrá en contacto contigo sobre tu plan de práctica.",
+    "message_named": "Hemos recibido tus grabaciones. Gracias por participar en este estudio. {{therapist}} se pondrá en contacto contigo sobre tu plan de práctica.",
+    "practice_hint": "No tienes que hacer nada más por ahora. Nos pondremos en contacto cuando termine el estudio.",
+    "contact_hint": "¿Tienes dudas? Contacta directamente con tu terapeuta.",
+    "contact_hint_named": "¿Tienes dudas? Contacta directamente con {{therapist}}."
   },
   "errors": {
-    "load_failed": "Algo salió mal al cargar la evaluación. Actualiza la página.",
+    "load_failed": "La evaluación no se cargó. Actualiza la página.",
     "submit_failed": "No se pudo guardar tu progreso. Inténtalo de nuevo."
   }
 }

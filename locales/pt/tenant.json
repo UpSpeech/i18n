@@ -3,10 +3,10 @@
     "organization_settings": "Definições da organização",
     "organization_name": "Nome da organização",
     "organization_name_placeholder": "Nome da tua organização",
-    "organization_name_help": "Este é o nome de apresentação da tua organização",
+    "organization_name_help": "Nome apresentado para a tua organização.",
     "organization_slug": "Identificador da organização",
     "organization_slug_placeholder": "minha-organizacao",
-    "organization_slug_help": "Usado para identificar a organização (apenas letras, números e traços)",
+    "organization_slug_help": "Apenas letras, números e hífenes.",
     "save_settings": "Guardar definições",
     "settings_updated": "Definições atualizadas",
     "organization_info": "Informações da organização",
@@ -19,8 +19,8 @@
     "therapists": "Terapeutas",
     "clients": "Pacientes",
     "team_members": "Membros da equipa",
-    "no_team_members": "Nenhum membro da equipa encontrado",
-    "view_all_members": "Ver os {{count}} membros restantes",
+    "no_team_members": "Sem membros na equipa",
+    "view_all_members": "Ver mais {{count}}",
     "quick_actions": "Ações rápidas",
     "manage_users": "Gerir utilizadores",
     "manage_users_description": "Quem está na equipa, e o que cada um pode fazer",
@@ -53,25 +53,25 @@
       "website_placeholder": "https://www.exemplo.com",
       "footer_text": "Texto de rodapé",
       "footer_text_helper": "Aparece no fim de cada relatório.",
-      "footer_text_placeholder": "Texto personalizado a aparecer nos relatórios",
+      "footer_text_placeholder": "Texto para o rodapé dos relatórios",
       "name": "Nome da organização",
       "slug": "Slug",
       "report_contact_tenant": "O email de contacto da organização"
     },
     "select_tenant": "Selecionar organização",
-    "select_tenant_placeholder": "Escolhe uma organização para gerir definições",
-    "system_tenant_notice": "Esta é a organização do sistema. As definições aqui estão vazias ou têm valores padrão.",
+    "select_tenant_placeholder": "Escolhe uma organização",
+    "system_tenant_notice": "Organização do sistema. As definições aqui estão vazias ou têm valores predefinidos.",
     "tenant": {
       "branding": {
         "contact_email_placeholder": "contacto@exemplo.com",
         "contact_phone_placeholder": "+351 123 456 789",
-        "footer_text_placeholder": "Texto personalizado a aparecer nos relatórios",
+        "footer_text_placeholder": "Texto para o rodapé dos relatórios",
         "website_placeholder": "https://www.exemplo.com"
       }
     },
     "errors": {
-      "logo_delete_failed": "Falha ao eliminar logótipo",
-      "logo_upload_failed": "Falha ao carregar logótipo"
+      "logo_delete_failed": "Não foi possível eliminar o logótipo. Tenta novamente.",
+      "logo_upload_failed": "Não foi possível carregar o logótipo. Tenta novamente."
     },
     "logo_deleted": "Logótipo eliminado"
   },
@@ -86,7 +86,7 @@
     "organization_name_placeholder": "Nome da organização",
     "organization_slug": "Identificador da organização",
     "organization_slug_placeholder": "minha-organizacao",
-    "organization_slug_help": "Usado para identificar a organização (apenas letras, números e traços)",
+    "organization_slug_help": "Apenas letras, números e hífenes.",
     "slug": "Identificador",
     "users": "Utilizadores",
     "status": "Estado",
@@ -99,7 +99,7 @@
     "tenant_created": "Organização criada",
     "tenant_updated": "Organização atualizada",
     "no_tenants": "Nenhuma organização encontrada",
-    "no_tenants_description": "Cria a tua primeira organização para começares a gerir o sistema.",
+    "no_tenants_description": "Cria uma organização para começar.",
     "entity_tenant": "Organização",
     "general_practice_label": "Consultório independente (terapeuta a solo)",
     "therapist_email_label": "Email do terapeuta",

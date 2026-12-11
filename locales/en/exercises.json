@@ -12,8 +12,8 @@
       "starter_postponement": "Starter/Postponement",
       "technique": "Technique"
     },
-    "video_required": "Video recording required for escape behaviours",
-    "escape_requires_video": "Note: Escape behaviours require video recordings",
+    "video_required": "Escape behaviours need a video recording",
+    "escape_requires_video": "Escape behaviours can only be marked on video recordings.",
     "cluster_count": "{{count}} clusters",
     "cluster_count_one": "{{count}} cluster",
     "cluster_label": "{{count}} annotations",
@@ -40,17 +40,17 @@
   "assign_exercise": "Assign exercise",
   "my_exercises": {
     "active_days": "Active days",
-    "subtitle": "Practice exercises assigned by your therapist",
-    "subtitle_named": "Practice exercises assigned by {{therapist}}",
+    "subtitle": "Exercises assigned by your therapist",
+    "subtitle_named": "Exercises assigned by {{therapist}}",
     "subtitle_therapist": "Track exercises you've assigned to your patients",
-    "subtitle_admin": "Monitor all exercise assignments across your organisation",
-    "no_exercises": "No exercises found",
-    "no_active_exercises": "You have no active exercises. Check back later.",
-    "no_active_exercises_therapist": "No patient assignments found. Assign exercises from the Exercise Library.",
-    "no_active_exercises_admin": "No exercise assignments found in your organisation.",
+    "subtitle_admin": "See all exercise assignments across your organisation",
+    "no_exercises": "No exercises assigned yet",
+    "no_active_exercises": "No active exercises right now. Check back later.",
+    "no_active_exercises_therapist": "No exercises assigned yet. Pick one from the Exercise Library.",
+    "no_active_exercises_admin": "No exercises assigned in your organisation yet.",
     "no_completed_exercises": "No completed exercises yet.",
-    "no_completed_exercises_therapist": "No completed exercises found for your patients.",
-    "try_different_filter": "Try changing the filter to see more exercises.",
+    "no_completed_exercises_therapist": "None of your patients have completed an exercise yet.",
+    "try_different_filter": "Try another filter to see more exercises.",
     "statistics": {
       "total_assigned": "Total assigned",
       "completed": "Completed",
@@ -74,7 +74,7 @@
       "description": "Description",
       "instructions": "Instructions",
       "your_notes": "Your notes (optional)",
-      "your_notes_placeholder": "Add your thoughts, progress, or any questions...",
+      "your_notes_placeholder": "Write down thoughts, progress, or questions...",
       "patient_notes": "Patient notes",
       "patient_notes_placeholder": "No notes from patient",
       "advice_from_therapist": "Advice from your therapist",
@@ -133,14 +133,14 @@
       "annotate": "Annotate",
       "view_details": "View details",
       "hide_details": "Hide details",
-      "scheduled": "Scheduled for completion",
+      "scheduled": "Scheduled",
       "video": "Video",
       "audio": "Audio",
       "disfluency": "disfluency",
       "disfluencies": "disfluencies"
     },
     "progress_chart": {
-      "no_data": "No completion data available yet",
+      "no_data": "No practice data yet",
       "disfluency_trend": "Disfluency trend",
       "perceived_difficulty": "Perceived difficulty",
       "improving": "Improving",
@@ -166,11 +166,11 @@
       "completed": "completed",
       "target_reached_message": "Target reached",
       "overdue": "Overdue",
-      "overdue_encouragement": "The deadline has passed. You can still finish the remaining exercises.",
-      "overdue_encouragement_named": "The deadline has passed. You can still finish the remaining exercises.",
+      "overdue_encouragement": "The deadline has passed. Finish the remaining exercises when you're ready.",
+      "overdue_encouragement_named": "The deadline has passed. Finish the remaining exercises when you're ready.",
       "day_streak": "{{count}} day streak",
       "completion_history": "Completion history",
-      "no_completions": "No completions yet. Start your first exercise!",
+      "no_completions": "Nothing completed yet. Start your first exercise.",
       "no_completions_recorded": "No completions recorded",
       "last_completed": "Last completed",
       "completion_number": "Completion #{{number}}",
@@ -237,35 +237,35 @@
     "mini_game": "Mini game",
     "mini_game_placeholder": "Select a mini game",
     "assign_daily_exercise": "Assign daily exercise",
-    "assignment_description": "Create a daily exercise assignment for your patient(s)",
+    "assignment_description": "Assign a daily exercise to your patients",
     "select_all": "Select all",
     "selected_count": "{{selected}}/{{total}} selected",
     "selected_patient": "Selected patient",
     "create_mini_game": "Create mini game",
-    "filter_by_tenant": "Filter by tenant",
-    "all_tenants": "All tenants",
+    "filter_by_tenant": "Filter by organisation",
+    "all_tenants": "All organisations",
     "created_by": "Created by {{name}}",
     "upspeech_team": "UpSpeech team",
     "patients": "Patients",
     "patients_helper": "Select one or more patients to assign this exercise",
     "start_date": "Start date",
     "deadline_label": "Deadline",
-    "deadline_helper": "Target completion date (soft deadline)",
+    "deadline_helper": "Target date (flexible)",
     "expected_completions_label": "Expected completions",
-    "expected_completions_helper": "How many times should the patient complete this exercise? (One per day)",
+    "expected_completions_helper": "How many times should the patient do this exercise? One per day.",
     "advice_for_patient": "Advice for patient",
     "advice_helper": "Optional message or instructions for the patient",
     "advice_placeholder": "e.g., Focus on slow, gentle speech and remember to breathe...",
-    "video_file_validation_format": "Please select an MP4 or WebM video file",
-    "video_file_validation_size": "Video file must be less than 100MB",
+    "video_file_validation_format": "Choose an MP4 or WebM video file.",
+    "video_file_validation_size": "Video must be under 100 MB.",
     "title_label": "Title",
-    "title_placeholder": "Enter mini game title",
+    "title_placeholder": "Enter a title",
     "description_placeholder": "Brief description of the mini game",
     "instructions_placeholder": "Detailed instructions for the patient",
-    "no_mini_games": "No mini games found",
-    "no_description": "No description available",
+    "no_mini_games": "No mini games yet",
+    "no_description": "No description",
     "no_match": "No mini games match your filters",
-    "try_adjusting_filters": "Try adjusting your search criteria",
+    "try_adjusting_filters": "Try changing your search or filters.",
     "filters": {
       "difficulty": "Difficulty",
       "all_difficulties": "All difficulties",
@@ -311,15 +311,15 @@
       "update_button": "Update mini game",
       "create_button": "Create mini game",
       "delete_title": "Delete mini game",
-      "delete_confirmation_message": "Are you sure you want to delete \"{{title}}\"? This action cannot be undone."
+      "delete_confirmation_message": "Delete \"{{title}}\"? This can't be undone."
     },
-    "videos_step_description": "You can upload a personalised demonstration video for each patient, or skip this step.",
+    "videos_step_description": "Upload a demo video for each patient, or skip this step.",
     "record_video": "Record video",
     "replace_video": "Replace video",
     "remove_video": "Remove video",
     "upload_video": "Upload video",
     "no_video_selected": "No video selected",
-    "review_assignments": "Please review the assignments before confirming.",
+    "review_assignments": "Check the assignments before confirming.",
     "video_attached": "✓ Video attached",
     "exercise_label": "Exercise:",
     "advice_label": "Advice:",
@@ -331,7 +331,7 @@
     "step_2_title": "Step 2: Add reference videos (optional)",
     "step_3_title": "Step 3: Review & confirm",
     "video_upload_success": "Reference video uploaded",
-    "confirm_remove_video": "Are you sure you want to remove this reference video?",
+    "confirm_remove_video": "Remove this reference video?",
     "video_remove_success": "Reference video removed",
     "video_record_success": "Reference video recorded and uploaded",
     "record_reference_video": "Record reference video",
@@ -349,7 +349,7 @@
     "import_defaults": {
       "button": "Import starter exercises",
       "importing": "Importing...",
-      "description": "Start with 17 curated stuttering therapy exercises that cover the main techniques.",
+      "description": "Add 17 ready-made stuttering therapy exercises for the main techniques.",
       "success": "Imported {{count}} starter exercises",
       "all_exist": "All starter exercises already exist"
     },
@@ -357,22 +357,22 @@
     "confirm_assign_one": "Confirm & assign to {{count}} patient",
     "record_video_for": "Record video for {{name}}",
     "validation": {
-      "deadline_after_start": "Deadline must be after start date",
+      "deadline_after_start": "Deadline must be after the start date.",
       "deadline_required": "Deadline is required",
       "expected_completions_range": "Expected completions must be between 1 and 100",
-      "select_mini_game": "Please select a mini game",
-      "select_patient": "Please select at least one patient",
+      "select_mini_game": "Select a mini game.",
+      "select_patient": "Select at least one patient.",
       "start_date_required": "Start date is required"
     },
     "subtitle": "Daily practice exercises for your patients",
-    "assignment_partial_failure": "Some assignments could not be created: {{names}}. The rest were assigned. Retry to send just these."
+    "assignment_partial_failure": "Couldn't assign to {{names}}. Everyone else got theirs. Try again to send just these."
   },
   "completion": {
-    "recording_interrupted": "Recording was interrupted. Please try again.",
+    "recording_interrupted": "The recording stopped unexpectedly. Try again.",
     "reference_video": "Reference video",
-    "watch_reference": "Watch the reference video to understand the exercise.",
+    "watch_reference": "Watch the reference video to see how the exercise works.",
     "continue_to_annotate": "Save & continue to annotate",
-    "record_demonstration_help": "Record a demonstration video to help your patient understand the exercise.",
+    "record_demonstration_help": "Record a short demo showing your patient how to do the exercise.",
     "max_duration": "Maximum duration: {{duration}} seconds.",
     "re_record": "Re-record",
     "use_video": "Use this video",
@@ -385,8 +385,8 @@
     "start_recording": "Start recording",
     "stop_recording": "Stop recording",
     "recording_in_progress": "Recording in progress...",
-    "requesting_permissions": "Requesting camera/microphone access...",
-    "mic_ready": "Microphone ready. Click below to start",
+    "requesting_permissions": "Asking for camera and microphone access...",
+    "mic_ready": "Microphone ready. Press start when you're ready.",
     "delete_recording": "Delete & re-record",
     "primary_disfluencies": "Primary disfluencies",
     "secondary_behaviors": "Secondary behaviours",
@@ -411,11 +411,11 @@
       "avoidance": "Avoidance"
     },
     "errors": {
-      "submit_failed": "Failed to submit exercise completion. Please try again."
+      "submit_failed": "Couldn't save your exercise. Try again."
     },
     "record_reference_video": "Record reference video",
-    "camera_permission_error": "Failed to access camera and microphone. Please check permissions.",
-    "recording_start_error": "Failed to start recording. Please try again."
+    "camera_permission_error": "Couldn't access your camera and microphone. Check your permissions.",
+    "recording_start_error": "Couldn't start recording. Try again."
   },
   "upload_title": {
     "self_recording": "Self-recording: {{title}}",
@@ -454,7 +454,7 @@
       "review": {
         "label": "Review & notes",
         "description": "Review your annotations, add notes, and make adjustments.",
-        "empty": "No annotations yet. Go back to the Mark phase to add some."
+        "empty": "No annotations yet. Go back to Mark to add some."
       },
       "nav": {
         "back_to_mark": "Back to mark",
@@ -504,29 +504,29 @@
     },
     "phases": {
       "watch": {
-        "description": "Watch this video from beginning to end. Notice how speech flows naturally, and how moments of stuttering appear. There is nothing to do yet, just observe with curiosity.",
+        "description": "Watch the video from start to finish. Notice how speech flows and where moments of stuttering show up. Just watch for now.",
         "continue": "I'm ready to continue",
         "continue_he": "I'm ready to continue",
         "continue_she": "I'm ready to continue",
-        "revisit_hint": "You can return to re-watch at any point."
+        "revisit_hint": "Re-watch any time."
       },
       "identify_primary": {
         "description": "Play the video and tap a button whenever you notice a primary disfluency.",
-        "tip": "It's okay to miss some. This is about building awareness, not perfection.",
-        "empty": "Play the video and mark what you notice. Take your time.",
+        "tip": "Mark the moments you catch. Noticing them is the whole skill.",
+        "empty": "Play the video and mark what you notice.",
         "continue": "Continue to classification",
         "submit": "Complete identification"
       },
       "classify": {
-        "description": "Review each moment you marked. For each one, note whether the disfluency was short or long, and whether you noticed soft or tense muscle involvement.",
+        "description": "Review each moment you marked. Note whether it was short or long, and soft or tense.",
         "progress": "{{completed}} of {{total}} moments classified",
         "all_done": "All moments classified. Nice work.",
         "continue": "Continue to secondary behaviours",
         "nothing_to_classify": "No primary disfluencies to classify. Continue when you're ready."
       },
       "identify_secondary": {
-        "description": "Watch the video once more and look for secondary behaviours: movements or strategies that accompany stuttering.",
-        "tip": "Secondary behaviours are subtle. It is perfectly fine to mark none.",
+        "description": "Watch the video again and mark any secondary behaviours, like extra movements or habits during stuttering.",
+        "tip": "Secondary behaviours can be subtle. Leave this blank if you don't spot any.",
         "submit": "Complete identification"
       },
       "nav_label": "Exercise phases",
@@ -544,15 +544,15 @@
     },
     "default_instructions": "Watch the video and identify moments of disfluency.",
     "identified_moments_count": "Identified moments ({{count}})",
-    "marker_hint": "Click to seek, double-click to remove",
+    "marker_hint": "Click to jump here, double-click to remove",
     "notes_placeholder": "Add notes about this moment (optional)...",
     "primary_disfluencies": "Primary",
-    "record_yourself_description": "Record a short video of yourself speaking. You'll then review it to identify moments of disfluency.",
+    "record_yourself_description": "Record a short video of yourself speaking, then watch it back to mark moments of disfluency.",
     "record_yourself_title": "Record yourself speaking",
     "secondary_behaviors": "Secondary behaviours",
     "clip_rounds": {
       "round_counter": "Round {{current}} / {{total}}",
-      "identify_description": "Watch this short clip and tap a button whenever you notice a disfluency. If there is nothing to mark, that's fine.",
+      "identify_description": "Watch this short clip and tap a button whenever you notice a disfluency. Skip if you don't hear any.",
       "classify_description": "For each moment you marked, note whether it was short or long, and soft or tense.",
       "mark_label": "Mark a disfluency",
       "empty": "Watch the clip and mark what you notice.",
@@ -561,12 +561,12 @@
       "next_clip": "Next clip",
       "finish": "Finish",
       "empty_pool_title": "No clips available yet",
-      "empty_pool_description": "Practice clips are not ready for this exercise yet. Check back later.",
-      "identify_desc": "Watch this short clip and tap a button whenever you notice a disfluency. If there's nothing to mark, that's fine.",
+      "empty_pool_description": "Practice clips aren't ready for this exercise yet. Check back later.",
+      "identify_desc": "Watch this short clip and tap a button whenever you notice a disfluency. Skip if you don't hear any.",
       "identified_count": "Marked moments ({{count}})",
       "empty_pool_desc": "Practice clips aren't ready for this exercise yet. Check back later.",
       "loading": "Loading clips…",
-      "error": "We couldn't load the clips. Please try again.",
+      "error": "Couldn't load the clips. Try again.",
       "retry": "Try again"
     },
     "adjust_time": "Adjust",
@@ -591,7 +591,7 @@
     "stop_recording": "Stop recording",
     "delete_recording": "Delete & re-record",
     "recording_saved": "Recording saved",
-    "text_placeholder": "Take a moment to reflect and write your thoughts here...",
+    "text_placeholder": "Write your thoughts here...",
     "characters": "{{count}} characters",
     "characters_one": "{{count}} character",
     "good_length": "Good length.",
@@ -599,7 +599,7 @@
     "video_recorded": "Video recorded",
     "text_written": "Written reflection",
     "submit": "Submit reflection",
-    "default_instructions": "Take a moment to reflect on your experience.",
+    "default_instructions": "Reflect on how that went.",
     "complete": "Reflection submitted",
     "placeholder": "Write your reflection here...",
     "or_record": "Or record your answer",
@@ -634,7 +634,7 @@
     "phase_hold_desc": "Keep holding.",
     "phase_hold_duration_desc": "Keep holding for {{remaining}} more seconds.",
     "press_and_hold": "Press & hold",
-    "hold_description": "We'll guide you through {{cycles}} holding moments. Press and hold whenever you feel a stuttering moment.",
+    "hold_description": "You'll practise {{cycles}} holding moments. Press and hold whenever you feel a stutter.",
     "duration_target": "Hold for {{seconds}}s",
     "duration_target_desc": "Hold the moment for {{seconds}} seconds, then exit smoothly.",
     "practice_again": "Practise again",
@@ -647,9 +647,9 @@
       "easy_voluntary": "Easy voluntary stuttering",
       "voluntary_with_force": "Voluntary stuttering with tension",
       "voluntary_without_force": "Voluntary stuttering without tension",
-      "easy_voluntary_desc": "Practise easy repetitions. Mark when you're doing voluntary (controlled) stuttering.",
-      "voluntary_with_force_desc": "Exaggerate the tension. Press the Tension button when you start adding tension, and Release when you let go.",
-      "voluntary_without_force_desc": "Same stuttering moments, but now soft and controlled. Mark the moments to show your control."
+      "easy_voluntary_desc": "Practise easy repetitions and mark each voluntary stutter.",
+      "voluntary_with_force_desc": "Exaggerate the tension. Press Tension as you tighten up, and Release when you let go.",
+      "voluntary_without_force_desc": "Same stuttering moments, now soft and easy. Mark each one as you go."
     },
     "ready_desc": "Start recording and practise voluntary stuttering. Use the button to mark your moments.",
     "ready_force_desc": "Start recording and use the buttons below to mark when you're adding tension and when you release.",
@@ -666,7 +666,7 @@
     "hold_count": "Moments: {{count}}",
     "completed_no_moments": "Practice recorded",
     "duration_holds": "Duration: {{duration}}s • {{holds}} moments",
-    "no_moments_hint": "No moments were marked. Try holding the button during each stuttering moment.",
+    "no_moments_hint": "No moments marked. Hold the button during each stuttering moment.",
     "review_moments": "Review moments ({{count}})",
     "play_moment": "Play moment {{number}}",
     "hold_interval": "{{number}}: {{start}} → {{end}} ({{duration}}s)",
@@ -679,9 +679,9 @@
     "holding": "Stuttering..."
   },
   "journal": {
-    "prompts_title": "Writing prompts to get you started",
+    "prompts_title": "Prompts to get you started",
     "mood_label": "How are you feeling right now?",
-    "placeholder": "Take your time. Write freely about your thoughts and feelings...",
+    "placeholder": "Write freely about your thoughts and feelings...",
     "characters": "{{count}} characters",
     "characters_one": "{{count}} character",
     "min_length": "({{remaining}} more needed)",
@@ -721,8 +721,8 @@
       "medium": "Medium pause",
       "short": "Short pause",
       "very_long_desc": "Take a full 3-second pause. Breathe and relax.",
-      "medium_desc": "A comfortable 2-second pause. Feel the stillness.",
-      "short_desc": "A brief 1-second pause. Quick and natural."
+      "medium_desc": "A steady 2-second pause.",
+      "short_desc": "A brief, natural 1-second pause."
     },
     "progress_label": "Pauses completed",
     "target_reached": "Target reached!",
@@ -733,7 +733,7 @@
     "default_instructions": "Practise natural pausing in your speech.",
     "completed_no_pauses": "Practice recorded",
     "hold_to_pause": "Hold to pause",
-    "no_pauses_hint": "No pauses were marked. Try holding the button each time you pause in your speech.",
+    "no_pauses_hint": "No pauses marked. Hold the button each time you pause.",
     "pause_detail": "Pause {{number}}: {{time}} ({{duration}}s)",
     "pausing": "Pausing...",
     "play_pause": "Play pause {{number}}",
@@ -756,7 +756,7 @@
     "level_desc": {
       "1": "The other person is patient and supportive.",
       "2": "The other person is neutral and speaks at a normal pace.",
-      "3": "The other person is slightly rushed, creating realistic pressure."
+      "3": "The other person is slightly rushed, which adds realistic time pressure."
     },
     "scenario_ai_description": "{{aiDescription}} {{levelDesc}}",
     "prompts": {
@@ -782,11 +782,11 @@
     },
     "try_again": "Try again",
     "submit": "Submit practice",
-    "default_instructions": "Practise sharing about your speech in a safe space.",
+    "default_instructions": "Practise talking openly about your speech.",
     "levels": {
       "1": "The other person is patient and supportive.",
       "2": "The other person is neutral and speaks at a normal pace.",
-      "3": "The other person is slightly rushed, creating realistic pressure."
+      "3": "The other person is slightly rushed, which adds realistic time pressure."
     }
   },
   "generalisation": {
@@ -817,7 +817,7 @@
     "ready_hold_description": "Record yourself practising the scenario. Select a technique, then hold the button while using it.",
     "completed_no_techniques": "Practice recorded",
     "hold_technique": "Hold: {{technique}}",
-    "no_techniques_hint": "No techniques were marked. Try selecting a technique and holding the button while using it.",
+    "no_techniques_hint": "No techniques marked. Pick a technique and hold the button while you use it.",
     "play_technique": "Play technique {{number}}",
     "practice_again": "Practise again",
     "review_techniques": "Review techniques ({{count}})",
@@ -859,14 +859,14 @@
     "complete": "Reflection complete",
     "exercise_self_modeling_notes_label": "Reflection notes (optional)",
     "exercise_self_modeling_notes_placeholder": "What did you notice? How did you feel?",
-    "no_video": "No video recording available yet. Record a video through the web app first."
+    "no_video": "No video yet. Record one in the web app first."
   },
   "submissions": {
     "truncated_no_counts": "Some of your patients are not in this list. Pick a patient to see all of theirs.",
     "truncated": "Showing {{scanned}} of your patients. {{missing}} are not in this list. Pick a patient to see all of theirs.",
     "all_patients": "All patients",
     "page_title": "Submissions",
-    "page_subtitle": "Review all patient submissions across exercises, scenarios, and assessments",
+    "page_subtitle": "Review patient exercises, scenarios, and assessments",
     "filter_title": "Filter submissions",
     "select_patient": "Select a patient",
     "select_patient_description": "Choose a patient to view their submissions",
@@ -878,9 +878,9 @@
     "patient_nothing_yet_description": "{{name}} hasn't completed any exercises or activities yet.",
     "no_submissions_description": "This patient hasn't completed any exercises or activities yet.",
     "no_results": "No matching submissions",
-    "no_results_description": "No submissions match the current filters. Try adjusting your criteria.",
+    "no_results_description": "No submissions match these filters. Try changing them.",
     "loading_details": "Loading details...",
-    "loading_error": "Failed to load details",
+    "loading_error": "Couldn't load details.",
     "pause_line": "The AI now waits <value>{{seconds}} s</value> to reply",
     "pause_change": "Change",
     "pause_change_label": "Change how long the AI waits",
@@ -914,7 +914,7 @@
     "recording_count_one": "{{count}} recording",
     "recording_count_other": "{{count}} recordings",
     "recording_count": "{{count}} recording",
-    "empty": "No submissions found",
+    "empty": "No submissions yet",
     "empty_hint": "Submissions will appear here as patients complete exercises.",
     "no_patients_hint": "Once you have patients, their submissions will appear here."
   },
@@ -935,12 +935,12 @@
     "loading_topics": "Finding topics for you...",
     "new_passage": "New passage",
     "clear": "Clear",
-    "error": "Could not generate a passage. Try again.",
+    "error": "Couldn't create a passage. Try again.",
     "your_passage": "Your reading passage",
     "topic_interest_label": "What are you interested in?",
     "topic_interest_placeholder": "e.g., cooking, travel, sports...",
     "suggest_topics": "Suggest topics",
-    "topics_error": "Could not load topics. Try again.",
+    "topics_error": "Couldn't load topics. Try again.",
     "passage_length": "Length",
     "mode_words": "Practise words",
     "mode_words_desc": "Read random words to practise with",
@@ -957,7 +957,7 @@
   },
   "observation": {
     "default_instructions": "Watch the video carefully, then rate the communicator on each dimension.",
-    "encouragement": "There are no right or wrong answers. Rate what you observe.",
+    "encouragement": "Rate what you notice in the video.",
     "grid_title": "Observation grid",
     "progress": "{{rated}} of {{total}} rated",
     "submit": "Save observation",
@@ -997,7 +997,7 @@
       "poor_quality": "Poor audio/video quality",
       "other": "Other reason"
     },
-    "other_describe": "Please describe",
+    "other_describe": "Tell us what happened",
     "comment_placeholder": "Tell us more...",
     "re_record": "Re-record",
     "skip": "Skip",
@@ -1052,7 +1052,7 @@
     "technique_submit": "Submit recording",
     "speech_rate_warmup_reading": {
       "title": "Slow reading warm-up",
-      "pause_legend": "Each break is a pause: hold it, and stretch the syllables on either side.",
+      "pause_legend": "Each break is a pause. Hold it, and stretch the syllables on either side.",
       "passage": [
         "The morning sun",
         "came in slowly",
@@ -1066,7 +1066,7 @@
       "with_tension": "With tension",
       "without_tension": "Without tension",
       "soften_only": "Soften only",
-      "hint": "Say each one twice: first with tension, then let it go soft. At sentence level, soften only the hard word.",
+      "hint": "Say each one twice, first with tension and then soft. In sentences, soften only the hard word.",
       "levels": [
         {
           "label": "Syllables",
@@ -1105,7 +1105,7 @@
       "sentences": "Sentences",
       "pictures": "Pictures",
       "picture_alt": "Picture {{n}}",
-      "picture_failed": "This picture could not load."
+      "picture_failed": "Couldn't load this picture."
     }
   },
   "homework": {
@@ -1129,7 +1129,7 @@
     "video_choose": "Choose a video",
     "video_replace": "Replace video",
     "video_remove": "Remove video",
-    "video_failed": "The exercise is assigned, but the video did not upload. Try again, or close and add it later.",
+    "video_failed": "The exercise is assigned, but the video didn't upload. Try again, or add it later.",
     "video_helper": "Optional. MP4 or WebM, up to 100 MB. The caregiver watches it before the first try.",
     "dose": "Dose",
     "dose_helper": "How much practice, over how long.",
@@ -1168,7 +1168,7 @@
     "days_title": "Which days suit you?",
     "days_hint": "Pick {{count}} days. You can change them any time.",
     "days_hint_one": "Pick {{count}} day. You can change it any time.",
-    "days_save_failed": "The days did not save. Try again.",
+    "days_save_failed": "Couldn't save those days. Try again.",
     "sessions_progress": "{{done}} of {{total}} practices",
     "practised_button": "We practised today",
     "already_today": "Already reported today. See you tomorrow.",
@@ -1182,7 +1182,7 @@
     "report_submit": "Send report",
     "report_thanks": "Thanks, that's one more",
     "report_thanks_hint": "{{child}}'s therapist sees how it went.",
-    "offapp_note": "Put the screen down for the practice itself. Come back here when you are done.",
+    "offapp_note": "Put the screen down while you practise. Come back when you're done.",
     "week_title": "This week",
     "week_sessions": "{{count}} practices reported this week",
     "week_sessions_one": "{{count}} practice reported this week",
@@ -1202,8 +1202,8 @@
     "next_tomorrow": "tomorrow",
     "homework_pill_times": "{{count}}× a week",
     "homework_pill_times_one": "{{count}}× a week",
-    "report_failed": "The report did not go through. Try again.",
-    "homework_offapp_note": "Put the phone down for the practice itself. Come back here when you are done.",
+    "report_failed": "Couldn't send the report. Try again.",
+    "homework_offapp_note": "Put the phone down while you practise. Come back when you're done.",
     "week_caption": "{{done}} days practised this week, {{planned}} chosen",
     "assigned": "Homework assigned"
   },
@@ -1244,7 +1244,7 @@
       "video_recordings_empty": "No video recordings yet.",
       "video_patient_records": "Patient records one when practising",
       "video_done": "Use these videos",
-      "video_load_error": "The videos could not be loaded.",
+      "video_load_error": "Couldn't load the videos.",
       "quiz_topic": "Topic",
       "quiz_set": {
         "what_is_stuttering": "What is stuttering?",
@@ -1257,8 +1257,8 @@
     "exercise_parameter_hold_target": "Hold target · {{count}}s"
   },
   "practice": {
-    "unavailable_title": "Practice is not set up for your clinic yet",
-    "unavailable_action": "Go to my journey"
+    "unavailable_title": "Practice isn't set up for your clinic yet",
+    "unavailable_action": "Go to my path"
   },
   "games": {
     "speech": {
@@ -1272,7 +1272,7 @@
       "bear": "Bear"
     },
     "no_pictures": "There are no pictures for this game yet.",
-    "pictures_failed": "The pictures could not be loaded.",
+    "pictures_failed": "Couldn't load the pictures.",
     "try_again": "Try again",
     "full_screen": "Play full screen",
     "exit_full_screen": "Exit full screen",
@@ -1495,7 +1495,7 @@
     "uploading": "Uploading recording...",
     "re_record": "Re-record",
     "written_answer_placeholder": "Write the answer here...",
-    "not_available": "This exercise type is not yet available in the mobile app. Please use the web app to complete it.",
+    "not_available": "This exercise isn't in the mobile app yet. Complete it in the web app.",
     "all_completed": "All completed",
     "n_completed": "{{count}} completed",
     "technique_practice_instructions": "Say it out loud, in your own words."

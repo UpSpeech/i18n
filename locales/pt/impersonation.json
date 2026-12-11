@@ -11,9 +11,9 @@
     "title": "Personificar utilizador",
     "target_user": "Utilizador alvo",
     "read_only_label": "Modo apenas leitura",
-    "read_only_description": "Pode navegar mas não pode fazer alterações",
-    "read_write_description": "As alterações serão guardadas permanentemente",
-    "read_write_warning": "As alterações feitas no modo leitura e escrita serão permanentes e não podem ser revertidas. Usa com cuidado.",
+    "read_only_description": "Podes navegar, mas não podes fazer alterações.",
+    "read_write_description": "As alterações ficam guardadas permanentemente.",
+    "read_write_warning": "As alterações no modo de leitura e escrita são permanentes e não podem ser desfeitas.",
     "confirm": "Iniciar personificação",
     "starting": "A iniciar...",
     "cancel": "Cancelar"

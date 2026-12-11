@@ -1,8 +1,8 @@
 {
   "title": "Programa-piloto",
-  "subtitle": "Painel operacional para monitorizar o envolvimento do piloto",
+  "subtitle": "Acompanha a participação, atividade e resultados do piloto.",
   "select_tenant": "Seleciona uma clínica para ver os dados do piloto",
-  "no_pilot_patients": "Nenhum paciente está marcado como 'no piloto' para esta clínica. Usa a secção de inscrição abaixo para adicionar participantes.",
+  "no_pilot_patients": "Ainda não há pacientes inscritos no piloto. Adiciona participantes em Inscrição no piloto abaixo.",
   "group_filter": {
     "label": "Grupo",
     "all": "Todos os grupos",
@@ -12,7 +12,7 @@
     "pilot_non_control": "Piloto (sem controlo)",
     "clear": "Limpar filtro de grupo"
   },
-  "show_all": "Mostrar todos {{count}}",
+  "show_all": "Mostrar os {{count}}",
   "show_less": "Mostrar menos",
   "tenant_label": "Clínica",
   "key_metrics": {
@@ -29,7 +29,7 @@
   },
   "immediate_risks": {
     "title": "Riscos imediatos",
-    "subtitle": "Pacientes inativos há 3+ dias que requerem atenção",
+    "subtitle": "Inativos há 3+ dias",
     "patient": "Paciente",
     "therapist": "Terapeuta",
     "days_inactive": "Dias de inatividade",
@@ -38,23 +38,23 @@
     "notify": "Notificar terapeuta",
     "never_active": "Nunca ativo",
     "empty": "Nenhum paciente em risco. Todos os participantes do piloto estão ativos.",
-    "info": "Pacientes sem qualquer atividade na plataforma (gravações, exercícios ou cenários concluídos) há 3 ou mais dias, ou que nunca estiveram ativos. Dias de inatividade mostra há quanto tempo foi a última atividade. Usa Notificar terapeuta para alertar o terapeuta atribuído sobre pacientes desligados."
+    "info": "Pacientes sem atividade (gravações, exercícios ou cenários concluídos) há 3 ou mais dias, ou nunca ativos."
   },
   "missing_feedback": {
     "title": "Feedback em falta",
-    "subtitle": "Submissões de exercícios sem revisão do terapeuta há 48+ horas",
+    "subtitle": "Submissões há 48+ horas à espera de revisão",
     "patient": "Paciente",
     "therapist": "Terapeuta",
     "time_since": "Em espera",
     "action": "Ação",
     "remind": "Lembrar terapeuta",
     "hours_ago": "há {{count}}h",
-    "empty": "Todas as submissões foram revistas, nenhum feedback pendente.",
-    "info": "Gravações de exercícios submetidas por pacientes que aguardam revisão do terapeuta há mais de 48 horas. Apenas gravações relacionadas com exercícios (mini-jogos, exercícios do percurso de aprendizagem) são monitorizadas aqui. O tempo de espera mostra as horas desde a submissão."
+    "empty": "Todas as submissões foram revistas.",
+    "info": "Gravações de exercícios (mini-jogos e percurso de aprendizagem) há mais de 48 horas à espera de revisão do terapeuta."
   },
   "weekly_activity": {
     "title": "Atividade semanal",
-    "subtitle": "Todos os pacientes do piloto, envolvimento desta semana",
+    "subtitle": "Atividade desta semana de todos os pacientes do piloto",
     "patient": "Paciente",
     "therapist": "Terapeuta",
     "sessions": "Sessões",
@@ -63,7 +63,7 @@
     "active": "Ativo",
     "at_risk": "Em risco",
     "dropping": "A desistir",
-    "info": "Estado de envolvimento semanal de todos os pacientes do piloto. Uma sessão é um conjunto de gravações de exercícios numa hora com pelo menos 3 minutos no total, um exercício de questionário concluído, ou uma sessão de cenário concluída. Estado: Ativo (2+ sessões), Em risco (1 sessão), A desistir (0 sessões)."
+    "info": "Uma sessão corresponde a 3+ minutos de gravações numa hora, um questionário concluído ou um cenário concluído. Ativo: 2+ sessões. Em risco: 1. A desistir: 0."
   },
   "high_performers": {
     "title": "Melhores desempenhos",
@@ -72,7 +72,7 @@
     "therapist": "Terapeuta",
     "sessions": "Sessões",
     "trend": "vs semana anterior",
-    "info": "Pacientes com 3 ou mais sessões de prática esta semana. A tendência compara o número de sessões desta semana com a semana anterior. Valores positivos indicam melhoria e 'new' significa que é a primeira semana qualificada."
+    "info": "Pacientes com 3+ sessões esta semana, em comparação com a semana anterior. 'new' indica a primeira semana com 3+ sessões."
   },
   "activity_overview": {
     "title": "Visão geral de atividade",
@@ -90,11 +90,11 @@
     "no_activity": "Nenhuma atividade registada para esta clínica.",
     "never_active": "Nunca",
     "pilot_badge": "Piloto",
-    "info": "Resumo de toda a atividade na plataforma dos pacientes do piloto (excluindo grupo de controlo). Monitoriza gravações de áudio, sessões de cenário concluídas e exercícios concluídos. Última atividade mostra a atividade mais recente de qualquer tipo. Tempo de prática é a duração total das gravações em minutos."
+    "info": "Toda a atividade dos pacientes do piloto, excluindo o grupo de controlo. O tempo de prática é a duração total das gravações em minutos."
   },
   "enrollment": {
     "title": "Inscrição no piloto",
-    "subtitle": "Alternar quais utilizadores participam no piloto",
+    "subtitle": "Escolhe que utilizadores participam no piloto",
     "name": "Nome",
     "email": "Email",
     "role": "Função",
@@ -128,7 +128,7 @@
     "subtitle": "Progresso da recolha de amostras de fala pré-piloto",
     "completed": "Concluído",
     "completed_at": "Concluído em",
-    "in_progress": "Em progresso",
+    "in_progress": "Em curso",
     "pending": "Pendente",
     "not_started": "Não iniciado",
     "status": "Estado",
@@ -138,7 +138,7 @@
     "request_new_tooltip": "Atribuir novas gravações de fala a todos os pacientes do piloto. Pacientes que já têm uma avaliação pendente são ignorados.",
     "requested": "Criada(s) {{count}} nova(s) avaliação(ões)",
     "confirm_title": "Solicitar novas gravações de fala?",
-    "confirm_message": "Isto irá atribuir uma nova avaliação de fala a cada paciente do piloto que ainda não tenha uma pendente. Os pacientes terão de gravar duas novas amostras de fala (leitura + monólogo) antes de poderem continuar a usar a plataforma.",
+    "confirm_message": "Atribui uma nova avaliação de fala aos pacientes do piloto sem nenhuma pendente. Terão de gravar duas amostras (leitura e monólogo) antes de continuar.",
     "confirm_button": "Solicitar gravações",
     "round_number": "Ronda {{count}}",
     "round_label": {
@@ -159,28 +159,28 @@
     "date_cleared": "Data de início do piloto removida",
     "clear_tooltip": "Remover data de início do piloto",
     "banner_title": "Define a data de início do piloto para desbloquear as analíticas",
-    "banner_subtitle": "Os gráficos de adesão, retenção e abandono começam a popular assim que o piloto tiver data de início."
+    "banner_subtitle": "Os gráficos de adesão, retenção e abandono aparecem assim que definires uma data de início."
   },
   "errors": {
     "load_failed": "Não foi possível carregar os dados do piloto. Verifica a ligação e tenta novamente.",
-    "notify_failed": "Falha ao enviar notificação",
-    "toggle_failed": "Falha ao atualizar estado do piloto",
-    "control_group_failed": "Falha ao atualizar estado do grupo de controlo",
-    "group_failed": "Falha ao atualizar grupo do piloto",
-    "request_failed": "Falha ao solicitar avaliações",
-    "start_failed": "Falha ao iniciar o piloto",
+    "notify_failed": "Não foi possível enviar a notificação.",
+    "toggle_failed": "Não foi possível atualizar o estado do piloto.",
+    "control_group_failed": "Não foi possível atualizar o estado do grupo de controlo.",
+    "group_failed": "Não foi possível atualizar o grupo do piloto.",
+    "request_failed": "Não foi possível solicitar as avaliações.",
+    "start_failed": "Não foi possível iniciar o piloto.",
     "retry": "Tentar novamente",
-    "end_failed": "Falha ao atualizar a data de fim do piloto",
-    "runs_failed": "Falha ao carregar os pilotos anteriores"
+    "end_failed": "Não foi possível atualizar a data de fim do piloto.",
+    "runs_failed": "Não foi possível carregar os pilotos anteriores."
   },
   "actions": {
-    "notification_sent": "Notificação registada (placeholder, nenhum email enviado)",
+    "notification_sent": "Notificação registada (nenhum email enviado ainda).",
     "refresh": "Atualizar",
     "export": "Exportar",
     "download_csv": "Transferir CSV",
     "copy_text": "Copiar como texto",
     "copied": "Copiado",
-    "copy_failed": "Falha ao copiar"
+    "copy_failed": "Não foi possível copiar"
   },
   "tabs": {
     "operations": "Operações",
@@ -191,7 +191,7 @@
     "past_pilots": "Pilotos anteriores"
   },
   "engagement": {
-    "note": "Utilização por grupo. As médias são por paciente inscrito no grupo (pacientes inativos contam como zero), para que grupos de tamanhos diferentes sejam comparáveis. Vê o separador Resultados para o significado de cada grupo.",
+    "note": "Utilização por grupo. As médias incluem pacientes inativos como zero para manter os grupos comparáveis. As definições dos grupos estão no separador Resultados.",
     "metric": "Métrica",
     "arms": {
       "intervention": "Intervenção",
@@ -236,7 +236,7 @@
   },
   "outcomes": {
     "no_data": "Ainda sem dados para esta medida.",
-    "arm_note": "Grupos: Intervenção ({{intervention}}) = Grupo 1 + Grupo 2. O Grupo 1 ({{group1}}) começou a terapia da fala na UpSpeech; o Grupo 2 ({{group2}}) já estava em terapia da fala. O Controlo ({{control}}) foi avaliado mas não usou a app, por isso aparece sobretudo na avaliação pré/pós abaixo. Nas medidas de gravidade, valores mais baixos são melhores.",
+    "arm_note": "Intervenção ({{intervention}}) junta o Grupo 1 ({{group1}}, começou a terapia na UpSpeech) e o Grupo 2 ({{group2}}, já em terapia). O Controlo ({{control}}) foi avaliado sem usar a app e aparece sobretudo na tabela pré/pós abaixo. Pontuações de gravidade mais baixas são melhores.",
     "arms": {
       "intervention": "Intervenção",
       "group1": "Grupo 1 (começou na UpSpeech)",
@@ -245,7 +245,7 @@
     },
     "baseline": {
       "title": "Equilíbrio inicial",
-      "info": "Gravidade CBSA de onboarding por grupo, para verificar que os grupos começaram comparáveis. Se a gravidade inicial diferir muito entre grupos, interpreta as diferenças posteriores com cautela. Mostrado como média ± DP (0-60, mais baixo é mais ligeiro).",
+      "info": "Gravidade CBSA inicial por grupo, para verificar se os grupos começaram comparáveis. Se a gravidade inicial diferir muito entre grupos, interpreta as diferenças posteriores com cautela. Mostrada como média ± DP (0-60, mais baixo é mais ligeiro).",
       "patients": "Pacientes (n)",
       "severity": "Gravidade inicial (média ± DP)",
       "note": "Grandes diferenças iniciais entre grupos podem enviesar a comparação; intervalos pequenos e sobrepostos sustentam-na."
@@ -283,7 +283,7 @@
       "post": "Pós",
       "delta": "Variação",
       "n": "n",
-      "not_scored": "Ainda não foram avaliadas gravações de avaliação da fala. Conclui as revisões das gravações de avaliação para preencher isto."
+      "not_scored": "Ainda não há gravações de avaliação pontuadas. Revê-as para preencher esta tabela."
     }
   },
   "dose_response": {
@@ -299,7 +299,7 @@
     "minutes": "min"
   },
   "signals": {
-    "note": "Dados do piloto por explorar que os outros separadores não mostram: porque é que os cenários terminaram cedo, onde os pacientes ficam parados, como classificam os marcos, quanto os relatórios de IA foram editados, e que dados de avaliação ainda estão por avaliar.",
+    "note": "Sinais adicionais do piloto: motivos de saída antecipada de cenários, onde os pacientes param, classificações de marcos, edições de relatórios de IA e avaliações por pontuar.",
     "endings": {
       "title": "Motivos de saída antecipada de cenários",
       "info": "Porque é que as sessões de cenário terminaram cedo, por grupo. 'Sentiu-se sobrecarregado' aponta para carga emocional; 'problema técnico' aponta para atrito do produto.",
@@ -334,11 +334,11 @@
     },
     "completeness": {
       "title": "Completude dos dados de avaliação",
-      "info": "Onde se encontram as avaliações da fala e as revisões de gravação no fluxo, e quantas gravações de avaliação ainda estão por avaliar. As gravações por avaliar são a razão pela qual a vista pré/pós pode estar vazia.",
+      "info": "Progresso das avaliações da fala e das revisões de gravação, e quantas gravações de avaliação continuam por avaliar. Gravações por avaliar deixam a vista pré/pós vazia.",
       "speech_assessments": "Avaliações da fala",
       "recording_reviews": "Revisões de gravação",
       "none": "Ainda nenhuma",
-      "unscored": "{{count}} gravação(ões) de avaliação carregada(s) mas ainda por avaliar. Avalia-as na sala de anotação para preencher a vista de resultado pré/pós.",
+      "unscored": "{{count}} gravação(ões) de avaliação ainda por avaliar. Revê-as na Revisão de gravações para preencher a vista pré/pós.",
       "expert_reviews": "Revisões de gravação"
     },
     "statuses": {
@@ -351,45 +351,45 @@
   },
   "analytics": {
     "pilot_not_started": "Define uma data de início do piloto para desbloquear a analítica.",
-    "load_failed": "Falha ao carregar dados de analítica.",
+    "load_failed": "Não foi possível carregar os dados de analítica.",
     "week_label": "Semana {{week}}",
     "adherence": {
       "title": "Limiar de adesão",
       "subtitle": "% de utilizadores com ≥2 sessões/semana E ≥6 minutos no total",
       "y_label": "% dentro do limiar",
-      "info": "Percentagem de pacientes do piloto que cumprem o objetivo semanal de adesão: pelo menos 2 sessões de prática E pelo menos 6 minutos de tempo total de gravação por semana. Uma sessão é um conjunto de gravações num intervalo de 1 hora com ≥3 minutos no total, ou um exercício de questionário concluído. A linha tracejada a 60% marca a taxa mínima aceitável. Pacientes do grupo de controlo são excluídos."
+      "info": "Percentagem de pacientes do piloto (excluindo controlo) com ≥2 sessões e ≥6 minutos de gravação por semana. Uma sessão corresponde a ≥3 minutos de gravações numa hora ou um questionário concluído. Linha tracejada: objetivo de 60%."
     },
     "minutes": {
       "title": "Tempo de prática por semana",
       "subtitle": "Média e mediana de minutos praticados por utilizador por semana",
       "avg_label": "Média",
       "median_label": "Mediana",
-      "info": "Média e mediana do tempo de prática de gravação por paciente por semana, em minutos. A mediana ajuda a identificar se alguns utilizadores intensivos estão a distorcer a média. Se a média for muito superior à mediana, um pequeno grupo está a fazer a maior parte da prática. Apenas gravações relacionadas com exercícios (mini-jogos, exercícios do percurso de aprendizagem) contam para o tempo de prática."
+      "info": "Média e mediana de minutos semanais de gravação por paciente. Se a média for muito superior à mediana, um pequeno grupo está a fazer a maior parte da prática. Conta apenas gravações de mini-jogos e do percurso de aprendizagem."
     },
     "dropoff": {
       "title": "Curva de abandono",
       "subtitle": "% de utilizadores ainda ativos a cada semana (curva de sobrevivência)",
       "y_label": "% Ativos",
-      "info": "Curva de sobrevivência que mostra a percentagem de pacientes ainda ativos a cada semana desde o início do piloto. Um paciente conta como ativo se completou pelo menos 1 sessão de prática nessa semana. Uma descida mais acentuada indica desistência mais rápida. Esta métrica inclui apenas pacientes do grupo experimental (grupo de controlo excluído)."
+      "info": "Percentagem de pacientes do grupo de intervenção (excluindo controlo) com pelo menos 1 sessão por semana desde o início do piloto. Uma descida mais acentuada indica desistência mais rápida."
     },
     "dau": {
       "title": "Utilizadores ativos diários",
       "subtitle": "Número de utilizadores ativos por dia",
       "y_label": "Utilizadores",
-      "info": "Número de pacientes únicos que gravaram um exercício ou completaram um exercício de questionário em cada dia. Ajuda a identificar padrões de utilização (tendências dia de semana vs fim de semana) e a detetar quedas repentinas no envolvimento. Cada paciente é contado apenas uma vez por dia, independentemente de quantas atividades completou."
+      "info": "Pacientes únicos que gravaram um exercício ou concluíram um questionário em cada dia. Cada paciente conta uma vez por dia."
     },
     "practices": {
       "title": "Práticas por utilizador",
       "subtitle": "Média de sessões por utilizador por semana",
       "y_label": "Média de sessões",
-      "info": "Número médio de sessões de prática por paciente por semana. Uma sessão é definida como um conjunto de gravações de exercícios feitas num intervalo de 1 hora que totaliza pelo menos 3 minutos de áudio, ou um exercício de questionário concluído. O objetivo é ≥2 sessões por paciente por semana para cumprir o limiar de adesão."
+      "info": "Média de sessões por paciente por semana. Uma sessão corresponde a ≥3 minutos de gravações de exercícios numa hora ou um questionário concluído. Objetivo: ≥2 sessões/semana."
     },
     "dropout": {
       "title": "Tempo até abandono",
-      "subtitle": "Semana em que o utilizador falha a adesão pela primeira vez",
+      "subtitle": "Primeira semana em que um paciente falha a adesão",
       "y_label": "Utilizadores",
       "empty": "Nenhum abandono detetado.",
-      "info": "Histograma que mostra a distribuição da semana em que os pacientes falharam a adesão pela primeira vez e nunca recuperaram. Um abandono é definido como a primeira semana em que um paciente não cumpre o limiar de adesão (≥2 sessões E ≥6 min) sem nenhuma semana subsequente a cumpri-lo. Concentração nas primeiras semanas sugere fricção no onboarding; abandono tardio pode indicar fadiga."
+      "info": "Primeira semana em que um paciente falhou o objetivo de adesão (≥2 sessões e ≥6 min) sem voltar a cumpri-lo. Picos iniciais sugerem atrito inicial; mais tardios sugerem fadiga."
     },
     "heatmap": {
       "title": "Tendência de adesão",
@@ -397,22 +397,22 @@
       "patient": "Paciente",
       "met": "Cumpriu",
       "missed": "Falhou",
-      "info": "Grelha de adesão semanal por paciente. Um ponto preenchido significa que o paciente cumpriu o limiar (≥2 sessões E ≥6 minutos de prática) nessa semana; um anel vazio significa que falhou. Revela padrões como desempenhos consistentes, utilizadores intermitentes ou pacientes que desistem após uma semana específica. Desliza horizontalmente para ver mais semanas."
+      "info": "Adesão semanal por paciente. Ponto preenchido: cumpriu o objetivo (≥2 sessões e ≥6 min). Anel vazio: falhou."
     },
     "severity": {
       "title": "Mudança na severidade autorrelatada",
-      "subtitle": "Pontuação final menos baseline (CBSA-SR, menor = melhoria)",
+      "subtitle": "Pontuação final menos inicial (CBSA-SR, menor = melhoria)",
       "change": "Mudança",
       "empty": "Sem dados de severidade disponíveis.",
-      "info": "Mudança na severidade da gaguez autorrelatada usando a escala CBSA-SR (Communication-Based Self-Assessment of Stuttering, Self-Report). Compara a pontuação baseline de onboarding de cada paciente com a avaliação semanal mais recente. Valores negativos (barras verdes) indicam melhoria; valores positivos (barras vermelhas) indicam agravamento. Os pacientes precisam de um baseline e pelo menos uma avaliação de seguimento para aparecerem aqui."
+      "info": "Variação na escala CBSA-SR (Communication-Based Self-Assessment of Stuttering, Self-Report) entre a avaliação inicial e a semanal mais recente. Negativo (verde) indica melhoria; positivo (vermelho) indica agravamento. Requer avaliação inicial e pelo menos um seguimento."
     },
     "kpi": {
       "retention_week_8": "Retenção na semana 8",
       "retention_helper": "% de utilizadores ativos na semana 8",
-      "retention_info": "Percentagem de pacientes do piloto que ainda utilizam ativamente a plataforma na semana 8. Um paciente é considerado ativo se completou pelo menos 1 sessão de prática nessa semana. Este KPI só está disponível após 8+ semanas de piloto. Pacientes do grupo de controlo são excluídos.",
+      "retention_info": "Percentagem de pacientes do piloto (excluindo controlo) com pelo menos 1 sessão na semana 8. Disponível após 8 semanas de piloto.",
       "week1_activation": "Ativação semana 1",
       "week1_helper": "% com ≥2 sessões na primeira semana",
-      "week1_info": "Percentagem de pacientes do piloto que completaram pelo menos 2 sessões de prática durante a primeira semana no programa. Uma sessão conta quando gravações de exercícios totalizam ≥3 minutos ou um exercício de questionário é concluído. Objetivo: ≥60%. Este é um indicador avançado. Uma baixa ativação prevê maior abandono.",
+      "week1_info": "Percentagem de pacientes do piloto com ≥2 sessões na semana 1 (≥3 minutos de gravações ou um questionário concluído). Objetivo: ≥60%.",
       "not_available": "N/D"
     },
     "alerts": {
@@ -447,7 +447,7 @@
       "show_trends": "Mostrar tendências dos KPIs",
       "hide_trends": "Ocultar tendências dos KPIs",
       "adherence_label": "Adesão",
-      "joined_week": "Entrou semana {{week}}"
+      "joined_week": "Entrou na semana {{week}}"
     }
   },
   "past_pilots": {
@@ -471,7 +471,7 @@
     "headline_cbsa": "CBSA {{change}}",
     "headline_effect": "d={{d}}",
     "headline_retention": "{{pct}}% retenção",
-    "load_failed": "Falha ao carregar o relatório deste piloto.",
+    "load_failed": "Não foi possível carregar o relatório deste piloto.",
     "loading": "A carregar relatório…",
     "metric_avg_minutes": "Minutos de prática médios",
     "metric_exercises": "Exercícios concluídos",
