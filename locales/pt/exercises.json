@@ -1259,6 +1259,7 @@
       "video_none_picked": "Escolher vídeos",
       "video_count_one": "{{count}} vídeo",
       "video_count_other": "{{count}} vídeos",
+      "video_count_zero": "{{count}} vídeos",
       "video_library": "Biblioteca",
       "video_modelling": "Modelação",
       "video_library_empty": "Ainda não há vídeos para este exercício.",
