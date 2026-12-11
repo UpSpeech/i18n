@@ -1255,6 +1255,18 @@
         "medium": "Média",
         "short": "Curta"
       },
+      "video": "Vídeo",
+      "video_none_picked": "Escolher vídeos",
+      "video_count_one": "{{count}} vídeo",
+      "video_count_other": "{{count}} vídeos",
+      "video_library": "Biblioteca",
+      "video_modelling": "Modelação",
+      "video_library_empty": "Ainda não há vídeos para este exercício.",
+      "video_recordings_of": "Gravações {{name, de}}",
+      "video_recordings_empty": "Ainda não há gravações de vídeo.",
+      "video_patient_records": "O paciente grava um ao praticar",
+      "video_limit": "Podes escolher até {{max}} vídeos.",
+      "video_load_error": "Não foi possível carregar os vídeos.",
       "quiz_topic": "Tema",
       "quiz_set": {
         "what_is_stuttering": "O que é a gaguez?",

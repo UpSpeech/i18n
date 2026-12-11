@@ -1233,6 +1233,18 @@
         "medium": "Media",
         "short": "Corta"
       },
+      "video": "Video",
+      "video_none_picked": "Elegir videos",
+      "video_count_one": "{{count}} video",
+      "video_count_other": "{{count}} videos",
+      "video_library": "Biblioteca",
+      "video_modelling": "Modelado",
+      "video_library_empty": "Aún no hay videos para este ejercicio.",
+      "video_recordings_of": "Grabaciones de {{name}}",
+      "video_recordings_empty": "Aún no hay grabaciones de video.",
+      "video_patient_records": "El paciente graba uno al practicar",
+      "video_limit": "Puedes elegir hasta {{max}} videos.",
+      "video_load_error": "No se pudieron cargar los videos.",
       "quiz_topic": "Tema",
       "quiz_set": {
         "what_is_stuttering": "¿Qué es la tartamudez?",
