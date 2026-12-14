@@ -16,12 +16,12 @@
   "patient": "Patient",
   "therapist": "Therapist",
   "results_title": "Generated accounts",
-  "security_warning": "These credentials are shown only once. Copy or download them now. Passwords cannot be retrieved later.",
+  "security_warning": "Shown once only. Copy or download these credentials now. Passwords cannot be recovered.",
   "download_csv": "Download CSV",
   "copy_all": "Copy all",
-  "copied": "Copied!",
+  "copied": "Copied",
   "errors": {
-    "generate_failed": "Failed to generate accounts"
+    "generate_failed": "Couldn't generate the accounts. Try again."
   },
   "admin_pilot_count": "Number of accounts",
   "generated": "{{count}} accounts generated",

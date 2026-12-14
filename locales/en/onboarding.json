@@ -5,14 +5,14 @@
         "title": "Welcome to UpSpeech!",
         "title_he": "Welcome to UpSpeech!",
         "title_she": "Welcome to UpSpeech!",
-        "description": "This is for the practice between your sessions. Your therapist sets the exercises, you record them, and they hear how it went.",
-        "description_named": "This is for the practice between your sessions. {{therapist}} sets the exercises, you record them, and hears how it went."
+        "description": "This is where you practise between sessions. Your therapist sets exercises here and listens to your recordings.",
+        "description_named": "This is where you practise between sessions. {{therapist}} sets exercises here and listens to your recordings."
       },
       "caregiver": {
         "title": "Hello, {{name}}",
-        "description": "You'll run {{child}}'s home practice. Exercises from {{child}}'s therapist will show up here, for you to do together a few minutes at a time.",
-        "description_he": "You'll run {{child}}'s home practice. Exercises from {{child}}'s therapist will show up here, for you to do together a few minutes at a time.",
-        "description_she": "You'll run {{child}}'s home practice. Exercises from {{child}}'s therapist will show up here, for you to do together a few minutes at a time."
+        "description": "Here's {{child}}'s home practice. Exercises from the therapist appear here for you to do together, a few minutes at a time.",
+        "description_he": "Here's {{child}}'s home practice. Exercises from the therapist appear here for you to do together, a few minutes at a time.",
+        "description_she": "Here's {{child}}'s home practice. Exercises from the therapist appear here for you to do together, a few minutes at a time."
       },
       "therapist": {
         "title": "Welcome to UpSpeech!",
@@ -42,8 +42,8 @@
           "title": "Getting started with UpSpeech"
         },
         "patient": {
-          "description": "How to complete the exercises your therapist sets, and record your practice",
-          "description_named": "How to complete the exercises {{therapist}} sets, and record your practice",
+          "description": "How to do the exercises your therapist sets and record your practice",
+          "description_named": "How to do the exercises {{therapist}} sets and record your practice",
           "title": "Getting started as a patient"
         },
         "therapist": {
@@ -70,9 +70,9 @@
       "footer_hint": "Complete these steps at your own pace",
       "patient": {
         "watch_video": "Get to know UpSpeech",
-        "watch_video_description": "A quick tour to help you feel at home",
+        "watch_video_description": "A short video showing how UpSpeech works",
         "view_learning_path": "See what's ahead",
-        "view_learning_path_description": "Explore your therapy journey and goals",
+        "view_learning_path_description": "See your therapy path and goals",
         "complete_exercise": "Try your first exercise",
         "complete_exercise_description": "See what your therapist has prepared for you",
         "record_session": "Practise and record",
@@ -80,7 +80,7 @@
       },
       "admin": {
         "dashboard_tour": "Explore your dashboard",
-        "dashboard_tour_description": "What is on your dashboard",
+        "dashboard_tour_description": "See what's on your dashboard",
         "manage_users": "Manage users",
         "manage_users_description": "See who's on your platform",
         "configure_settings": "Configure settings",
@@ -89,14 +89,14 @@
         "view_analytics_description": "Check platform engagement"
       },
       "therapist": {
-        "invite_patient": "Welcome your first patient",
+        "invite_patient": "Invite your first patient",
         "invite_patient_description": "Send an invitation to start working together",
         "create_report": "Create your first report",
         "create_report_description": "Generate an AI-assisted clinical report",
         "assign_exercise": "Assign a learning path",
-        "assign_exercise_description": "Set your patient's therapy journey",
+        "assign_exercise_description": "Set up your patient's therapy path",
         "explore_library": "Discover exercises",
-        "explore_library_description": "Find games and premade tasks, and the pictures that go with them"
+        "explore_library_description": "Browse games, premade tasks, and pictures"
       }
     },
     "pilot": {
@@ -108,7 +108,7 @@
       "consent": {
         "heading": "Before we begin",
         "title": "Consent & privacy",
-        "intro": "Your privacy and safety are our priority. Please take a moment to review the information below. It explains how we protect your data during the pilot.",
+        "intro": "Read how we protect your data during the pilot before you continue.",
         "terms_title": "Terms & conditions",
         "terms_text": "By participating in this pilot programme, you agree to use UpSpeech in accordance with its intended purpose as a speech therapy support tool. Your usage data may be collected in anonymised form to improve the platform. You may withdraw from the pilot at any time by contacting your administrator.",
         "privacy_title": "Privacy policy",
@@ -116,13 +116,13 @@
         "privacy_link": "Read our full Privacy Policy",
         "accept_terms": "I accept the Terms & Conditions",
         "accept_privacy": "I accept the Privacy Policy",
-        "required_hint": "Please complete this step to continue",
+        "required_hint": "Complete this step to continue",
         "training_benefit_title": "Help improve UpSpeech for others"
       },
       "media": {
         "heading": "Camera & microphone",
         "title": "Set up your devices",
-        "description": "UpSpeech needs access to your microphone and camera for speech exercises and practice sessions. Let's make sure they work.",
+        "description": "Check that your microphone and camera work for your practice sessions.",
         "microphone": "Microphone",
         "camera": "Camera",
         "test_mic": "Test microphone",
@@ -172,14 +172,14 @@
       "your_control_many_no_therapist": "You can ask {{clinic}} to delete everything about any of the children at any time, and the clinic has to do it.",
       "statement": "I hold parental responsibility for {{child}}, or I have the guardian's authority to act for them.",
       "continue": "Continue",
-      "error": "We could not record that. Try again.",
+      "error": "Couldn't save that. Try again.",
       "note_label": "Your note to the clinic",
       "note_send": "Send",
       "note_send_again": "Send again",
       "note_sent_title": "Your note has been sent.",
       "note_sent_body": "The clinic will be in touch.",
-      "note_failed": "We could not send your note. Your text is still here, so you can try again.",
-      "note_no_therapist": "We could not send your note, because {{child}} has no therapist at the clinic yet. Please contact the clinic directly."
+      "note_failed": "Couldn't send your note. Try again.",
+      "note_no_therapist": "Couldn't send your note because {{child}} doesn't have a therapist at the clinic yet. Contact the clinic directly."
     },
     "tour": {
       "companion_alt": "Your companion",
@@ -200,15 +200,15 @@
           "weekly_title": "Weekly comparison",
           "weekly_content": "See how you're doing compared to last week.",
           "upcoming_title": "Upcoming exercises",
-          "upcoming_content": "Your next exercises from your therapist are listed here.",
-          "nav_journey_title": "My journey",
-          "nav_journey_content": "Follow your therapy journey step by step.",
+          "upcoming_content": "Your next exercises appear here.",
+          "nav_journey_title": "My path",
+          "nav_journey_content": "Follow your therapy path step by step.",
           "nav_exercises_title": "Exercises",
           "nav_exercises_content": "Find your assignments, practice sessions, and history here."
         },
         "journey": {
           "progress_title": "Your therapy path",
-          "progress_content": "This is your personalised journey. Each step builds on the last.",
+          "progress_content": "Your personalised path. Each step builds on the last.",
           "current_step_title": "Current step",
           "current_step_content": "This is where you are now. Tap to start working on it.",
           "indicators_title": "Progress indicators",
@@ -219,13 +219,13 @@
           "list_content": "Your therapist assigns exercises here for you to complete.",
           "list_content_named": "{{therapist}} assigns exercises here for you to complete.",
           "card_title": "Exercise details",
-          "card_content": "Click any exercise to see the details and start practising.",
+          "card_content": "Open any exercise to see the details and start practising.",
           "filters_title": "Filter exercises",
           "filters_content": "Filter by status to find what needs your attention."
         },
         "practice": {
           "scenarios_title": "Conversation scenarios",
-          "scenarios_content": "Try conversation scenarios for realistic practice situations."
+          "scenarios_content": "Practise with everyday conversation scenarios."
         }
       },
       "therapist": {
@@ -239,7 +239,7 @@
           "nav_reports_title": "Reports",
           "nav_reports_content": "Generate AI-assisted clinical reports from session recordings.",
           "nav_exercises_title": "Exercises",
-          "nav_exercises_content": "Browse exercise libraries and assign exercises to your patients.",
+          "nav_exercises_content": "Browse exercises and assign them to your patients.",
           "nav_exercises_content_general": "Your pictures, and everything your patients have sent you.",
           "attention_title": "Who needs you today",
           "attention_content": "The patients who have gone quiet, missed a check-in, or left work for you, most urgent first.",
@@ -247,7 +247,7 @@
         },
         "invite": {
           "button_title": "Add a patient",
-          "button_content": "Click here to add your first patient. They get an email invite to create their account.",
+          "button_content": "Add your first patient. They'll get an email invite to create their account.",
           "list_title": "Patient list",
           "list_content": "Your patients will appear here once they accept the invitation."
         },
@@ -259,7 +259,7 @@
         },
         "assign": {
           "row_title": "Select a patient",
-          "row_content": "Click a patient to open their profile and manage their learning path."
+          "row_content": "Select a patient to open their profile and manage their learning path."
         },
         "library": {
           "grid_title": "Exercise library",
@@ -269,7 +269,7 @@
           "card_title": "Try it first",
           "card_content": "Preview plays an exercise exactly as your patient sees it, and saves nothing. To give it to a patient, add it from their learning path.",
           "resources_title": "Resource library",
-          "resources_content": "The pictures that give an exercise its context, like a landscape your patient describes while using a technique. Upload your own or choose from the ones UpSpeech provides."
+          "resources_content": "Pictures that give an exercise context, like a scene your patient describes while using a technique. Upload your own or pick from UpSpeech's library."
         }
       },
       "admin": {
@@ -279,7 +279,7 @@
           "actions_title": "Quick actions",
           "actions_content": "Jump to Users, Analytics, Settings, or Reports from here.",
           "users_title": "Recent registrations",
-          "users_content": "New users who recently joined your organisation.",
+          "users_content": "People who recently joined your organisation.",
           "activity_title": "Platform activity",
           "activity_content": "Recent platform activity, including any failed recordings that need attention.",
           "workload_title": "Therapist workload",
@@ -287,7 +287,7 @@
         },
         "users": {
           "list_title": "User directory",
-          "list_content": "All users across your organisation are listed here.",
+          "list_content": "Everyone in your organisation appears here.",
           "roles_title": "Roles and status",
           "roles_content": "Each user's role and account status.",
           "actions_title": "User actions",
@@ -301,7 +301,7 @@
         },
         "analytics": {
           "dashboard_title": "Analytics dashboard",
-          "dashboard_content": "Platform-wide usage and engagement data to help you understand how your team uses UpSpeech."
+          "dashboard_content": "See how your team uses UpSpeech."
         }
       }
     },
@@ -317,7 +317,7 @@
     "first_run": {
       "continue": "Continue",
       "expired_title": "This invitation has expired.",
-      "expired_body": "Invitations last 7 days. Ask {{therapist}} for a new one. Nothing is lost.",
+      "expired_body": "Invitations last 7 days. Ask {{therapist}} for a new one.",
       "expired_ask": "Ask {{therapist}} for a new invitation",
       "expired_sign_in": "I already have an account",
       "mic_denied_title": "The microphone is off.",
@@ -327,31 +327,31 @@
       "offline_title": "No connection.",
       "offline_body": "The recording is saved on this device. It goes to {{therapist}} as soon as you are back online.",
       "resume_title": "Welcome back, {{name}}.",
-      "resume_body": "Everything is saved and there is nothing to repeat. Pick up here when there is a calm moment.",
+      "resume_body": "Pick up where you left off whenever you have a quiet moment.",
       "resume_look_around": "Look around first",
       "patient": {
         "invite_therapist_role": "{{therapist}} · speech and language therapist",
         "invite_bubble": "Welcome to UpSpeech, {{name}}. This is where you'll practise in between our sessions. I'll be listening on the other side!",
         "invite_title": "Your practice space is ready.",
-        "invite_lead": "Five minutes: a companion, a question from {{therapist}}, your first recording.",
+        "invite_lead": "Pick a companion, answer a question from {{therapist}}, and make your first recording. Takes about 5 minutes.",
         "invite_cta": "Come in with {{therapist}}",
         "invite_not_you": "Not {{name}}? Let {{therapist}} know.",
         "companion_title": "Who keeps you company, {{name}}?",
-        "companion_lead": "It is with you while you practise, and it never judges.",
+        "companion_lead": "Your companion stays with you while you practise.",
         "companion_hello": "Hello, {{name}}.",
         "companion_hint_change": "Tap the bubble to change what it calls you.",
         "companion_name_prompt": "What would you like us to call you?",
-        "companion_name_hint": "{{therapist}} knows you as {{full_name}}. Here you can be whoever you like.",
+        "companion_name_hint": "{{therapist}} sees {{full_name}}. Pick any name you'd like to use here.",
         "companion_name_done": "Keep it",
-        "companion_says_tumbo": "I am staying with you.",
+        "companion_says_tumbo": "I'll stay with you.",
         "companion_says_pip": "No rush.",
-        "companion_says_nima": "I am listening.",
+        "companion_says_nima": "I'm listening.",
         "companion_says_lumo": "Let's do this.",
         "companion_says_mimo": "Ready when you are.",
         "companion_says_bo": "Here for all of it.",
-        "companion_says_suri": "Rain or shine, I am here.",
+        "companion_says_suri": "Rain or shine, I'm here.",
         "companion_says_tavi": "I wonder what today brings.",
-        "companion_says_nori": "You lead, I will follow.",
+        "companion_says_nori": "You lead, I'll follow.",
         "companion_cta": "Let's go, {{companion}}",
         "companion_pick": "Choose one",
         "how_title": "Practice happens at home, between sessions.",
@@ -363,7 +363,7 @@
         "how_cta_see": "See",
         "how_cta_done": "Makes sense",
         "consent_title": "Why record?",
-        "consent_lead": "Speech changes with the situation. Short recordings help you, and help {{therapist}} see what happens outside the session. Nothing is assessed automatically.",
+        "consent_lead": "Speech changes depending on the situation. Short recordings help {{therapist}} hear how things go outside your sessions. Nothing is assessed automatically.",
         "consent_record_label": "Record my voice and share it with {{therapist}}",
         "consent_record_hint": "Needed to record. Only {{therapist}} and {{clinic}} listen.",
         "consent_research_label": "Help improve UpSpeech with my recordings, without my name",
@@ -372,17 +372,17 @@
         "consent_already": "You have already given this consent.",
         "consent_mic_cta": "Allow the microphone",
         "consent_mic_hint": "Your phone asks once. You record when you want to.",
-        "mic_denied_body": "UpSpeech only hears you if you allow it in Settings. Everything else works, and you record when you want to.",
+        "mic_denied_body": "Turn on the microphone in Settings when you're ready to record.",
         "record_prompt_label": "A question from {{therapist}}",
         "record_prompt": "What are you planning for this week?",
-        "record_hint": "Speak the way you speak. Thirty seconds is enough. You can do it again as many times as you like.",
+        "record_hint": "Talk naturally for about 30 seconds. You can re-record as many times as you like.",
         "record_start": "Whenever you are ready",
         "record_stop": "Finish",
         "record_soon": "Listening in a moment…",
         "record_restart": "Start again",
-        "record_too_short": "That one was too short. Try again whenever you like.",
+        "record_too_short": "That recording was too short. Try again when you're ready.",
         "listen_title": "Listen to yourself.",
-        "listen_lead": "Just listening is already part of the work. Nobody else hears this for now.",
+        "listen_lead": "Listening back is part of the practice. Nobody else hears this yet.",
         "listen_feel_title": "How did it feel?",
         "listen_feel_easy": "Easier than I expected",
         "listen_feel_usual": "Usual",
@@ -397,17 +397,17 @@
         "send_privacy": "Only {{therapist}} and {{clinic}} listen. You can delete it whenever you like.",
         "send_cta": "Send to {{therapist}}",
         "send_keep": "Keep it just for me",
-        "offline_detail": "There is nothing to repeat.",
+        "offline_detail": "You don't need to record it again.",
         "offline_ok": "OK",
         "home_greeting": "Hello, {{name}}.",
         "home_with": "With {{therapist}}",
         "home_sent_today": "Sent today",
-        "home_sent_body": "Your first recording. {{therapist}} replies here.",
+        "home_sent_body": "Your first recording. {{therapist}} will reply here.",
         "home_waiting_title": "Your first recording is waiting.",
         "home_waiting_prompt": "{{therapist}} asks: {{prompt}}",
         "home_record_later_cta": "Record whenever you like",
         "home_pilot_title": "Your speech assessment",
-        "home_pilot_body": "It is your first recording. {{therapist}} replies here.",
+        "home_pilot_body": "Your first recording. {{therapist}} will reply here.",
         "home_waiting_reply": "Waiting for a reply",
         "home_replied": "{{therapist}} has listened to your recording",
         "home_heard": "Heard",
@@ -425,7 +425,7 @@
         "invite_therapist_role": "{{therapist}} · speech and language therapist",
         "invite_bubble": "Welcome to UpSpeech, {{caregiver}}. This is where {{child}} will practise in between our sessions, with you beside them. I'll be listening on the other side!",
         "invite_title": "{{child}}'s practice space is ready.",
-        "invite_body": "Five minutes: a companion for {{child}}, a question from {{therapist}}, {{child}}'s first recording.",
+        "invite_body": "Pick a companion for {{child}}, answer a question from {{therapist}}, and make {{child}}'s first recording. Takes about 5 minutes.",
         "invite_continue": "Come in with {{therapist}}",
         "invite_not_responsible": "Not {{child}}'s parent or guardian? Let {{therapist}} know.",
         "hello": "Hello, {{child}}.",
@@ -447,7 +447,7 @@
         "mic_denied_body": "Turn it on in Settings when you're ready.",
         "handover_title": "Pass the phone to {{child}}.",
         "handover_pass": "Pass the phone to {{child}}.",
-        "handover_body": "{{child}} picks a companion. Then ask {{child}} how their day was, and let your therapist know by sending them the recording.",
+        "handover_body": "{{child}} picks a companion. Then ask {{child}} how their day went and send the recording to your therapist.",
         "handover_done": "{{child}} has the phone",
         "pick_title": "Who keeps you company, {{child}}?",
         "pick_cta_empty": "Choose one",
@@ -483,7 +483,7 @@
         "home_sent_today": "Sent today",
         "home_reply_eta": "{{therapist}} usually replies within 2 working days.",
         "home_intake_eyebrow": "{{therapist}} would like to know",
-        "home_intake_body": "Tell {{therapist}} about {{child}}: a few questions, a few minutes.",
+        "home_intake_body": "Tell {{therapist}} a bit about {{child}} in a few short questions.",
         "home_intake_cta": "Start",
         "notification_title": "{{therapist}} listened to {{child}}'s recording",
         "reply_replied": "{{therapist}} replied",
@@ -499,9 +499,9 @@
         "how_bubble_plan": "The plan changes with {{child}}.",
         "consent_mic_hint": "Your phone asks once. You record when it suits you both.",
         "handover_stay": "Stay beside {{child}} the whole time.",
-        "pick_lead": "Pick a friend to practise with. They never judge and they never keep score.",
+        "pick_lead": "Pick a friend to practise with.",
         "record_prompt_label": "A question from {{therapist}}",
-        "record_hint": "Ask {{child}} how their day was and let them answer in their own words. Thirty seconds is enough.",
+        "record_hint": "Ask {{child}} how their day was and let them answer in their own words, for about 30 seconds.",
         "listen_lead": "Play {{child}}'s answer back. Nobody else hears it for now.",
         "listen_feel_title": "How did it go?",
         "listen_feel_usual": "Usual",
@@ -536,7 +536,7 @@
       "offer_promise": "A practice run. Only you see it.",
       "offer_now": "Try it now",
       "offer_later": "Not now",
-      "offer_later_note": "You can still try it from {{child}}'s first step.",
+      "offer_later_note": "It's also available from {{child}}'s first step.",
       "offer_minutes": "{{count}} min"
     },
     "mobile": {
@@ -664,7 +664,7 @@
       "home_preview_label": "An example of what your patient receives",
       "invite_patient": "Invite patient",
       "notifications_title": "Turn on notifications?",
-      "notifications_body": "We let you know when a recording is waiting for your review or when a patient stops practising.",
+      "notifications_body": "We'll let you know when a recording is ready for review or a patient stops practising.",
       "notifications_later": "Not now",
       "notifications_enable": "Turn on"
     }

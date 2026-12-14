@@ -13,13 +13,13 @@
   },
   "monologue": {
     "title": "Fala livre",
-    "instruction": "Diz-nos o que te interessa e sugerimos temas para falares livremente. Não há respostas certas ou erradas.",
+    "instruction": "Diz-nos sobre o que gostas de falar e sugerimos alguns temas.",
     "interest_label": "Sobre o que gostavas de falar?",
     "interest_placeholder": "ex.: culinária, viagens, desporto...",
     "suggest": "Sugerir temas",
     "or_pick": "ou escolhe um:",
-    "pick_topic": "Aqui estão algumas ideias. Escolhe uma ou fala livremente:",
-    "loading_topics": "A procurar sugestões de temas...",
+    "pick_topic": "Tens aqui algumas ideias. Escolhe uma ou fala livremente:",
+    "loading_topics": "A procurar temas...",
     "topics_error": "Não foi possível carregar os temas. Tenta novamente.",
     "quick_cooking": "Culinária",
     "quick_travel": "Viagens",
@@ -30,8 +30,8 @@
     "quick_pets": "Animais"
   },
   "recording": {
-    "duration_hint": "A tua gravação deve ter entre 2 e 3 minutos.",
-    "idle_hint": "A pré-visualização da câmara aparecerá aqui",
+    "duration_hint": "Tenta gravar entre 2 e 3 minutos.",
+    "idle_hint": "A imagem da câmara aparece aqui",
     "start": "Iniciar gravação",
     "stop": "Parar gravação",
     "delete": "Tentar novamente",
@@ -39,9 +39,9 @@
     "submit": "Enviar gravação",
     "uploading": "A enviar...",
     "upload_error": "A gravação não foi enviada. Verifica a tua ligação e tenta novamente.",
-    "too_short": "Esta gravação tem menos de 2 minutos. Recomendamos 2–3 minutos para melhores resultados.",
+    "too_short": "Esta gravação tem menos de 2 minutos. O ideal é entre 2 e 3 minutos.",
     "confirm_short_title": "Gravação curta",
-    "confirm_short_body": "A tua gravação tem menos do que os 2 minutos recomendados. Desejas enviá-la mesmo assim, ou continuar a gravar?",
+    "confirm_short_body": "Esta gravação tem menos de 2 minutos. Queres enviá-la mesmo assim ou continuar a gravar?",
     "confirm_short_submit": "Enviar mesmo assim",
     "confirm_short_cancel": "Continuar a gravar",
     "min_reached": "Passaste a marca dos 2 minutos. Podes parar quando quiseres.",
@@ -49,22 +49,22 @@
   },
   "thank_you": {
     "title": "Obrigado, {{name}}!",
-    "message": "Recebemos as tuas duas gravações. O teu terapeuta vai analisá-las e entrar em contacto contigo em breve.",
-    "message_named": "Recebemos as tuas duas gravações. {{therapist, o_start}} vai analisá-las e entrar em contacto contigo em breve.",
-    "stay_message": "Podes fechar esta página. Avisamos quando o teu acesso à plataforma estiver pronto.",
+    "message": "Recebemos as tuas duas gravações. O teu terapeuta vai analisá-las e falar contigo em breve.",
+    "message_named": "Recebemos as tuas duas gravações. {{therapist, o_start}} vai analisá-las e falar contigo em breve.",
+    "stay_message": "Podes fechar esta página. Avisamos-te quando o teu acesso estiver pronto.",
     "logout": "Terminar sessão",
     "go_to_app": "Ir para a aplicação"
   },
   "control_group": {
     "title": "A tua inscrição está confirmada, {{name}}",
-    "message": "Recebemos as tuas gravações. Obrigado por participares neste estudo! O teu terapeuta vai entrar em contacto contigo sobre o teu plano de prática.",
-    "message_named": "Recebemos as tuas gravações. Obrigado por participares neste estudo! {{therapist, o_start}} vai entrar em contacto contigo sobre o teu plano de prática.",
-    "practice_hint": "Não precisas de fazer mais nada aqui por agora. Entraremos em contacto quando o período do estudo estiver concluído.",
+    "message": "Recebemos as tuas gravações. Obrigado por participares neste estudo. O teu terapeuta vai falar contigo sobre o teu plano de prática.",
+    "message_named": "Recebemos as tuas gravações. Obrigado por participares neste estudo. {{therapist, o_start}} vai falar contigo sobre o teu plano de prática.",
+    "practice_hint": "Não precisas de fazer mais nada por agora. Entramos em contacto quando o estudo terminar.",
     "contact_hint": "Dúvidas? Fala diretamente com o teu terapeuta.",
     "contact_hint_named": "Dúvidas? Fala diretamente com {{therapist, o}}."
   },
   "errors": {
-    "load_failed": "Algo correu mal ao carregar a avaliação. Atualiza a página.",
+    "load_failed": "A avaliação não carregou. Atualiza a página.",
     "submit_failed": "Não foi possível guardar o teu progresso. Tenta novamente."
   }
 }

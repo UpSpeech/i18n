@@ -3,7 +3,7 @@
     "what_is_stuttering": {
       "q1": {
         "question": "A gaguez é causada pelo nervosismo, pela ansiedade ou pela falta de força de vontade.",
-        "explanation": "A ansiedade e o stress podem dificultar a gaguez no momento, mas não a causam. A gaguez é uma condição do neurodesenvolvimento com uma base genética e neurológica."
+        "explanation": "A ansiedade e o stress podem agravar a gaguez no momento, mas não a causam. A gaguez é uma condição do neurodesenvolvimento com uma base genética e neurológica."
       },
       "q2": {
         "question": "Quais são os comportamentos centrais da gaguez?",
@@ -51,7 +51,7 @@
           "Reações aprendidas aos momentos de gaguez",
           "Hábitos deliberados que a pessoa podia deixar"
         ],
-        "explanation": "Os comportamentos secundários são reações físicas aprendidas que se sobrepõem à gaguez central. Não são a sua causa e não são algo que a pessoa possa desligar sem mais."
+        "explanation": "Os comportamentos secundários são reações físicas aprendidas que se sobrepõem à gaguez central. Não são a sua causa e não são algo que a pessoa possa simplesmente parar de fazer."
       }
     },
     "how_speech_works": {
@@ -66,32 +66,32 @@
         "explanation": "A fala constrói-se a partir de três sistemas coordenados: a respiração, a fonação na laringe e a articulação com a língua, o palato e os lábios, tudo dirigido pelo cérebro."
       },
       "q2": {
-        "question": "Onde reside sobretudo a diferença que está na base da gaguez?",
+        "question": "Onde está sobretudo a diferença na base da gaguez?",
         "options": [
           "Em cordas vocais malformadas ou danificadas",
           "Em músculos respiratórios fracos e pouco treinados",
-          "Na forma como o cérebro coordena o timing da fala",
+          "Na forma como o cérebro sincroniza a fala",
           "Na forma e no tamanho da língua"
         ],
-        "explanation": "Os órgãos da fala são normalmente normais. A gaguez é uma diferença no controlo cerebral do timing da fala, não um problema dos músculos em si."
+        "explanation": "Por norma, os órgãos da fala são normais. A gaguez é uma diferença no controlo cerebral da sincronização da fala, não um problema dos músculos em si."
       },
       "q3": {
         "question": "Os músculos da fala das pessoas que gaguejam são fisicamente anormais.",
-        "explanation": "Não. Os músculos são normalmente normais. O que difere é o timing e a coordenação neuronal que os dirige."
+        "explanation": "Não. Por norma, os músculos são normais. O que difere é a sincronização e a coordenação neuronal que os dirige."
       },
       "q4": {
-        "question": "Produzir a fala exige que vários processos sejam coordenados com um timing preciso.",
-        "explanation": "Sim. O planeamento linguístico, o planeamento motor, a respiração, a fonação e a articulação têm de funcionar em conjunto com um timing de frações de segundo."
+        "question": "Produzir a fala exige que vários processos sejam coordenados com uma sincronização precisa.",
+        "explanation": "Sim. O planeamento linguístico, o planeamento motor, a respiração, a fonação e a articulação têm de funcionar em conjunto com uma sincronização de frações de segundo."
       },
       "q5": {
         "question": "Porque é que uma pessoa que gagueja é muitas vezes mais fluente a cantar ou a ler em uníssono com outros?",
         "options": [
           "Cantar usa um conjunto de cordas vocais totalmente diferente",
-          "Um ritmo externo alivia a exigência do próprio timing",
+          "Um ritmo externo alivia a exigência de sincronização",
           "A gaguez fica curada depois de cantar",
           "Deixam de se preocupar em cometer erros"
         ],
-        "explanation": "Cantar, ler em coro e um ritmo externo estável aliviam a exigência sobre o próprio controlo do timing de quem fala, por isso a fluência costuma melhorar nesses momentos."
+        "explanation": "Cantar, ler em coro e um ritmo externo estável aliviam a exigência sobre o controlo da sincronização de quem fala, por isso a fluência costuma melhorar nesses momentos."
       },
       "q6": {
         "question": "O que é que os estudos de neuroimagem (fMRI, PET) encontraram em pessoas que gaguejam?",
@@ -111,7 +111,7 @@
           "A pressão de tempo, a linguagem ou a emoção",
           "Beber água muito fria antes de falar"
         ],
-        "explanation": "Pequenos aumentos de exigência, como a pressão de tempo, a linguagem complexa ou uma emoção intensa, podem desestabilizar o sistema de timing. É por isso que a fluência oscila."
+        "explanation": "Pequenos aumentos de exigência, como a pressão de tempo, a linguagem complexa ou uma emoção intensa, podem desestabilizar o sistema de sincronização. É por isso que a fluência oscila."
       }
     },
     "therapy_process": {
@@ -220,7 +220,7 @@
         "explanation": "Aumentar a disposição para falar e participar, seja qual for o nível de fluência, é um objetivo central e uma resposta direta ao evitamento."
       },
       "q6": {
-        "question": "Os objetivos da terapia são fixos e iguais para toda a pessoa que gagueja.",
+        "question": "Os objetivos da terapia são fixos e iguais para todas as pessoas que gaguejam.",
         "explanation": "Não. Os objetivos são individuais e mudam ao longo do tempo. Adaptam-se às situações concretas que importam na vida de cada pessoa."
       },
       "q7": {
@@ -228,7 +228,7 @@
         "options": [
           "Porque anos de estigma afetam a confiança",
           "Porque é a vergonha que causa a gaguez",
-          "Porque a ansiedade é a causa de raiz",
+          "Porque a ansiedade é a causa principal",
           "Não aborda; a terapia ignora as emoções"
         ],
         "explanation": "Muitos adultos carregam vergonha e autoestigma acumulados que afetam o humor e a participação, por isso a terapia trabalha-os a par da fala. É uma consequência a resolver, não a causa da gaguez."
@@ -263,7 +263,7 @@
           "A parte visível é pequena; a escondida é a maior",
           "A gaguez dissolve-se por completo com prática diária suficiente"
         ],
-        "explanation": "O que os outros veem ou ouvem é só uma parte. O resto, a vergonha, o medo e o evitamento, fica escondido e muitas vezes aumenta a tensão e o esforço da gaguez."
+        "explanation": "O que os outros veem ou ouvem é só uma parte. A vergonha, o medo e o evitamento ficam escondidos e aumentam muitas vezes a tensão e o esforço da gaguez."
       },
       "q4": {
         "question": "Evitar constantemente as palavras temidas pode tornar a gaguez mais difícil de gerir ao longo do tempo.",
@@ -277,13 +277,13 @@
           "Está praticamente curada nesta altura",
           "Na verdade só gagueja nuns poucos momentos muito raros"
         ],
-        "explanation": "O evitamento pode mascarar a gravidade real. A gaguez encoberta e escondida pode ser tão significativa como a que se vê abertamente."
+        "explanation": "O evitamento pode mascarar a gravidade real. A gaguez encoberta pode ser tão significativa como a que se vê abertamente."
       },
       "q6": {
         "question": "A terapia ajuda a pessoa a afastar-se do evitamento e a caminhar para:",
         "options": [
           "Um ocultamento da gaguez ainda maior do que antes",
-          "A aproximação: gaguejar abertamente e revelá-lo",
+          "A aproximação, gaguejar abertamente e revelá-lo",
           "Falar apenas quando se sente fluente",
           "Ficar em silêncio em situações difíceis"
         ],
@@ -301,33 +301,33 @@
     "true": "Verdadeiro",
     "false": "Falso",
     "check_answer": "Verificar resposta",
-    "next_question": "Próxima pergunta",
+    "next_question": "Pergunta seguinte",
     "see_results": "Ver resultados",
     "correct": "Correto!",
     "incorrect": "Não é bem assim",
-    "encouragement": "Leva o teu tempo. Isto é para aprender.",
+    "encouragement": "Sem pressa.",
     "results": {
-      "title": "Questionário completo!",
+      "title": "Questionário concluído!",
       "score": "Acertaste {{correct}} de {{total}}",
-      "passing": "Percebes bem este tópico.",
-      "needs_review": "Vamos rever um pouco mais antes de avançar. Aprender leva tempo.",
+      "passing": "Conheces bem este tema.",
+      "needs_review": "Revê as explicações abaixo e tenta novamente.",
       "retry": "Tentar novamente",
       "continue": "Continuar",
-      "needs_review_warm": "Alguns tópicos para rever. Revê as explicações abaixo e tenta novamente quando quiseres.",
+      "needs_review_warm": "Alguns pontos para rever. Lê as explicações abaixo e tenta novamente.",
       "review_title": "Revisão das perguntas",
       "title_passed": "Muito bem!",
       "title_review": "Quase lá!",
-      "save_failed": "As tuas respostas foram verificadas localmente mas não foi possível guardá-las. Tenta novamente quando tiveres ligação."
+      "save_failed": "As tuas respostas foram verificadas, mas não conseguimos guardá-las. Tenta novamente quando voltares a ter ligação."
     },
     "correct_answer_label": "Resposta correta",
     "your_answer_label": "A tua resposta",
     "passed": "Muito bem!",
     "almost_there": "Quase lá!",
-    "review_hint": "Alguns tópicos para rever. Faz parte da aprendizagem. Revê as explicações e tenta novamente quando quiseres.",
+    "review_hint": "Alguns pontos para rever. Lê as explicações e tenta novamente quando quiseres.",
     "try_again": "Rever e praticar novamente",
-    "no_questions": "Nenhuma pergunta configurada para este passo.",
+    "no_questions": "Ainda não há perguntas para este passo.",
     "question_of": "Pergunta {{current}} de {{total}}",
-    "exercise_quiz_encouragement": "Sem pressa, toma o teu tempo.",
+    "exercise_quiz_encouragement": "Vai ao teu ritmo.",
     "pick_answer": "Escolhe primeiro uma resposta."
   }
 }

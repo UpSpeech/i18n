@@ -16,12 +16,12 @@
   "patient": "Paciente",
   "therapist": "Terapeuta",
   "results_title": "Cuentas generadas",
-  "security_warning": "Estas credenciales se muestran solo una vez. Cópialas o descárgalas ahora. Las contraseñas no se pueden recuperar después.",
+  "security_warning": "Se muestran solo una vez. Cópialas o descárgalas ahora. Las contraseñas no se pueden recuperar.",
   "download_csv": "Descargar CSV",
   "copy_all": "Copiar todo",
-  "copied": "¡Copiado!",
+  "copied": "Copiado",
   "errors": {
-    "generate_failed": "Error al generar cuentas"
+    "generate_failed": "No se pudieron generar las cuentas. Inténtalo de nuevo."
   },
   "admin_pilot_count": "Número de cuentas",
   "generated": "{{count}} cuentas generadas",

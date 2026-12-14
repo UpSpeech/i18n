@@ -7,7 +7,7 @@
   "search_placeholder": "Search for help...",
   "video_library": "Video library",
   "faq_title": "Frequently asked questions",
-  "no_results": "No results found. Try a different search term.",
+  "no_results": "No matches. Try different words.",
   "show_more_videos": "Show more videos",
   "show_less": "Show less",
   "more": "more",
@@ -38,7 +38,7 @@
       "description": "What you can change about your account, and where"
     },
     "my_journey": {
-      "title": "Your therapy journey",
+      "title": "Your learning path",
       "description": "How your path is laid out, and how to open a step"
     },
     "complete_exercise": {
@@ -59,15 +59,15 @@
     },
     "generate_report": {
       "title": "Generating an AI report",
-      "description": "Upload a recording and generate a therapy report with AI"
+      "description": "Upload a session recording and draft a report with AI"
     },
     "edit_report": {
       "title": "Editing a report",
-      "description": "Changing a report's wording before you sign it"
+      "description": "Editing a report before you confirm it"
     },
     "assign_exercise": {
       "title": "Assigning an exercise",
-      "description": "Browse the exercise library and assign a game to a patient"
+      "description": "Pick an exercise from the library and assign it to a patient"
     },
     "review_submission": {
       "title": "Reviewing a patient submission",
@@ -75,7 +75,7 @@
     },
     "learning_paths": {
       "title": "Managing learning paths",
-      "description": "View learning paths, see assigned patients and their progress"
+      "description": "View learning paths and check how assigned patients are doing"
     },
     "user_management": {
       "title": "Managing users",
@@ -91,7 +91,7 @@
     },
     "control_room": {
       "title": "The recording review control room",
-      "description": "Review recordings and view the annotation workstation"
+      "description": "Review recordings and annotate them"
     },
     "welcome_patient": {
       "title": "Welcome to UpSpeech",
@@ -115,47 +115,47 @@
   "faq": {
     "what_is_upspeech": {
       "question": "What is UpSpeech and who is it for?",
-      "answer": "UpSpeech is a speech therapy platform built for therapists and their patients, with a focus on stuttering therapy. Therapists use it to assign exercises, manage learning paths, generate clinical reports with AI, and track patient progress. Patients use it to practise daily exercises, follow structured learning paths, and record practice sessions."
+      "answer": "UpSpeech is a speech therapy platform for therapists and their patients, focused on stuttering therapy. Therapists assign exercises, manage learning paths, draft reports with AI, and track progress. Patients follow their path, practise daily exercises, and record sessions between appointments."
     },
     "what_are_learning_paths": {
       "question": "What are learning paths?",
-      "answer": "Learning paths are structured therapy programmes with milestones. Each milestone contains multiple steps with different exercise types (standard practice, scenarios, quizzes, reflections, and modelling). Patients follow the path sequentially, and therapists control when steps are completed or skipped."
+      "answer": "Learning paths are step-by-step therapy programmes grouped into milestones. Steps can be standard practice, scenarios, quizzes, reflections, or modelling. Patients work through them in order, and the therapist decides when to complete or skip a step."
     },
     "learning_path_progression": {
       "question": "How does progression through a learning path work?",
-      "answer": "Patients practise each step as many times as they like, but only the therapist can mark a step as complete or skip it. When the therapist completes a step, the next one opens. Therapists can also reopen completed or skipped steps if needed. UpSpeech tracks progress per milestone and overall."
+      "answer": "Patients can practise a step as many times as they like, and only the therapist can mark it complete or skip it. Once a step is completed, the next one opens. Therapists can also reopen completed or skipped steps anytime. Progress is tracked per milestone and overall."
     },
     "learning_path_access": {
       "question": "How do I access my learning path?",
-      "answer": "Patients can access their learning path from the My Journey page in the sidebar. Therapists can view and manage patient learning paths from the Patients page by selecting a patient and opening their learning path tab."
+      "answer": "Patients open their learning path from the sidebar. Therapists can view and manage a patient's path from the Patients page by opening that patient and choosing the learning path tab."
     },
     "exercise_types": {
       "question": "What types of exercises are available?",
-      "answer": "There are two main types. Mini games are daily practice exercises assigned by your therapist that you complete at home, with streak tracking. AI scenarios let you practise real-life conversations (job interviews, phone calls, etc.) with an AI partner."
+      "answer": "There are two main types. Mini games are daily exercises your therapist assigns for home practice, with streak tracking. AI scenarios let you practise real-life conversations like job interviews or phone calls with an AI partner."
     },
     "complete_daily_exercise": {
       "question": "How do I complete a daily exercise?",
-      "answer": "Go to Assignments in the sidebar, select a pending exercise, and follow the instructions. Each assignment allows one completion per day. A completed exercise counts toward your streak. Your therapist sets a deadline and target number of completions for each assignment."
+      "answer": "Open Assignments in the sidebar, pick a pending exercise, and follow the instructions. You can complete each assignment once a day, and each one counts towards your streak. Your therapist sets the deadline and how many times to complete it."
     },
     "exercise_streaks": {
       "question": "How do exercise streaks work?",
-      "answer": "Streaks track consecutive days you complete exercises. If you miss a day, your streak resets to zero. Your therapist can see your streak."
+      "answer": "Streaks count how many days in a row you complete exercises. Miss a day and your streak resets to zero. Your therapist can see your streak."
     },
     "custom_exercises": {
       "question": "Can therapists create custom exercises?",
-      "answer": "Yes. Therapists can create custom mini games in the Exercise Library. You can set a technique, difficulty level (1-5), instructions, and upload reference videos."
+      "answer": "Yes. Therapists can create custom mini games in the Exercise Library, with a technique, difficulty level (1-5), instructions, and reference videos."
     },
     "exercise_assignment": {
       "question": "How do I assign exercises to patients?",
-      "answer": "Go to Mini Games in the Exercise section, browse or search for exercises, and click Assign. Select the patient, set a deadline and target number of completions, and optionally add instructions or reference videos. The patient will see it in their Assignments page."
+      "answer": "Open Mini Games under Exercises, find the exercise you want, and select Assign. Pick the patient, set a deadline and target count, and add instructions or reference videos if needed. It will show up on the patient's Assignments page."
     },
     "what_are_scenarios": {
       "question": "What are AI practice scenarios?",
-      "answer": "AI scenarios let you practise real-life conversations in a safe environment. You can practise situations like job interviews, phone calls, ordering food, medical appointments, public speaking, and more. The AI responds naturally, and you use your fluency techniques as you go."
+      "answer": "AI scenarios let you practise everyday conversations like job interviews, phone calls, ordering food, medical appointments, or public speaking. The AI responds naturally while you practise your fluency techniques."
     },
     "how_scenarios_work": {
       "question": "How do AI scenarios work?",
-      "answer": "Your therapist assigns a scenario, or it may be part of your learning path. When you start the session, the AI opens a conversation based on the scenario. You respond by text or audio. When you're done, the AI gives you feedback and an analysis of your session."
+      "answer": "Your therapist assigns a scenario, or it comes up in your learning path. When you start, the AI opens the conversation and you reply by voice or text. Afterwards, you get feedback and a summary of the session."
     },
     "report_generation": {
       "question": "How does AI report generation work?",
@@ -163,7 +163,7 @@
     },
     "report_types": {
       "question": "What report types are available?",
-      "answer": "There are two types: Assessment reports for initial evaluations and Session reports for documenting individual therapy sessions. Choose the type that matches your session purpose when uploading the audio recording."
+      "answer": "There are two types: Assessment reports for initial evaluations and Session reports for individual therapy sessions. Pick the one that fits when you record or upload the audio."
     },
     "edit_report": {
       "question": "Can I edit a report after it's generated?",
@@ -171,15 +171,15 @@
     },
     "report_templates": {
       "question": "How do report templates work?",
-      "answer": "Reports use templates that match your organisation's branding, including colours and logo. Templates can be customised per organisation. Admins can configure them in Organisation Settings."
+      "answer": "Reports use your organisation's branding, including its colours and logo. Admins can customise the template in Organisation Settings."
     },
     "disfluency_annotations": {
       "question": "What are disfluency annotations?",
-      "answer": "Disfluency annotations mark specific moments in a recording where speech disruptions occur. You can annotate repetitions, prolongations, blocks, escape behaviours, avoidance behaviours, and starter/postponement patterns. Each annotation is timestamped to the exact moment in the recording, so patterns show up over time."
+      "answer": "Disfluency annotations mark moments in a recording where speech disruptions happen: repetitions, prolongations, blocks, escape behaviours, avoidance behaviours, and starter or postponement patterns. Each one is timestamped to the exact moment in the recording."
     },
     "technique_annotations": {
       "question": "What are technique annotations?",
-      "answer": "Technique annotations mark when you use specific fluency strategies in a recording, such as voluntary stuttering, holding onto stuttering, pull-outs, or cancelling. They help you and your therapist see which techniques you're practising and track your use of them over time."
+      "answer": "Technique annotations mark when you use fluency strategies in a recording, such as voluntary stuttering, holding onto stuttering, pull-outs, or cancelling. You and your therapist can see which techniques you practise over time."
     },
     "edit_annotations": {
       "question": "Can I edit annotations after saving?",
@@ -187,11 +187,11 @@
     },
     "recording_reviews": {
       "question": "What is the Recording Reviews feature?",
-      "answer": "Recording Reviews (available to admins and users with special access) is a dedicated tool for evaluating patient recordings across the organisation. Reviewers can annotate disfluencies and techniques, add clinical notes, and work through a review queue."
+      "answer": "Recording Reviews lets admins and reviewers with special access work through a queue of patient recordings across the organisation, annotate disfluencies and techniques, and add clinical notes."
     },
     "accept_invite": {
       "question": "How do I join my therapist's organisation?",
-      "answer": "Your therapist will send you an email invitation with a link. Click the link to create your account and you'll be automatically linked to your therapist. Invite links expire after 7 days, so sign up before then."
+      "answer": "Your therapist sends you an email invite with a link. Open the link to create your account and you'll be linked to them automatically. Invite links expire after 7 days."
     },
     "therapist_add_patient": {
       "question": "How do I add patients as a therapist?",
@@ -199,23 +199,23 @@
     },
     "therapist_visibility": {
       "question": "What can my therapist see about my progress?",
-      "answer": "Your therapist can see your completed exercises, exercise streaks, practice recordings, disfluency and technique annotations, learning path progress, and overall activity statistics. They cannot see your account password."
+      "answer": "Your therapist can see your completed exercises, streaks, practice recordings, annotations, learning path progress, and activity stats. They cannot see your password."
     },
     "view_progress": {
       "question": "Where can I track my progress?",
-      "answer": "Your Dashboard shows an overview of your activity, streaks, and recent exercises. The Assignments page tracks your exercise completions and deadlines. My Journey shows your learning path progress across milestones. Therapists can see detailed patient progress from the Patients page."
+      "answer": "Your Dashboard shows your activity, streaks, and recent exercises. Assignments tracks completions and deadlines, and your learning path shows progress across milestones. Therapists can view detailed progress on each patient's page."
     },
     "view_recordings_reports": {
       "question": "Where can I see my recordings and reports?",
-      "answer": "Patients can view past exercise submissions in the History page under Exercises. Therapists can access the Reports page to view all therapy reports, and the Submissions page to review patient exercise recordings."
+      "answer": "Patients can see past exercise recordings on the History page under Exercises. Therapists can find reports on the Reports page and patient recordings on the Submissions page."
     },
     "analytics": {
       "question": "What analytics are available?",
-      "answer": "Admins and owners can access the Analytics page for organisation-level metrics, including user activity, growth trends, and usage statistics. Therapists see patient-specific progress data on each patient's profile page."
+      "answer": "Admins and owners can open Analytics for organisation-wide metrics like user activity, growth trends, and usage. Therapists see individual progress on each patient's page."
     },
     "change_language": {
       "question": "How do I change my language?",
-      "answer": "Go to Account Settings in the sidebar and select your preferred language. The platform is available in English, Portuguese, and Spanish. Your choice is saved and applies across all pages."
+      "answer": "Open Account Settings in the sidebar and choose English, Portuguese, or Spanish. Your choice applies across the whole app."
     },
     "dark_mode": {
       "question": "Does UpSpeech support dark mode?",
@@ -223,23 +223,23 @@
     },
     "user_roles": {
       "question": "What are the different user roles?",
-      "answer": "There are five roles: Owner manages the entire platform. Admin manages an organisation's users and settings. Therapist manages patients, exercises, reports, and learning paths. Patient and Member are both patient roles with the same permissions: they complete exercises and follow therapy programmes."
+      "answer": "There are five roles. Owner manages the whole platform. Admin manages an organisation's users and settings. Therapist manages patients, exercises, reports, and learning paths. Patient and Member have the same patient permissions to do exercises and follow therapy programmes."
     },
     "audio_formats": {
       "question": "What audio and video formats are supported?",
-      "answer": "The platform accepts WAV, MP3, M4A, and other common audio formats for session recordings. You can also record audio directly in the browser. Video (MP4, WebM) works for exercise reference videos and practice recordings."
+      "answer": "UpSpeech accepts WAV, MP3, M4A, and other common audio formats for session recordings, or you can record directly in your browser. MP4 and WebM work for reference videos and practice recordings."
     },
     "transcription_process": {
       "question": "How does the transcription process work?",
-      "answer": "After uploading a session recording, AI speech recognition automatically transcribes your audio. The process takes a few minutes depending on the recording length. You can track the status (pending, processing, processed) on the report page. When it finishes, UpSpeech uses the transcription to generate your therapy report."
+      "answer": "Once you upload a session recording, AI transcribes it automatically. This takes a few minutes depending on length, and you can check its status (pending, processing, or processed) on the report page. When it finishes, UpSpeech drafts your report from the transcript."
     },
     "support": {
       "question": "How do I contact support?",
-      "answer": "Email us at support@upspeech.com or use the Email support button below. We typically respond within 24 hours."
+      "answer": "Email support@upspeech.com or use the Email support button below. We usually reply within 24 hours."
     },
     "expert_reviews": {
       "question": "What is the Recording Reviews feature?",
-      "answer": "Recording Reviews (available to admins and users with special access) is a dedicated tool for evaluating patient recordings across the organisation. Reviewers can annotate disfluencies and techniques, add clinical notes, and work through a review queue."
+      "answer": "Recording Reviews lets admins and reviewers with special access work through a queue of patient recordings across the organisation, annotate disfluencies and techniques, and add clinical notes."
     }
   },
   "documentation": {
@@ -262,7 +262,7 @@
     "unavailable_title": "This guide isn't available",
     "unavailable_description": "Pick another guide in Help.",
     "back_to_help": "Back to Help",
-    "load_failed": "This walkthrough couldn't load. Try again.",
+    "load_failed": "This guide couldn't load. Try again.",
     "progress": "{{current}} of {{total}}",
     "done": "Done"
   },
@@ -362,7 +362,7 @@
         "3": "Check the language and how you'll record, then carry on.",
         "4": "Choose guided mode and begin.",
         "5": "Read the briefing, then start the conversation.",
-        "6": "The other person speaks first, so listen to them.",
+        "6": "The other person speaks first.",
         "7": "Click to start your answer.",
         "8": "Say your answer, then click again to send it.",
         "9": "Open Chat to read the conversation.",
@@ -534,7 +534,7 @@
         "5": "Confirm the patient agreed to the recording.",
         "6": "Start recording when the session begins.",
         "7": "Stop when the session ends.",
-        "8": "The recording uploads itself and the AI drafts the report."
+        "8": "The recording uploads automatically and the AI drafts the report."
       }
     },
     "edit_report": {
@@ -636,10 +636,10 @@
       "callouts": {
         "web": {
           "1": {
-            "1": "Start today's activity with the child.",
-            "2": "The child earns a sticker for each week of practice.",
+            "1": "Start today's activity with your child.",
+            "2": "Your child earns a sticker for each week of practice.",
             "3": "See every practice you have sent.",
-            "4": "Open the child's path and what comes next."
+            "4": "Open your child's path and what comes next."
           }
         },
         "ios": {
@@ -647,7 +647,7 @@
             "1": "Start today's activity with your child.",
             "2": "The stickers your child earns for practising.",
             "3": "See your child's path and what comes next.",
-            "4": "Read and answer the therapist's messages."
+            "4": "Read and answer your therapist's messages."
           }
         }
       }
@@ -674,7 +674,7 @@
           "1": {
             "1": "The patients who need you today, most urgent first.",
             "2": "All your patients.",
-            "3": "Record a session and get a report drafted.",
+            "3": "Record a session and get a draft report.",
             "4": "Ask how to do anything in UpSpeech."
           }
         }
@@ -684,31 +684,31 @@
   "sections": {
     "title": "Help centre",
     "getting_started": "Getting started",
-    "getting_started_body": "Welcome to UpSpeech! Your therapist will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_he": "Welcome to UpSpeech! Your therapist will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_she": "Welcome to UpSpeech! Your therapist will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_named": "Welcome to UpSpeech! {{therapist}} will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_named_he": "Welcome to UpSpeech! {{therapist}} will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_named_she": "Welcome to UpSpeech! {{therapist}} will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
+    "getting_started_body": "Welcome to UpSpeech. Your therapist sets up your learning path and assigns exercises. Check the Home tab to see today's practice.",
+    "getting_started_body_he": "Welcome to UpSpeech. Your therapist sets up your learning path and assigns exercises. Check the Home tab to see today's practice.",
+    "getting_started_body_she": "Welcome to UpSpeech. Your therapist sets up your learning path and assigns exercises. Check the Home tab to see today's practice.",
+    "getting_started_body_named": "Welcome to UpSpeech. {{therapist}} sets up your learning path and assigns exercises. Check the Home tab to see today's practice.",
+    "getting_started_body_named_he": "Welcome to UpSpeech. {{therapist}} sets up your learning path and assigns exercises. Check the Home tab to see today's practice.",
+    "getting_started_body_named_she": "Welcome to UpSpeech. {{therapist}} sets up your learning path and assigns exercises. Check the Home tab to see today's practice.",
     "exercises": "How do exercises work?",
-    "exercises_body": "Each exercise is part of your learning path. Tap on a step to see its exercises, then tap an exercise to begin. Some exercises involve recording audio or video. Grant camera and microphone permissions when asked.",
+    "exercises_body": "Each exercise is part of your learning path. Tap a step to see its exercises, then tap one to start. Some record audio or video. Allow camera and microphone access when asked.",
     "recordings": "Recording & uploads",
-    "recordings_body": "When you record audio or video during an exercise, the recording is uploaded automatically in the background. You can submit your exercise while the upload is still in progress.",
+    "recordings_body": "Audio and video recordings upload automatically in the background. You can submit your exercise even while the upload is still running.",
     "progress": "Tracking your progress",
-    "progress_body": "Your progress is shown on the Home tab (completion rate, streak) and the Journey tab (milestone timeline). Your therapist can see your progress and provide feedback.",
-    "progress_body_named": "Your progress is shown on the Home tab (completion rate, streak) and the Journey tab (milestone timeline). {{therapist}} can see your progress and provide feedback.",
+    "progress_body": "See your completion rate and streak on Home, and your milestones on your learning path. Your therapist can see your progress and leave feedback.",
+    "progress_body_named": "See your completion rate and streak on Home, and your milestones on your learning path. {{therapist}} can see your progress and leave feedback.",
     "practice": "Standalone practice",
-    "practice_body": "The Practice tab lets you do extra practice outside your learning path. Browse exercises by technique and practise at your own pace.",
+    "practice_body": "Use the Practice tab for extra practice outside your learning path. Browse exercises by technique and practise at your own pace.",
     "notifications": "Notifications",
-    "notifications_body": "Enable push notifications to get reminders about new exercises, therapist feedback, and practice streaks. You can manage notification permissions in your device settings.",
+    "notifications_body": "Turn on notifications for reminders about new exercises, therapist feedback, and streaks. You can change permissions anytime in your phone settings.",
     "account": "Account & settings",
-    "account_body": "From the Profile tab you can edit your name, change your password, switch language, and toggle dark mode. Your therapist manages your clinic assignment.",
-    "account_body_named": "From the Profile tab you can edit your name, change your password, switch language, and toggle dark mode. {{therapist}} manages your clinic assignment.",
+    "account_body": "In Profile, you can edit your name, change your password, switch language, and turn dark mode on or off. Your therapist manages your clinic assignment.",
+    "account_body_named": "In Profile, you can edit your name, change your password, switch language, and turn dark mode on or off. {{therapist}} manages your clinic assignment.",
     "contact": "Need more help?",
-    "contact_body": "Contact your therapist or clinic for questions about your therapy plan. For technical issues, reach out to your clinic administrator.",
-    "contact_body_named": "Contact {{therapist}} or your clinic for questions about your therapy plan. For technical issues, reach out to your clinic administrator."
+    "contact_body": "Ask your therapist or clinic about your therapy plan. For technical problems, contact your clinic administrator.",
+    "contact_body_named": "Ask {{therapist}} or your clinic about your therapy plan. For technical problems, contact your clinic administrator."
   },
   "walkthroughs_heading": "Step by step",
-  "walkthroughs_load_failed": "Walkthroughs couldn't load. Try again.",
+  "walkthroughs_load_failed": "Guides couldn't load. Try again.",
   "questions_heading": "Questions"
 }

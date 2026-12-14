@@ -3,7 +3,7 @@
     "what_is_stuttering": {
       "q1": {
         "question": "Stuttering is caused by nervousness, anxiety, or a lack of willpower.",
-        "explanation": "Anxiety and stress can make stuttering harder in the moment, but they do not cause it. Stuttering is a neurodevelopmental condition with a genetic and neurological basis."
+        "explanation": "Anxiety and stress can make stuttering worse in the moment, but they don't cause it. Stuttering is a neurodevelopmental condition with a genetic and neurological basis."
       },
       "q2": {
         "question": "What are the core behaviours of stuttering?",
@@ -51,7 +51,7 @@
           "Learned reactions to moments of stuttering",
           "Deliberate habits the person could simply stop"
         ],
-        "explanation": "Secondary behaviours are learned physical reactions layered on top of the core stutter. They are not its cause, and they are not something a person can just switch off."
+        "explanation": "Secondary behaviours are learned physical reactions layered on top of the core stutter. They aren't its cause, and a person can't simply switch them off."
       }
     },
     "how_speech_works": {
@@ -66,7 +66,7 @@
         "explanation": "Speech is built from three coordinated systems: breathing, phonation at the larynx, and articulation with the tongue, palate, and lips, all directed by the brain."
       },
       "q2": {
-        "question": "Where does the difference that underlies stuttering mainly lie?",
+        "question": "Where does the difference behind stuttering mainly lie?",
         "options": [
           "In malformed or damaged vocal cords",
           "In weak or insufficiently trained breathing muscles",
@@ -147,7 +147,7 @@
           "Preparing before an expected hard word",
           "Easing out of the tension as the stutter happens"
         ],
-        "explanation": "A pull-out means easing out of tension during the stuttering moment itself. Preparing beforehand is a preparatory set, and repairing afterward is a cancellation."
+        "explanation": "A pull-out means easing out of tension during the stuttering moment itself. Preparing beforehand is a preparatory set, and repairing afterwards is a cancellation."
       },
       "q5": {
         "question": "Relapse, meaning stuttering more again after a period of therapy, is a normal and expected part of the process.",
@@ -171,7 +171,7 @@
           "Nothing, therapy is purely mechanical",
           "Thoughts and feelings, such as fear and avoidance"
         ],
-        "explanation": "Best-practice therapy also targets the internal side: reducing fear through desensitization, cutting avoidance, and self-disclosure."
+        "explanation": "Effective therapy also works on the internal side: reducing fear through desensitization, cutting avoidance, and self-disclosure."
       }
     },
     "therapeutic_objectives": {
@@ -263,7 +263,7 @@
           "The visible part is small; the hidden part is larger",
           "The stutter melts away entirely with enough daily practice"
         ],
-        "explanation": "What listeners see or hear is only part of it. The rest, shame, fear, and avoidance, stays hidden and often adds to the tension and effort of stuttering."
+        "explanation": "What listeners see or hear is only part of it. Shame, fear, and avoidance stay hidden and often add to the tension and effort of stuttering."
       },
       "q4": {
         "question": "Constantly avoiding feared words can make stuttering harder to manage over time.",
@@ -280,14 +280,14 @@
         "explanation": "Avoidance can mask real severity. Hidden, covert stuttering can be just as significant as stuttering that is openly visible."
       },
       "q6": {
-        "question": "Therapy helps a person move away from avoidance and toward:",
+        "question": "Therapy helps a person move away from avoidance and towards:",
         "options": [
           "Even greater concealment of the stutter than before",
           "Approach, meaning stuttering openly and disclosing",
           "Speaking only when feeling fluent",
           "Staying silent in hard situations"
         ],
-        "explanation": "Moving toward approach, including openly stuttering and telling listeners about it, reduces the push-pull conflict that fuels tension."
+        "explanation": "Moving towards approach, including openly stuttering and telling listeners about it, reduces the push-pull conflict that fuels tension."
       },
       "q7": {
         "question": "Secondary behaviours like extra tension and blinking are always helpful and make speaking easier.",
@@ -305,29 +305,29 @@
     "see_results": "See results",
     "correct": "Correct!",
     "incorrect": "Not quite",
-    "encouragement": "Take your time. This is about learning.",
+    "encouragement": "Take your time.",
     "results": {
       "title": "Quiz complete!",
       "score": "You got {{correct}} out of {{total}} correct",
       "passing": "You know this topic well.",
-      "needs_review": "Let's review a bit more before moving on. Learning takes time.",
+      "needs_review": "Review the explanations below, then give it another go.",
       "retry": "Try again",
       "continue": "Continue",
-      "needs_review_warm": "A few topics to revisit. Review the explanations below and try again when you're ready.",
+      "needs_review_warm": "A few points to revisit. Read the explanations below, then try again.",
       "review_title": "Question review",
       "title_passed": "Well done!",
       "title_review": "Almost there!",
-      "save_failed": "Your answers were checked locally but couldn't be saved. Try again when you have a connection."
+      "save_failed": "Your answers were checked, but couldn't be saved. Try again when you're back online."
     },
     "correct_answer_label": "Correct answer",
     "your_answer_label": "Your answer",
     "passed": "Well done!",
     "almost_there": "Almost there!",
-    "review_hint": "A few topics to revisit. That is part of learning. Review the explanations and try again when you're ready.",
-    "try_again": "Review & practice again",
-    "no_questions": "No quiz questions configured for this step.",
+    "review_hint": "A few points to revisit. Read the explanations and try again when you're ready.",
+    "try_again": "Review and practise again",
+    "no_questions": "No questions for this step yet.",
     "question_of": "Question {{current}} of {{total}}",
-    "exercise_quiz_encouragement": "Take your time, there's no rush.",
+    "exercise_quiz_encouragement": "Go at your own pace.",
     "pick_answer": "Pick an answer first."
   }
 }

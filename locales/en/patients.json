@@ -19,11 +19,11 @@
   },
   "title": "My patients",
   "title_all": "Patients",
-  "subtitle": "Manage your assigned patients and track their progress",
+  "subtitle": "Your patients and their progress",
   "invite_patient": "Invite patient",
   "add_patient": "Create account",
   "add_new_patient": "Create patient account",
-  "add_new_patient_description": "Your patient will use these credentials to sign in.",
+  "add_new_patient_description": "Your patient will use these details to sign in.",
   "edit_patient": "Edit patient",
   "update_patient": "Update patient",
   "delete_patient": "Delete patient",
@@ -41,7 +41,7 @@
     "consistency": "Consistency",
     "activity_window": "(last 7 days)",
     "consistency_window": "(last 30 days)",
-    "activity_help": "How many days the patient practised in the last 7 days. Measures recent activity.",
+    "activity_help": "Days the patient practised in the last 7 days.",
     "consistency_help": "How regularly the patient practised over the last 30 days. Time since their last session counts against the score.",
     "activity_days": "{{days}}/7 days",
     "learning_path": "Learning path",
@@ -79,7 +79,7 @@
   },
   "empty_state": {
     "title": "No patients yet",
-    "description": "Get started by adding your first patient",
+    "description": "Add your first patient to get started.",
     "what_appears": "Each patient you add gets a page for their recordings, progress and your notes."
   },
   "filters": {
@@ -108,7 +108,7 @@
     "confirm_password": "Confirm password",
     "in_pilot": "Include in pilot programme",
     "title": "Create patient account",
-    "description": "Your patient will use these credentials to sign in.",
+    "description": "Your patient will use these details to sign in.",
     "password_hint": "At least 8 characters with letters and numbers",
     "first_name_required": "First name is required",
     "last_name_required": "Last name is required",
@@ -119,7 +119,7 @@
     "passwords_must_match": "Passwords must match",
     "submit": "Create account",
     "success": "Patient account created!",
-    "failed": "Failed to create patient. Please try again."
+    "failed": "Couldn't create the patient. Try again."
   },
   "invite_modal": {
     "title": "Invite patient",
@@ -132,13 +132,13 @@
     "revoke": "Revoke",
     "close": "Close"
   },
-  "delete_confirmation": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+  "delete_confirmation": "Delete {{name}}? This cannot be undone.",
   "invitation_sent": "Invitation",
   "entity_invitation": "Invitation",
   "entity_invite_link": "Invite link",
   "entity_patient": "Patient",
   "errors": {
-    "revoke_failed": "Failed to revoke invite. Please try again."
+    "revoke_failed": "Couldn't revoke the invite. Try again."
   },
   "quick_review": {
     "button_label": "Review pending practice ({{count}})",
@@ -169,7 +169,7 @@
     "empty_state_description": "No pending practice to review.",
     "exercise_type_label": "Type",
     "submitted_at_label": "Submitted",
-    "content_load_error": "Could not load submission content.",
+    "content_load_error": "Couldn't load this practice.",
     "content_recording": "Recording",
     "content_transcript": "Transcript",
     "view_full_scenario": "View full conversation",
@@ -195,10 +195,10 @@
       "scenario": "Scenario",
       "standard": "Practice",
       "modeling": "Modelling",
-      "mini_game": "Mini game"
+      "mini_game": "Mini-game"
     },
-    "finish_error": "Could not send feedback. Please try again.",
-    "save_error": "Could not save feedback. Please try again.",
+    "finish_error": "Couldn't send feedback. Try again.",
+    "save_error": "Couldn't save feedback. Try again.",
     "save_success": "Saved, but not sent yet. The patient gets it when you finish and notify.",
     "success_toast": "Feedback sent and patient notified.",
     "success_toast_no_notify": "Feedback saved. Notification is currently disabled.",
@@ -222,7 +222,7 @@
     "quick_review_feedback_label": "Feedback",
     "quick_review_feedback_placeholder": "Leave a note for this practice",
     "quick_review_batch_message_label": "Message for patient",
-    "quick_review_batch_message_placeholder": "Compose a message to send with your feedback...",
+    "quick_review_batch_message_placeholder": "Write a message to send with your feedback...",
     "exercise_type_labels": {
       "label": "Type",
       "pause": "Pause",
@@ -268,11 +268,11 @@
     "subtitle": "Feedback your therapist left on your recent practice.",
     "subtitle_named": "Feedback {{therapist}} left on your recent practice.",
     "empty_title": "Feedback arrives after a practice",
-    "empty_description": "Your therapist leaves notes after watching a practice.",
-    "empty_description_named": "{{therapist}} leaves notes after watching a practice.",
-    "empty_action": "Go to your journey",
-    "error_title": "Could not load feedback",
-    "load_error": "Something went wrong. Try refreshing the page.",
+    "empty_description": "Your therapist leaves notes after reviewing a practice.",
+    "empty_description_named": "{{therapist}} leaves notes after reviewing a practice.",
+    "empty_action": "Go to your path",
+    "error_title": "Couldn't load feedback",
+    "load_error": "Refresh the page to try again.",
     "view_step": "View step",
     "message_from": "Message from {{name}}",
     "first_recording": "Your first recording",
@@ -280,7 +280,7 @@
     "page_title_caregiver": "Feedback on {{child}}'s practice",
     "subtitle_caregiver": "Notes {{child}}'s therapist left on recent practice.",
     "empty_title_caregiver": "Feedback arrives after {{child}} practises",
-    "empty_description_caregiver": "{{child}}'s therapist leaves notes after watching a practice.",
+    "empty_description_caregiver": "{{child}}'s therapist leaves notes after reviewing a practice.",
     "empty_action_caregiver": "Go to the plan"
   },
   "scenarioSettings": {
@@ -372,7 +372,7 @@
     "child_saved": "{{name}}'s profile is saved. Check the caregiver details and continue to send the invite.",
     "summary_invite_sent_to": "Invite sent to",
     "language_label": "Invite and app language",
-    "linked_heading": "{{name}} is added",
+    "linked_heading": "{{name}} has been added",
     "linked_body": "{{email}} already has an UpSpeech account. {{name}} now shows on it, and we emailed them to say so.",
     "summary_linked_to": "Added to",
     "button": "Add patient",
@@ -403,7 +403,7 @@
       "remind": "Send a reminder",
       "remind_named": "Remind {{name}}",
       "title": "The intake has not been completed yet",
-      "body": "Once it is, the answers arrive here as a pre-session brief. You will see it before you walk into the room."
+      "body": "Once completed, the answers appear here as a pre-session brief."
     },
     "badge": {
       "self_completed": "Self-completed",
@@ -435,11 +435,11 @@
       "done_body": "Thank you. Your therapist reads this before your next session.",
       "done_body_named": "Thank you. {{therapist}} reads this before your next session.",
       "filing": "Saving your answers",
-      "file_failed": "Your answers did not reach us. Please contact your therapist, and do not close this tab: what you said is still here.",
-      "file_failed_named": "Your answers did not reach us. Please contact {{therapist}}, and do not close this tab: what you said is still here.",
-      "resume_failed": "We could not pick your interview back up. Try again in a moment.",
+      "file_failed": "Your answers didn't go through. Contact your therapist and keep this tab open. Your answers are still here.",
+      "file_failed_named": "Your answers didn't go through. Contact {{therapist}} and keep this tab open. Your answers are still here.",
+      "resume_failed": "Couldn't resume your interview. Try again in a moment.",
       "resume_retry": "Try again",
-      "send_failed": "That did not go through. Try again in a moment.",
+      "send_failed": "That didn't go through. Try again in a moment.",
       "expired": "This conversation expired. Start a new one.",
       "stranded": "This interview is no longer open. Starting again takes a few minutes.",
       "restart": "Start again",
@@ -471,14 +471,14 @@
       "shapes_plan": "Helps shape the plan",
       "intake_interview_done_body": "Thank you. Your therapist reads this before your next session.",
       "file_failed_title": "Not saved yet",
-      "intake_interview_file_failed": "We could not save your answers. They are still here, so you can try again.",
+      "intake_interview_file_failed": "Couldn't save your answers. They're still here. Try again.",
       "invited_by_therapist_named": "Set by {{therapist}}"
     },
     "title": "Intake",
     "view": "View intake",
     "mobile": {
       "required_title": "A few questions first",
-      "required_body": "The clinic asks for a short interview before the first session. It runs in your browser, and this app picks up where you left off once it is filed.",
+      "required_body": "The clinic asks for a short interview before the first session. It opens in your browser, and the app picks up where you left off once you finish.",
       "required_open": "Open the interview",
       "required_done": "I have finished it"
     }
@@ -489,9 +489,9 @@
     "linked": "Linked",
     "unlink": "Unlink",
     "unlink_title": "Unlink {{caregiver}} from {{child}}?",
-    "unlink_body": "{{caregiver}} will stop seeing {{child}}'s practice and can no longer run it. Nothing is deleted, and you can send a new request later.",
+    "unlink_body": "{{caregiver}} will no longer see or run {{child}}'s practice. You can send a new request anytime.",
     "unlink_confirm": "Unlink",
-    "unlink_error": "We could not unlink. Try again."
+    "unlink_error": "Couldn't unlink. Try again."
   },
   "history": {
     "empty_title": "Nothing practised yet",
@@ -596,11 +596,11 @@
     "start_again": "Start again",
     "try_again": "Try again",
     "preparing": "Getting the demo ready",
-    "no_answer": "The caregiver app did not answer. Check your connection and try again.",
+    "no_answer": "The caregiver app didn't respond. Check your connection and try again.",
     "refused": "The caregiver demo is not switched on for your clinic.",
     "rate_limited": "You have started the demo many times in the last hour. Wait a little, then try again.",
     "unavailable": "The demo cannot be prepared just now. Try again in a few minutes.",
-    "failed": "The demo did not open. Try again."
+    "failed": "Couldn't open the demo. Try again."
   },
   "adult_demo": {
     "launch": "Show the patient app",
@@ -609,7 +609,7 @@
     "frame_title": "The patient app",
     "card_title": "The patient's app",
     "card_body": "Open the app as a made-up patient and show what practising at home looks like.",
-    "no_answer": "The patient app did not answer. Check your connection and try again.",
+    "no_answer": "The patient app didn't respond. Check your connection and try again.",
     "refused": "The demo is not switched on for your clinic."
   },
   "list": {

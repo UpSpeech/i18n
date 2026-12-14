@@ -1,16 +1,16 @@
 {
-  "page_title": "Feature flag management",
-  "page_description": "Manage feature flags across all tenants (Owner only)",
+  "page_title": "Feature flags",
+  "page_description": "Turn features on or off per tenant, or globally. Owners only.",
   "intro": {
     "title": "How feature flags work",
-    "description_html": "Each flag resolves to one of three values for a given tenant: a <strong>global override</strong> (forces a value across every tenant), a <strong>per-tenant override</strong> (a custom value just for this tenant), or the <strong>default</strong> defined in code.",
+    "description_html": "Each flag uses one of three levels: a <strong>global override</strong> for all tenants, a <strong>per-tenant override</strong> for this tenant only, or the <strong>default</strong> in code.",
     "precedence": "Precedence: global override > per-tenant override > default.",
     "dismiss": "Got it",
     "show_help": "How feature flags work"
   },
   "legend": {
-    "enabled": "Currently on for this tenant",
-    "disabled": "Currently off for this tenant",
+    "enabled": "On for this tenant",
+    "disabled": "Off for this tenant",
     "global_override": "Forced on or off for every tenant",
     "override": "Custom value for this tenant",
     "default": "Using the default value"
@@ -18,7 +18,7 @@
   "tenants": {
     "title": "Tenants",
     "total": "{{count}} total",
-    "select_prompt": "Select a tenant to view and manage feature flags",
+    "select_prompt": "Select a tenant to manage its flags.",
     "system_subtitle": "Global overrides",
     "search_placeholder": "Search tenants",
     "no_results": "No tenants match \"{{query}}\"",
@@ -39,8 +39,8 @@
     "key_label": "Key:",
     "toggle_on": "ON",
     "toggle_off": "OFF",
-    "click_to_enable": "Click to enable",
-    "click_to_disable": "Click to disable",
+    "click_to_enable": "Turn on",
+    "click_to_disable": "Turn off",
     "global_override_badge": "Global override",
     "copy_key": "Copy flag key",
     "copied": "Copied",
@@ -53,28 +53,28 @@
     "toggled": "Flag updated",
     "section": "Flags",
     "empty": "No feature flags",
-    "empty_hint": "There are no feature flags to configure for this tenant."
+    "empty_hint": "No feature flags for this tenant."
   },
   "system_tenant": {
     "title": "Global feature flags",
-    "description": "You are viewing the system tenant. Use the controls below to set global overrides that affect <strong>all tenants</strong> at once."
+    "description": "Global overrides set here apply to <strong>all tenants</strong> at once."
   },
   "global_override": {
     "title": "Global override (affects all tenants)",
-    "no_override": "No global override - using per-tenant settings",
-    "enabled_all": "Globally ENABLED for all tenants",
-    "disabled_all": "Globally DISABLED for all tenants",
+    "no_override": "No global override. Using per-tenant settings.",
+    "enabled_all": "Globally enabled for all tenants",
+    "disabled_all": "Globally disabled for all tenants",
     "button_enable_all": "Enable all",
     "button_disable_all": "Disable all",
     "button_clear": "Clear override",
-    "button_enable_all_title": "Force enabled for all tenants",
-    "button_disable_all_title": "Force disabled for all tenants",
-    "button_clear_title": "Clear global override - use per-tenant settings",
-    "cannot_change_warning": "This flag has a global override - cannot be changed per-tenant"
+    "button_enable_all_title": "Enable for all tenants",
+    "button_disable_all_title": "Disable for all tenants",
+    "button_clear_title": "Clear global override and use per-tenant settings",
+    "cannot_change_warning": "Locked by a global override. Cannot be changed per tenant."
   },
   "warning": {
     "global_override_active": "Global override active",
-    "global_override_description": "This flag is <strong>globally {{status}}</strong> for all tenants. Tenant-specific settings are ignored. Go to <strong>System (Platform Owners)</strong> tenant to change the global override."
+    "global_override_description": "This flag is <strong>globally {{status}}</strong> for all tenants. Tenant settings are ignored. Change it in <strong>System (Platform Owners)</strong>."
   },
   "success": {
     "flag_enabled": "Feature flag \"{{key}}\" enabled",

@@ -1,7 +1,7 @@
 {
   "title_onboarding": "Avaliação inicial da fala",
   "title_weekly": "Check-in semanal",
-  "description_onboarding": "Responde com base na tua experiência da última semana. Não há respostas certas ou erradas.",
+  "description_onboarding": "Responde com base na tua última semana.",
   "description_weekly": "Como esteve a tua fala esta semana? Tu e o teu terapeuta podem comparar as tuas respostas semana a semana.",
   "description_weekly_named": "Como esteve a tua fala esta semana? Tu e {{therapist, o}} podem comparar as tuas respostas semana a semana.",
   "onboarding_gate": {
@@ -62,8 +62,8 @@
     "assessment_history": "Histórico de avaliações",
     "onboarding_assessment": "Avaliação inicial",
     "weekly_assessment": "Check-in semanal",
-    "no_assessments": "Nenhuma avaliação completada",
-    "no_assessments_description": "As avaliações aparecerão aqui quando o paciente completar o primeiro check-in.",
+    "no_assessments": "Ainda sem avaliações",
+    "no_assessments_description": "As avaliações aparecem aqui assim que o paciente fizer o primeiro check-in.",
     "total_assessments": "Total",
     "average_severity": "Severidade média",
     "latest_score": "Última pontuação",
@@ -91,8 +91,8 @@
       "steady": "Estável desde o último registo.",
       "harder": "Esta semana foi um pouco mais difícil. Acontece."
     },
-    "headline_first": "Este é o teu primeiro registo. Volta cada semana para veres como as coisas mudam.",
-    "headline_improving": "Estás a descer, menos {{points}} pontos do que no último registo. Bom trabalho.",
+    "headline_first": "Este é o teu primeiro registo. Volta todas as semanas para veres como evoluis.",
+    "headline_improving": "Desceste {{points}} pontos em relação ao último registo. Bom trabalho.",
     "headline_steady": "Estás estável desde o último registo.",
     "headline_harder": "Esta semana foi um pouco mais difícil do que a anterior. Acontece.",
     "trend_title": "Como tem sido falar ao longo do tempo",
@@ -107,10 +107,10 @@
     "error_title": "Não conseguimos carregar os teus registos",
     "error_description": "Tenta novamente daqui a pouco.",
     "empty_title": "Ainda sem registos",
-    "empty_description": "Assim que completares um registo semanal, o teu progresso aparece aqui."
+    "empty_description": "O teu progresso aparece aqui depois do teu primeiro registo semanal."
   },
-  "submit_success": "Avaliação submetida.",
-  "submit_error": "Falha ao submeter avaliação. Tenta novamente.",
+  "submit_success": "Respostas guardadas.",
+  "submit_error": "Não conseguimos guardar as tuas respostas. Tenta novamente.",
   "mobile": {
     "onboarding_title": "Um passo rápido antes de começarmos",
     "onboarding_description": "Estas perguntas são o teu ponto de partida, para comparares com os próximos check-ins.",
@@ -121,9 +121,9 @@
     "time_onboarding": "Cerca de 3 minutos",
     "time_weekly": "Cerca de 2 minutos",
     "question_of": "Pergunta {{current}} de {{total}}",
-    "success_title": "Avaliação concluída!",
-    "success_description": "As tuas respostas foram registadas e partilhadas com o teu terapeuta.",
-    "success_description_named": "As tuas respostas foram registadas e partilhadas com {{therapist, o}}.",
+    "success_title": "Tudo pronto!",
+    "success_description": "As tuas respostas foram guardadas e partilhadas com o teu terapeuta.",
+    "success_description_named": "As tuas respostas foram guardadas e partilhadas com {{therapist, o}}.",
     "submit_error": "Não foi possível guardar as tuas respostas. Verifica a tua ligação e tenta novamente.",
     "q1": "Quão grave foi a tua gaguez na última semana?",
     "q1_start": "Sem gaguez",

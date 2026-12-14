@@ -11,9 +11,9 @@
     "title": "Impersonate user",
     "target_user": "Target user",
     "read_only_label": "Read-only mode",
-    "read_only_description": "You can browse but cannot make any changes",
-    "read_write_description": "Changes will be saved permanently",
-    "read_write_warning": "Changes made in read-write mode will persist and cannot be rolled back. Use with caution.",
+    "read_only_description": "You can browse, but cannot make changes.",
+    "read_write_description": "Changes are saved permanently.",
+    "read_write_warning": "Changes in read-write mode are permanent and cannot be undone.",
     "confirm": "Start impersonation",
     "starting": "Starting...",
     "cancel": "Cancel"

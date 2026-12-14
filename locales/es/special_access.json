@@ -1,15 +1,15 @@
 {
   "page_title": "Accesos especiales",
-  "page_subtitle": "Otorgar permisos adicionales a terapeutas individuales más allá de su perfil estándar.",
+  "page_subtitle": "Dar acceso extra a terapeutas concretos, más allá de los permisos de su rol.",
   "permissions": {
     "control_room_access": {
       "title": "Acceso a revisión de grabaciones",
-      "description": "Acceder al panel de Revisión de Grabaciones para revisar grabaciones de pacientes en toda la organización."
+      "description": "Revisar grabaciones de pacientes en toda la organización."
     }
   },
   "granted_users": {
-    "empty": "Ningún terapeuta tiene este permiso asignado.",
-    "granted_by": "Otorgado por {{name}}",
+    "empty": "Ningún terapeuta tiene este acceso todavía.",
+    "granted_by": "Concedido por {{name}}",
     "therapist_singular": "terapeuta",
     "therapist_plural": "terapeutas"
   },
@@ -17,17 +17,17 @@
     "add_therapist": "Añadir terapeuta",
     "remove": "Eliminar",
     "cancel": "Cancelar",
-    "grant": "Otorgar acceso",
-    "grant_title": "Otorgar {{permission}}",
+    "grant": "Conceder acceso",
+    "grant_title": "Conceder {{permission}}",
     "revoke_title": "Revocar acceso"
   },
   "select_therapist": "Seleccionar un terapeuta...",
   "select_therapist_label": "Terapeuta",
-  "no_therapists_available": "Todos los terapeutas ya tienen este permiso.",
+  "no_therapists_available": "Todos los terapeutas ya tienen este acceso.",
   "success": {
-    "granted": "Acceso otorgado.",
+    "granted": "Acceso concedido.",
     "revoked": "Acceso revocado."
   },
-  "confirm_revoke": "¿Seguro que quieres revocar el acceso de {{name}}? Ya no podrá utilizar esta funcionalidad.",
-  "inherent_access_note": "Los administradores y propietarios siempre tienen este acceso. Usa esta sección para otorgarlo a terapeutas específicos."
+  "confirm_revoke": "¿Revocar el acceso de {{name}}? Dejará de poder usar esta funcionalidad.",
+  "inherent_access_note": "Administradores y propietarios ya tienen este acceso. Concédelo aquí a terapeutas concretos."
 }

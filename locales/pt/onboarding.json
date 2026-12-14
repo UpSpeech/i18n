@@ -5,20 +5,20 @@
         "title": "Boas-vindas à UpSpeech!",
         "title_he": "Bem-vindo à UpSpeech!",
         "title_she": "Bem-vinda à UpSpeech!",
-        "description": "Isto é para a prática entre as tuas sessões. O teu terapeuta atribui os exercícios, tu gravas a tua prática, e o teu terapeuta ouve como correu.",
-        "description_named": "Isto é para a prática entre as tuas sessões. {{therapist, o_start}} atribui os exercícios, tu gravas a tua prática, e {{therapist, o}} ouve como correu."
+        "description": "É aqui que praticas entre sessões. O teu terapeuta deixa aqui os exercícios e ouve as tuas gravações.",
+        "description_named": "É aqui que praticas entre sessões. {{therapist, o_start}} deixa aqui os exercícios e ouve as tuas gravações."
       },
       "caregiver": {
         "title": "Olá, {{name}}",
-        "description": "Vais orientar a prática em casa {{child, de}}. Os exercícios que o terapeuta atribuir aparecem aqui, para fazeres com {{child, o}} uns minutos de cada vez.",
-        "description_he": "Vais orientar a prática em casa do {{child}}. Os exercícios que o terapeuta atribuir aparecem aqui, para fazeres com o {{child}} uns minutos de cada vez.",
-        "description_she": "Vais orientar a prática em casa da {{child}}. Os exercícios que o terapeuta atribuir aparecem aqui, para fazeres com a {{child}} uns minutos de cada vez."
+        "description": "Aqui está a prática em casa {{child, de}}. Os exercícios do terapeuta aparecem aqui para fazeres com {{child, o}}, uns minutos de cada vez.",
+        "description_he": "Aqui está a prática em casa do {{child}}. Os exercícios do terapeuta aparecem aqui para fazeres com o {{child}}, uns minutos de cada vez.",
+        "description_she": "Aqui está a prática em casa da {{child}}. Os exercícios do terapeuta aparecem aqui para fazeres com a {{child}}, uns minutos de cada vez."
       },
       "therapist": {
         "title": "Boas-vindas à UpSpeech!",
         "title_he": "Bem-vindo à UpSpeech!",
         "title_she": "Bem-vinda à UpSpeech!",
-        "description": "Gere os teus pacientes, gera relatórios com IA e atribui exercícios num só local."
+        "description": "Gere os teus pacientes, prepara relatórios com IA e atribui exercícios."
       },
       "admin": {
         "title": "Boas-vindas à UpSpeech!",
@@ -38,12 +38,12 @@
           "title": "Primeiros passos como administrador"
         },
         "default": {
-          "description": "Aprende a utilizar a plataforma",
+          "description": "Aprende a usar a plataforma",
           "title": "Primeiros passos com a UpSpeech"
         },
         "patient": {
-          "description": "Como completar os exercícios que o teu terapeuta te atribui e gravar a tua prática",
-          "description_named": "Como completar os exercícios que {{therapist, o}} te atribui e gravar a tua prática",
+          "description": "Como fazer os exercícios que o teu terapeuta atribui e gravar a tua prática",
+          "description_named": "Como fazer os exercícios que {{therapist, o}} atribui e gravar a tua prática",
           "title": "Primeiros passos como paciente"
         },
         "therapist": {
@@ -60,7 +60,7 @@
     "checklist": {
       "title": "Os teus primeiros passos",
       "progress": "{{completed}} de {{total}} completos",
-      "progress_label": "Progresso de integração",
+      "progress_label": "Progresso inicial",
       "items_label": "Tarefas de início",
       "dismiss": "Fechar lista",
       "show_steps": "Ver passos",
@@ -70,9 +70,9 @@
       "footer_hint": "Completa estes passos ao teu ritmo",
       "patient": {
         "watch_video": "Conhece a UpSpeech",
-        "watch_video_description": "Um tour rápido para te sentires em casa",
+        "watch_video_description": "Um vídeo curto para veres como funciona a UpSpeech",
         "view_learning_path": "Vê o que te espera",
-        "view_learning_path_description": "Explora a tua jornada terapêutica e objetivos",
+        "view_learning_path_description": "Vê o teu percurso terapêutico e os teus objetivos",
         "complete_exercise": "Experimenta o teu primeiro exercício",
         "complete_exercise_description": "Vê o que o teu terapeuta preparou para ti",
         "record_session": "Pratica e grava",
@@ -80,7 +80,7 @@
       },
       "admin": {
         "dashboard_tour": "Explora o teu painel",
-        "dashboard_tour_description": "O que tens no teu painel",
+        "dashboard_tour_description": "Vê o que está no teu painel",
         "manage_users": "Gerir utilizadores",
         "manage_users_description": "Vê quem está na tua plataforma",
         "configure_settings": "Configurar definições",
@@ -89,14 +89,14 @@
         "view_analytics_description": "Consulta o envolvimento na plataforma"
       },
       "therapist": {
-        "invite_patient": "Dá as boas-vindas ao primeiro paciente",
+        "invite_patient": "Convida o teu primeiro paciente",
         "invite_patient_description": "Envia um convite para começarem a trabalhar juntos",
         "create_report": "Cria o teu primeiro relatório",
         "create_report_description": "Gera um relatório clínico assistido por IA",
         "assign_exercise": "Atribui um percurso de aprendizagem",
-        "assign_exercise_description": "Define a jornada terapêutica do teu paciente",
+        "assign_exercise_description": "Define o percurso terapêutico do teu paciente",
         "explore_library": "Descobre exercícios",
-        "explore_library_description": "Encontra jogos e tarefas prontas, e as imagens que os acompanham"
+        "explore_library_description": "Encontra jogos, tarefas prontas e imagens"
       }
     },
     "pilot": {
@@ -108,7 +108,7 @@
       "consent": {
         "heading": "Antes de começar",
         "title": "Consentimento e privacidade",
-        "intro": "A tua privacidade e segurança são a nossa prioridade. Por favor, reserva um momento para reveres as informações abaixo. Explicam como protegemos os teus dados durante o piloto.",
+        "intro": "Lê como protegemos os teus dados durante o piloto antes de continuares.",
         "terms_title": "Termos e condições",
         "terms_text": "Ao participares neste programa piloto, concordas em utilizar a UpSpeech de acordo com o seu propósito como ferramenta de apoio à terapia da fala. Os teus dados de utilização podem ser recolhidos de forma anonimizada para melhorar a plataforma. Podes retirar-te do piloto a qualquer momento contactando o teu administrador.",
         "privacy_title": "Política de privacidade",
@@ -116,13 +116,13 @@
         "privacy_link": "Ler a nossa política de privacidade completa",
         "accept_terms": "Aceito os termos e condições",
         "accept_privacy": "Aceito a política de privacidade",
-        "required_hint": "Por favor, completa este passo para continuares",
+        "required_hint": "Completa este passo para continuares",
         "training_benefit_title": "Ajuda a melhorar a UpSpeech para os outros"
       },
       "media": {
         "heading": "Câmara e microfone",
         "title": "Configura os teus dispositivos",
-        "description": "A UpSpeech precisa de acesso ao teu microfone e câmara para exercícios de fala e sessões de prática. Vamos verificar que funcionam.",
+        "description": "Verifica se o microfone e a câmara funcionam para as tuas sessões de prática.",
         "microphone": "Microfone",
         "camera": "Câmara",
         "test_mic": "Testar microfone",
@@ -172,14 +172,14 @@
       "your_control_many_no_therapist": "Podes pedir à {{clinic}} que apague tudo sobre qualquer uma das crianças quando quiseres, e a clínica tem de o fazer.",
       "statement": "Tenho responsabilidade parental sobre {{child, o}}, ou tenho autorização de quem a exerce para agir em nome desta criança.",
       "continue": "Continuar",
-      "error": "Não conseguimos registar isso. Tenta outra vez.",
+      "error": "Não foi possível guardar. Tenta outra vez.",
       "note_label": "A tua nota para a clínica",
       "note_send": "Enviar",
       "note_send_again": "Enviar outra vez",
       "note_sent_title": "A tua nota foi enviada.",
       "note_sent_body": "A clínica vai entrar em contacto contigo.",
-      "note_failed": "Não conseguimos enviar a tua nota. O texto continua aqui, por isso podes tentar outra vez.",
-      "note_no_therapist": "Não conseguimos enviar a tua nota, porque {{child, o}} ainda não tem terapeuta na clínica. Contacta a clínica diretamente."
+      "note_failed": "Não foi possível enviar a tua nota. Tenta outra vez.",
+      "note_no_therapist": "Não foi possível enviar a tua nota porque {{child, o}} ainda não tem terapeuta na clínica. Contacta a clínica diretamente."
     },
     "tour": {
       "companion_alt": "O teu companheiro",
@@ -188,7 +188,7 @@
       "close": "Fechar",
       "finish": "Concluir",
       "next": "Seguinte",
-      "skip": "Saltar tour",
+      "skip": "Saltar guia",
       "patient": {
         "intro": "Vou mostrar-te a aplicação. Cerca de um minuto, e podes parar quando quiseres.",
         "intro_plain": "Cerca de um minuto, e podes parar quando quiseres.",
@@ -200,15 +200,15 @@
           "weekly_title": "Comparação semanal",
           "weekly_content": "Vê como estás em comparação com a semana passada.",
           "upcoming_title": "Próximos exercícios",
-          "upcoming_content": "Os teus próximos exercícios do terapeuta estão listados aqui.",
-          "nav_journey_title": "A minha jornada",
-          "nav_journey_content": "Segue a tua jornada terapêutica passo a passo.",
+          "upcoming_content": "Os teus próximos exercícios aparecem aqui.",
+          "nav_journey_title": "O meu percurso",
+          "nav_journey_content": "Segue o teu percurso terapêutico passo a passo.",
           "nav_exercises_title": "Exercícios",
           "nav_exercises_content": "Encontra as tuas tarefas, sessões de prática e histórico aqui."
         },
         "journey": {
           "progress_title": "O teu percurso terapêutico",
-          "progress_content": "Esta é a tua jornada personalizada. Cada passo complementa o anterior.",
+          "progress_content": "O teu percurso personalizado. Cada passo dá seguimento ao anterior.",
           "current_step_title": "Passo atual",
           "current_step_content": "É aqui que estás agora. Toca para começar.",
           "indicators_title": "Indicadores de progresso",
@@ -219,13 +219,13 @@
           "list_content": "O teu terapeuta atribui exercícios aqui para completares.",
           "list_content_named": "{{therapist, o_start}} atribui exercícios aqui para completares.",
           "card_title": "Detalhes do exercício",
-          "card_content": "Clica em qualquer exercício para veres os detalhes e começar a praticar.",
+          "card_content": "Abre qualquer exercício para veres os detalhes e começares a praticar.",
           "filters_title": "Filtrar exercícios",
           "filters_content": "Filtra por estado para encontrares o que precisa da tua atenção."
         },
         "practice": {
           "scenarios_title": "Cenários de conversa",
-          "scenarios_content": "Experimenta cenários de conversa para situações de prática realistas."
+          "scenarios_content": "Pratica com cenários de conversa do dia a dia."
         }
       },
       "therapist": {
@@ -239,7 +239,7 @@
           "nav_reports_title": "Relatórios",
           "nav_reports_content": "Gera relatórios clínicos assistidos por IA a partir de gravações.",
           "nav_exercises_title": "Exercícios",
-          "nav_exercises_content": "Navega pelas bibliotecas de exercícios e atribui aos teus pacientes.",
+          "nav_exercises_content": "Explora os exercícios e atribui-os aos teus pacientes.",
           "nav_exercises_content_general": "As tuas imagens e tudo o que os teus pacientes te enviaram.",
           "attention_title": "Quem precisa de ti hoje",
           "attention_content": "Os pacientes que ficaram calados, falharam um check-in ou deixaram trabalho para ti, os mais urgentes primeiro.",
@@ -247,7 +247,7 @@
         },
         "invite": {
           "button_title": "Adicionar um paciente",
-          "button_content": "Clica aqui para adicionares o teu primeiro paciente. A pessoa recebe um convite por email para criar a conta.",
+          "button_content": "Adiciona o teu primeiro paciente. Vai receber um convite por email para criar a conta.",
           "list_title": "Lista de pacientes",
           "list_content": "Os teus pacientes aparecerão aqui quando aceitarem o convite."
         },
@@ -259,7 +259,7 @@
         },
         "assign": {
           "row_title": "Selecionar paciente",
-          "row_content": "Clica num paciente para abrires o perfil e gerires o percurso de aprendizagem."
+          "row_content": "Seleciona um paciente para abrir o perfil e gerir o percurso de aprendizagem."
         },
         "library": {
           "grid_title": "Biblioteca de exercícios",
@@ -269,7 +269,7 @@
           "card_title": "Experimenta primeiro",
           "card_content": "A pré-visualização mostra o exercício tal como o paciente o vê, sem guardar nada. Para o dares a um paciente, adiciona-o a partir do percurso do paciente.",
           "resources_title": "Biblioteca de recursos",
-          "resources_content": "As imagens que dão contexto a um exercício, como uma paisagem que o paciente descreve enquanto usa uma técnica. Carrega as tuas ou escolhe entre as que a UpSpeech disponibiliza."
+          "resources_content": "Imagens que dão contexto a um exercício, como uma cena que o paciente descreve enquanto usa uma técnica. Carrega as tuas ou escolhe da biblioteca da UpSpeech."
         }
       },
       "admin": {
@@ -279,7 +279,7 @@
           "actions_title": "Ações rápidas",
           "actions_content": "Salta para Utilizadores, Análises, Definições ou Relatórios a partir daqui.",
           "users_title": "Registos recentes",
-          "users_content": "Novos utilizadores que se registaram recentemente na tua organização.",
+          "users_content": "Pessoas que se juntaram recentemente à tua organização.",
           "activity_title": "Atividade da plataforma",
           "activity_content": "Atividade recente da plataforma, incluindo gravações falhadas que precisam de atenção.",
           "workload_title": "Carga de trabalho dos terapeutas",
@@ -287,7 +287,7 @@
         },
         "users": {
           "list_title": "Diretório de utilizadores",
-          "list_content": "Todos os utilizadores da tua organização estão listados aqui.",
+          "list_content": "Todas as pessoas da tua organização aparecem aqui.",
           "roles_title": "Funções e estado",
           "roles_content": "A função e o estado de cada utilizador.",
           "actions_title": "Ações de utilizador",
@@ -301,7 +301,7 @@
         },
         "analytics": {
           "dashboard_title": "Painel de análises",
-          "dashboard_content": "Dados de utilização e envolvimento da plataforma para compreenderes como a tua equipa usa a UpSpeech."
+          "dashboard_content": "Vê como a tua equipa usa a UpSpeech."
         }
       }
     },
@@ -317,7 +317,7 @@
     "first_run": {
       "continue": "Continuar",
       "expired_title": "Este convite expirou.",
-      "expired_body": "Os convites são válidos por 7 dias. Pede um novo {{therapist, a}}. Não se perde nada.",
+      "expired_body": "Os convites duram 7 dias. Pede um novo {{therapist, a}}.",
       "expired_ask": "Pedir um novo convite {{therapist, a}}",
       "expired_sign_in": "Já tenho conta",
       "mic_denied_title": "O microfone está desligado.",
@@ -327,23 +327,23 @@
       "offline_title": "Sem ligação.",
       "offline_body": "A gravação fica guardada neste dispositivo. Vai para {{therapist, o}} assim que houver ligação.",
       "resume_title": "Olá outra vez, {{name}}.",
-      "resume_body": "Está tudo guardado e não há nada a repetir. Retoma aqui quando for oportuno.",
+      "resume_body": "Retoma de onde paraste quando tiveres um momento calmo.",
       "resume_look_around": "Dar uma volta primeiro",
       "patient": {
         "invite_therapist_role": "{{therapist}} · terapeuta da fala",
         "invite_bubble": "Dou-te as boas-vindas à UpSpeech, {{name}}. É aqui que vais praticar entre as nossas sessões. Vou estar a ouvir do outro lado!",
         "invite_title": "O teu espaço de prática está pronto.",
-        "invite_lead": "Cinco minutos: um companheiro, uma pergunta {{therapist, de}}, a tua primeira gravação.",
+        "invite_lead": "Escolhe um companheiro, responde a uma pergunta {{therapist, de}} e faz a tua primeira gravação. Demora cerca de 5 minutos.",
         "invite_cta": "Entrar com {{therapist, o}}",
         "invite_not_you": "Não és {{name}}? Avisa {{therapist, o}}.",
         "companion_title": "Quem fica contigo, {{name}}?",
-        "companion_lead": "Está contigo enquanto praticas e nunca te julga.",
+        "companion_lead": "O teu companheiro fica contigo enquanto praticas.",
         "companion_hello": "Olá, {{name}}.",
         "companion_hint_change": "Toca no balão para mudar como te chama.",
         "companion_name_prompt": "Como preferes que te chamemos?",
-        "companion_name_hint": "{{therapist, o_start}} conhece-te como {{full_name}}. Aqui podes ser o que quiseres.",
+        "companion_name_hint": "{{therapist, o_start}} vê {{full_name}}. Escolhe o nome que preferires usar aqui.",
         "companion_name_done": "Fica assim",
-        "companion_says_tumbo": "Eu posso ajudar!",
+        "companion_says_tumbo": "Fico contigo.",
         "companion_says_pip": "Sem pressa.",
         "companion_says_nima": "Estou a ouvir.",
         "companion_says_lumo": "Vamos a isto!",
@@ -363,7 +363,7 @@
         "how_cta_see": "Percebi",
         "how_cta_done": "Faz sentido",
         "consent_title": "Porquê gravar?",
-        "consent_lead": "A fala muda com a situação. Gravações curtas ajudam-te a ti, e ajudam {{therapist, o}} a ver o que acontece fora da sessão. Nada é avaliado automaticamente.",
+        "consent_lead": "A fala muda conforme a situação. Gravações curtas ajudam {{therapist, o}} a ouvir como corre fora das sessões. Nada é avaliado automaticamente.",
         "consent_record_label": "Gravar a minha voz e partilhar com {{therapist, o}}",
         "consent_record_hint": "Necessário para gravar. Só {{therapist, o}} e {{clinic}} ouvem.",
         "consent_research_label": "Ajudar a melhorar a UpSpeech com as minhas gravações, sem o meu nome",
@@ -372,17 +372,17 @@
         "consent_already": "Já deste este consentimento.",
         "consent_mic_cta": "Permitir microfone",
         "consent_mic_hint": "O telemóvel pergunta uma vez. Gravas quando quiseres.",
-        "mic_denied_body": "A UpSpeech só te ouve se o permitires nas definições. Tudo o resto funciona, e gravas quando quiseres.",
+        "mic_denied_body": "Ativa o microfone nas Definições quando quiseres gravar.",
         "record_prompt_label": "Pergunta {{therapist, de}}",
         "record_prompt": "O que estás a planear para esta semana?",
-        "record_hint": "Fala como falas. Trinta segundos chegam. Podes repetir quantas vezes quiseres.",
+        "record_hint": "Fala normalmente durante cerca de 30 segundos. Podes voltar a gravar as vezes que quiseres.",
         "record_start": "Quando quiseres",
         "record_stop": "Terminar",
         "record_soon": "A preparar-me para ouvir…",
         "record_restart": "Recomeçar",
-        "record_too_short": "Ficou muito curta. Tenta outra vez quando for possível.",
+        "record_too_short": "A gravação ficou muito curta. Tenta outra vez quando quiseres.",
         "listen_title": "Ouve-te.",
-        "listen_lead": "Auto-observação: só ouvir já faz parte do trabalho. Ninguém mais ouve isto por agora.",
+        "listen_lead": "Ouvir a gravação já faz parte da prática. Mais ninguém ouve isto por agora.",
         "listen_feel_title": "Como te sentiste?",
         "listen_feel_easy": "Fácil",
         "listen_feel_usual": "Normal",
@@ -397,7 +397,7 @@
         "send_privacy": "Só {{therapist, o}} e {{clinic}} ouvem. Podes apagar quando quiseres.",
         "send_cta": "Enviar para {{therapist, o}}",
         "send_keep": "Guardar só para mim",
-        "offline_detail": "Não é necessário repetir a gravação.",
+        "offline_detail": "Não precisas de voltar a gravar.",
         "offline_ok": "Ok",
         "home_greeting": "Olá, {{name}}.",
         "home_with": "Com {{therapist, o}}",
@@ -407,7 +407,7 @@
         "home_waiting_prompt": "Pergunta {{therapist, de}}: {{prompt}}",
         "home_record_later_cta": "Gravar quando quiseres",
         "home_pilot_title": "A tua avaliação da fala",
-        "home_pilot_body": "É a tua primeira gravação. {{therapist, o_start}} responde aqui.",
+        "home_pilot_body": "A tua primeira gravação. {{therapist, o_start}} responde aqui.",
         "home_waiting_reply": "À espera de resposta",
         "home_replied": "{{therapist, o_start}} ouviu a tua gravação",
         "home_heard": "Ouvida",
@@ -425,8 +425,8 @@
         "invite_therapist_role": "{{therapist}} · terapeuta da fala",
         "invite_bubble": "Dou-te as boas-vindas à UpSpeech, {{caregiver}}. É aqui que {{child, o}} vai praticar entre as nossas sessões, contigo ao lado. Vou estar a ouvir do outro lado!",
         "invite_title": "O espaço de prática {{child, de}} está pronto.",
-        "invite_body": "Vamos escolher um companheiro para {{child, o}}, responder a uma pergunta {{therapist, de}}, e fazer a primeira gravação {{child, de}}.",
-        "invite_continue": "Começa a nossa jornada",
+        "invite_body": "Escolhe um companheiro para {{child, o}}, responde a uma pergunta {{therapist, de}} e faz a primeira gravação {{child, de}}. Demora cerca de 5 minutos.",
+        "invite_continue": "Entrar",
         "invite_not_responsible": "Não és responsável {{child, por}}? Avisa {{therapist, o}}.",
         "hello": "Olá, {{child}}.",
         "names_title": "Quem é quem?",
@@ -447,7 +447,7 @@
         "mic_denied_body": "Liga-o nas Definições quando quiseres.",
         "handover_title": "Passa o telemóvel {{child, a}}.",
         "handover_pass": "Passa o telemóvel {{child, a}}.",
-        "handover_body": "{{child, o_start}} vai escolher um companheiro. Depois pergunta {{child, a}} como correu o dia e conta {{therapist, a}} enviando-lhe a gravação.",
+        "handover_body": "{{child, o_start}} escolhe um companheiro. Depois pergunta {{child, a}} como correu o dia e envia a gravação {{therapist, a}}.",
         "handover_done": "{{child, o_start}} tem o telemóvel",
         "pick_title": "Quem fica contigo?",
         "pick_cta_empty": "Escolhe um",
@@ -499,9 +499,9 @@
         "how_bubble_plan": "O plano muda com o progresso.",
         "consent_mic_hint": "O telemóvel pergunta uma vez. Gravam quando vos der jeito.",
         "handover_stay": "Fica ao lado {{child, de}} o tempo todo.",
-        "pick_lead": "Escolhe um amigo para te ajudar nas práticas! Podes personalizá-lo mais tarde nas Definições da conta.",
+        "pick_lead": "Escolhe um amigo para praticar contigo.",
         "record_prompt_label": "Uma pergunta {{therapist, de}}",
-        "record_hint": "Pergunta {{child, a}} como correu o dia e deixa que responda à sua maneira. Tenta que desenvolva um pouco, 30 segundos chegam.",
+        "record_hint": "Pergunta {{child, a}} como correu o dia e deixa que responda à sua maneira, durante cerca de 30 segundos.",
         "listen_lead": "Ouçam a resposta {{child, de}}. Mais ninguém a ouve por agora.",
         "listen_feel_title": "Como correu?",
         "listen_feel_usual": "Normal",
@@ -532,11 +532,11 @@
       "lumo_hello": "Eu sou o Lumo. Vou estar cá sempre que praticarem.",
       "lumo_intro": "Faço companhia {{child, a}} quando praticam. Depois da primeira prática juntos, {{child, o}} escolhe a minha cor.",
       "offer_title": "Experimenta {{exercise}} primeiro, por conta própria",
-      "offer_body": "É o primeiro exercício {{child, de}}. Fazê-lo uma vez ajuda a ficar familiar quando se sentarem juntos.",
+      "offer_body": "É o primeiro exercício {{child, de}}. Fazê-lo uma vez ajuda-te a conhecê-lo antes de se sentarem juntos.",
       "offer_promise": "Um treino. Só tu o vês.",
       "offer_now": "Experimentar agora",
       "offer_later": "Agora não",
-      "offer_later_note": "Ainda podes experimentá-lo no primeiro passo {{child, de}}.",
+      "offer_later_note": "Também fica disponível no primeiro passo {{child, de}}.",
       "offer_minutes": "{{count}} min"
     },
     "mobile": {
@@ -552,7 +552,7 @@
       "therapist_review_submission": "Rever uma submissão",
       "therapist_review_submission_desc": "Verifica a submissão de exercício de um paciente",
       "therapist_send_feedback": "Enviar feedback",
-      "therapist_send_feedback_desc": "Dá feedback sobre uma etapa de um paciente",
+      "therapist_send_feedback_desc": "Dá feedback sobre um passo de um paciente",
       "therapist_try_coach": "Experimenta o assistente de IA",
       "therapist_try_coach_desc": "Pergunta como está a correr com um paciente"
     },
@@ -664,7 +664,7 @@
       "home_preview_label": "Exemplo do que o paciente recebe",
       "invite_patient": "Convidar paciente",
       "notifications_title": "Ativar notificações?",
-      "notifications_body": "Avisamos-te quando uma gravação está à espera da tua revisão ou quando um paciente deixa de praticar.",
+      "notifications_body": "Avisamos-te quando uma gravação estiver à espera de revisão ou quando um paciente deixar de praticar.",
       "notifications_later": "Agora não",
       "notifications_enable": "Ativar"
     }

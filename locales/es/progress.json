@@ -1,6 +1,6 @@
 {
   "patient_progress": "Progreso del paciente",
-  "view_patient_metrics": "Ver métricas y tendencias del paciente",
+  "view_patient_metrics": "Métricas y tendencias del paciente",
   "time_range": {
     "label": "Rango de tiempo",
     "7_days": "Últimos 7 días",
@@ -11,13 +11,13 @@
     "all_time": "Todo el tiempo"
   },
   "error": {
-    "message": "No pudimos cargar el progreso del paciente. Por favor, inténtalo de nuevo."
+    "message": "No pudimos cargar el progreso del paciente. Inténtalo de nuevo."
   },
   "learning_path": {
     "title": "Progreso de la ruta de aprendizaje",
     "view_details": "Ver detalles",
     "no_path_title": "Todavía no hay ruta de aprendizaje",
-    "no_path_description": "Este paciente aún no tiene ruta. Empieza una desde cero, con una plantilla o con una sugerencia.",
+    "no_path_description": "Empieza una desde cero, con una plantilla o con una sugerencia.",
     "no_path_body": "Elige los pasos que practicará entre sesiones.",
     "no_path_action_named": "Dale una ruta de aprendizaje a {{name}}",
     "no_path_action_unnamed": "Dale una ruta de aprendizaje a este paciente",
@@ -41,7 +41,7 @@
   "habit": {
     "weekly_volume_title": "Esta semana",
     "sessions_this_week": "Prácticas",
-    "avg_session_minutes": "Práctica promedio",
+    "avg_session_minutes": "Práctica media",
     "total_minutes_this_week": "Tiempo total",
     "standalone_practice": "Práctica independiente",
     "volume_info": "Practicar poco y a menudo construye vías neurales más sólidas que practicar mucho de vez en cuando."
@@ -63,7 +63,7 @@
     "activity_less": "Menos",
     "weekly_title": "Prácticas esta semana",
     "weekly_sessions": "Prácticas",
-    "weekly_avg": "Práctica promedio",
+    "weekly_avg": "Práctica media",
     "weekly_total": "Tiempo total",
     "streak_heading": {
       "none": "Un nuevo comienzo",
@@ -72,7 +72,7 @@
     },
     "streak_caption": {
       "none": "Practica hoy para empezar tu racha",
-      "building": "Sigue apareciendo, todo suma",
+      "building": "Sigue así, todo suma",
       "strong": "Ya lo has convertido en un hábito"
     },
     "milestones_title": "Hitos",

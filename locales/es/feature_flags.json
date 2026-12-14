@@ -1,9 +1,9 @@
 {
   "page_title": "Gestión de funcionalidades",
-  "page_description": "Gestionar funcionalidades en todas las organizaciones (Solo propietario)",
+  "page_description": "Activa o desactiva funcionalidades por organización o globalmente. Solo propietarios.",
   "intro": {
     "title": "Cómo funcionan las funcionalidades",
-    "description_html": "Cada funcionalidad se resuelve en uno de tres valores para una organización: una <strong>anulación global</strong> (fuerza un valor en todas las organizaciones), una <strong>anulación por organización</strong> (valor personalizado solo para esta organización), o el <strong>valor predeterminado</strong> definido en el código.",
+    "description_html": "Cada funcionalidad usa uno de tres niveles: una <strong>anulación global</strong> para todas las organizaciones, una <strong>anulación por organización</strong> solo para esta, o el <strong>valor predeterminado</strong> en el código.",
     "precedence": "Precedencia: anulación global > anulación por organización > predeterminado.",
     "dismiss": "Entendido",
     "show_help": "Cómo funcionan las funcionalidades"
@@ -18,7 +18,7 @@
   "tenants": {
     "title": "Organizaciones",
     "total": "{{count}} total",
-    "select_prompt": "Selecciona una organización para ver y gestionar funcionalidades",
+    "select_prompt": "Selecciona una organización para gestionar sus funcionalidades.",
     "system_subtitle": "Anulaciones globales",
     "search_placeholder": "Buscar organizaciones",
     "no_results": "Ninguna organización coincide con \"{{query}}\"",
@@ -39,12 +39,12 @@
     "key_label": "Clave:",
     "toggle_on": "ON",
     "toggle_off": "OFF",
-    "click_to_enable": "Clic para activar",
-    "click_to_disable": "Clic para desactivar",
+    "click_to_enable": "Activar",
+    "click_to_disable": "Desactivar",
     "global_override_badge": "Anulación global",
     "copy_key": "Copiar clave",
     "copied": "Copiado",
-    "select_tenant": "Seleccionar clínica",
+    "select_tenant": "Seleccionar organización",
     "admin_flags_enabled": "Activada",
     "admin_flags_disabled": "Desactivada",
     "enable_all": "Activar todas",
@@ -53,28 +53,28 @@
     "toggled": "Funcionalidad actualizada",
     "section": "Funcionalidades",
     "empty": "Sin funcionalidades",
-    "empty_hint": "No hay funcionalidades para configurar en esta clínica."
+    "empty_hint": "No hay funcionalidades para esta organización."
   },
   "system_tenant": {
     "title": "Funcionalidades globales",
-    "description": "Estás viendo la organización del sistema. Usa los controles a continuación para establecer anulaciones globales que afectan a <strong>todas las organizaciones</strong> a la vez."
+    "description": "Las anulaciones globales que definas aquí se aplican a <strong>todas las organizaciones</strong>."
   },
   "global_override": {
     "title": "Anulación global (afecta a todas las organizaciones)",
-    "no_override": "Sin anulación global - usando configuración por organización",
-    "enabled_all": "ACTIVADO globalmente para todas las organizaciones",
-    "disabled_all": "DESACTIVADO globalmente para todas las organizaciones",
+    "no_override": "Sin anulación global. Usando la configuración por organización.",
+    "enabled_all": "Activado globalmente para todas las organizaciones",
+    "disabled_all": "Desactivado globalmente para todas las organizaciones",
     "button_enable_all": "Activar todas",
     "button_disable_all": "Desactivar todas",
     "button_clear": "Limpiar anulación",
-    "button_enable_all_title": "Forzar activado para todas las organizaciones",
-    "button_disable_all_title": "Forzar desactivado para todas las organizaciones",
-    "button_clear_title": "Limpiar anulación global - usar configuración por organización",
-    "cannot_change_warning": "Esta funcionalidad tiene una anulación global - no se puede cambiar por organización"
+    "button_enable_all_title": "Activar para todas las organizaciones",
+    "button_disable_all_title": "Desactivar para todas las organizaciones",
+    "button_clear_title": "Limpiar anulación global y usar configuración por organización",
+    "cannot_change_warning": "Definida por una anulación global. No se puede cambiar por organización."
   },
   "warning": {
     "global_override_active": "Anulación global activa",
-    "global_override_description": "Esta funcionalidad está <strong>globalmente {{status}}</strong> para todas las organizaciones. Las configuraciones específicas de la organización se ignoran. Ve a la organización <strong>Sistema (Propietarios de la Plataforma)</strong> para cambiar la anulación global."
+    "global_override_description": "Esta funcionalidad está <strong>globalmente {{status}}</strong> para todas las organizaciones. Se ignora la configuración de cada organización. Cámbiala en <strong>Sistema (Propietarios de la Plataforma)</strong>."
   },
   "success": {
     "flag_enabled": "Funcionalidad \"{{key}}\" activada",

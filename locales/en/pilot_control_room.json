@@ -1,8 +1,8 @@
 {
   "title": "Pilot control room",
-  "subtitle": "Operational dashboard for monitoring pilot engagement",
+  "subtitle": "Track pilot participation, activity, and outcomes.",
   "select_tenant": "Select a tenant to view pilot data",
-  "no_pilot_patients": "No patients are marked as 'in pilot' for this tenant. Use the enrolment section below to add participants.",
+  "no_pilot_patients": "No patients are enrolled in the pilot yet. Add participants in Pilot enrolment below.",
   "key_metrics": {
     "active_pct": "Active patients",
     "active_pct_helper": "With 2+ sessions this week",
@@ -16,7 +16,7 @@
   },
   "immediate_risks": {
     "title": "Immediate risks",
-    "subtitle": "Patients inactive for 3+ days who need attention",
+    "subtitle": "Inactive for 3+ days",
     "patient": "Patient",
     "therapist": "Therapist",
     "days_inactive": "Days inactive",
@@ -25,23 +25,23 @@
     "notify": "Notify therapist",
     "never_active": "Never active",
     "empty": "No patients at risk. All pilot participants are active.",
-    "info": "Patients who have not had any platform activity (recordings, exercises, or completed scenarios) in 3 or more days, or who have never been active. Days inactive shows how long since their last activity. Use Notify therapist to alert the assigned therapist about disengaged patients."
+    "info": "Patients with no activity (recordings, exercises, or completed scenarios) for 3+ days, or never active."
   },
   "missing_feedback": {
     "title": "Missing feedback",
-    "subtitle": "Exercise submissions without therapist review for 48+ hours",
+    "subtitle": "Submissions waiting 48+ hours for review",
     "patient": "Patient",
     "therapist": "Therapist",
     "time_since": "Waiting",
     "action": "Action",
     "remind": "Remind therapist",
     "hours_ago": "{{count}}h ago",
-    "empty": "All submissions have been reviewed, no pending feedback.",
-    "info": "Exercise recordings submitted by patients that have been waiting for therapist review for more than 48 hours. Only exercise-related recordings (mini-games, learning path exercises) are tracked here. Waiting time shows hours since submission."
+    "empty": "All submissions reviewed.",
+    "info": "Exercise recordings (mini-games and learning path) waiting over 48 hours for therapist review."
   },
   "weekly_activity": {
     "title": "Weekly activity",
-    "subtitle": "All pilot patients, this week's engagement",
+    "subtitle": "This week's activity across all pilot patients",
     "patient": "Patient",
     "therapist": "Therapist",
     "sessions": "Sessions",
@@ -50,7 +50,7 @@
     "active": "Active",
     "at_risk": "At risk",
     "dropping": "Dropping",
-    "info": "Weekly engagement status for all pilot patients. A session is a cluster of exercise recordings within 1 hour totaling at least 3 minutes, a completed quiz exercise, or a completed scenario session. Status: Active (2+ sessions), At risk (1 session), Dropping (0 sessions)."
+    "info": "A session is 3+ minutes of exercise recordings within 1 hour, a completed quiz, or a completed scenario. Active: 2+ sessions. At risk: 1. Dropping: 0."
   },
   "high_performers": {
     "title": "High performers",
@@ -59,7 +59,7 @@
     "therapist": "Therapist",
     "sessions": "Sessions",
     "trend": "vs last week",
-    "info": "Patients with 3 or more practice sessions this week. Trend compares this week's session count against last week. Positive values indicate improvement, and 'new' means this is their first qualifying week."
+    "info": "Patients with 3+ sessions this week, compared with last week. 'new' means this is their first week at 3+ sessions."
   },
   "activity_overview": {
     "title": "Activity overview",
@@ -77,11 +77,11 @@
     "no_activity": "No activity recorded yet for this tenant.",
     "never_active": "Never",
     "pilot_badge": "Pilot",
-    "info": "Summary of all platform activity for pilot patients (excluding control group). Tracks audio recordings, completed scenario sessions, and completed exercises. Last active shows the most recent activity across all types. Practice time is total recording duration in minutes."
+    "info": "All activity for pilot patients, excluding the control group. Practice time is total recording duration in minutes."
   },
   "enrollment": {
     "title": "Pilot enrolment",
-    "subtitle": "Toggle which users participate in the pilot",
+    "subtitle": "Choose who takes part in the pilot",
     "name": "Name",
     "email": "Email",
     "role": "Role",
@@ -125,7 +125,7 @@
     "request_new_tooltip": "Assign new speech recordings to all pilot patients. Patients who already have a pending assessment are skipped.",
     "requested": "Created {{count}} new assessment(s)",
     "confirm_title": "Request new speech recordings?",
-    "confirm_message": "This will assign a new speech assessment to every pilot patient who doesn't already have one pending. Patients will need to record two new speech samples (reading + monologue) before they can continue using the platform.",
+    "confirm_message": "Assigns a new speech assessment to pilot patients without one pending. They record two samples (reading and monologue) before continuing.",
     "confirm_button": "Request recordings",
     "round_number": "Round {{count}}",
     "round_label": {
@@ -146,28 +146,28 @@
     "date_cleared": "Pilot start date cleared",
     "clear_tooltip": "Clear pilot start date",
     "banner_title": "Set the pilot start date to unlock analytics",
-    "banner_subtitle": "Adherence, retention and dropoff charts populate once the pilot has a start date."
+    "banner_subtitle": "Adherence, retention, and drop-off charts appear once you set a start date."
   },
   "errors": {
-    "load_failed": "Failed to load pilot data. Check your connection and try again.",
-    "notify_failed": "Failed to send notification",
-    "toggle_failed": "Failed to update pilot status",
-    "control_group_failed": "Failed to update control group status",
-    "group_failed": "Failed to update pilot group",
-    "request_failed": "Failed to request assessments",
-    "start_failed": "Failed to start pilot",
+    "load_failed": "Couldn't load pilot data. Check your connection and try again.",
+    "notify_failed": "Couldn't send the notification.",
+    "toggle_failed": "Couldn't update pilot status.",
+    "control_group_failed": "Couldn't update control group status.",
+    "group_failed": "Couldn't update the pilot group.",
+    "request_failed": "Couldn't request assessments.",
+    "start_failed": "Couldn't start the pilot.",
     "retry": "Retry",
-    "end_failed": "Failed to update pilot end date",
-    "runs_failed": "Failed to load past pilots"
+    "end_failed": "Couldn't update the pilot end date.",
+    "runs_failed": "Couldn't load past pilots."
   },
   "actions": {
-    "notification_sent": "Notification logged (placeholder, no email sent yet)",
+    "notification_sent": "Notification logged (no email sent yet).",
     "refresh": "Refresh",
     "export": "Export",
     "download_csv": "Download CSV",
     "copy_text": "Copy as text",
-    "copied": "Copied to clipboard",
-    "copy_failed": "Failed to copy"
+    "copied": "Copied",
+    "copy_failed": "Couldn't copy"
   },
   "group_filter": {
     "label": "Group",
@@ -190,7 +190,7 @@
     "past_pilots": "Past pilots"
   },
   "engagement": {
-    "note": "Usage by arm. Averages are per enrolled patient in the arm (inactive patients count as zero), so arms of different sizes stay comparable. See the Outcomes tab for what each group means.",
+    "note": "Usage by arm. Averages include inactive patients as zero to keep differently sized arms comparable. Group definitions are in the Outcomes tab.",
     "metric": "Metric",
     "arms": {
       "intervention": "Intervention",
@@ -235,7 +235,7 @@
   },
   "outcomes": {
     "no_data": "No data yet for this measure.",
-    "arm_note": "Arms: Intervention ({{intervention}}) = Group 1 + Group 2. Group 1 ({{group1}}) started speech therapy with UpSpeech; Group 2 ({{group2}}) was already in speech therapy. Control ({{control}}) was assessed but did not use the app, so it appears mainly in the pre/post assessment below. On the severity charts, lower is better.",
+    "arm_note": "Intervention ({{intervention}}) combines Group 1 ({{group1}}, started therapy with UpSpeech) and Group 2 ({{group2}}, already in therapy). Control ({{control}}) was assessed without using the app and appears mainly in the pre/post table below. Lower severity scores are better.",
     "arms": {
       "intervention": "Intervention",
       "group1": "Group 1 (started with UpSpeech)",
@@ -282,7 +282,7 @@
       "post": "Post",
       "delta": "Change",
       "n": "n",
-      "not_scored": "No speech-assessment recordings have been scored yet. Complete reviews of the assessment recordings to populate this."
+      "not_scored": "No assessment recordings scored yet. Review them to populate this table."
     }
   },
   "dose_response": {
@@ -298,7 +298,7 @@
     "minutes": "min"
   },
   "signals": {
-    "note": "Untapped pilot data the other tabs don't show: why scenarios ended early, where patients stall, how they rate milestones, how much the AI reports were edited, and what assessment data is still unscored.",
+    "note": "Extra pilot signals: why scenarios ended early, where patients stall, milestone ratings, AI report edits, and unscored assessments.",
     "endings": {
       "title": "Scenario early-exit reasons",
       "info": "Why scenario sessions ended early, per arm. 'Felt overwhelmed' points to emotional load; 'technical issue' points to product friction.",
@@ -333,11 +333,11 @@
     },
     "completeness": {
       "title": "Assessment data completeness",
-      "info": "Where speech assessments and recording reviews sit in the pipeline, and how many assessment recordings are still unscored. Unscored recordings are why the pre/post efficacy view can be empty.",
+      "info": "Progress of speech assessments and recording reviews, plus how many assessment recordings remain unscored. Unscored recordings leave the pre/post view empty.",
       "speech_assessments": "Speech assessments",
       "recording_reviews": "Recording reviews",
       "none": "None yet",
-      "unscored": "{{count}} assessment recording(s) uploaded but not yet scored. Score them in the annotation room to populate the pre/post outcome view.",
+      "unscored": "{{count}} assessment recording(s) still unscored. Review them in Recording reviews to populate the pre/post view.",
       "expert_reviews": "Recording reviews"
     },
     "statuses": {
@@ -350,45 +350,45 @@
   },
   "analytics": {
     "pilot_not_started": "Set a pilot start date to unlock analytics.",
-    "load_failed": "Failed to load analytics data.",
+    "load_failed": "Couldn't load analytics data.",
     "week_label": "Week {{week}}",
     "adherence": {
       "title": "Adherence threshold",
       "subtitle": "% of users completing ≥2 sessions/week AND ≥6 minutes total",
       "y_label": "% Meeting threshold",
-      "info": "Percentage of pilot patients meeting the weekly adherence target: at least 2 practice sessions AND at least 6 minutes of total recording time per week. A session is a cluster of recordings within 1 hour totaling ≥3 minutes, or a completed quiz exercise. The 60% dashed line marks the minimum acceptable rate. Control group patients are excluded from this metric."
+      "info": "Share of pilot patients (excluding control) with ≥2 sessions and ≥6 minutes of recordings per week. A session is ≥3 minutes of recordings within 1 hour, or a completed quiz. Dashed line: 60% target."
     },
     "minutes": {
       "title": "Practice time per week",
       "subtitle": "Average and median minutes practised per user per week",
       "avg_label": "Average",
       "median_label": "Median",
-      "info": "Average and median recording practice time per patient per week, in minutes. The median helps identify whether a few heavy users are skewing the average. If the average is much higher than the median, a small group is doing most of the practice. Only exercise-related recordings (mini-games, learning path exercises) count toward practice time."
+      "info": "Average and median weekly recording minutes per patient. When the average sits far above the median, a small group is doing most of the practice. Counts mini-game and learning path recordings only."
     },
     "dropoff": {
       "title": "Drop-off curve",
       "subtitle": "% of users still active each week (survival curve)",
       "y_label": "% Active",
-      "info": "Survival curve showing the percentage of patients still active each week since the pilot started. A patient counts as active if they completed at least 1 practice session that week. A steeper decline indicates faster disengagement. This metric only includes experimental group patients (control group excluded)."
+      "info": "Share of intervention patients (excluding control) with at least 1 session each week since pilot start. A steeper drop means faster disengagement."
     },
     "dau": {
       "title": "Daily active users",
       "subtitle": "Number of users active per day",
       "y_label": "Users",
-      "info": "Number of unique patients who recorded an exercise or completed a quiz exercise on each calendar day. Helps identify usage patterns (weekday vs weekend trends) and spot sudden drops in engagement. Each patient is counted only once per day regardless of how many activities they completed."
+      "info": "Unique patients who recorded an exercise or finished a quiz each day. Each patient counts once per day."
     },
     "practices": {
       "title": "Practices per user",
       "subtitle": "Average sessions per user per week",
       "y_label": "Avg sessions",
-      "info": "Average number of practice sessions per patient per week. A session is defined as a cluster of exercise recordings made within 1 hour that totals at least 3 minutes of audio, or a completed quiz exercise. The target is ≥2 sessions per patient per week to meet the adherence threshold."
+      "info": "Average sessions per patient per week. A session is ≥3 minutes of exercise recordings within 1 hour, or a completed quiz. Target: ≥2 sessions/week."
     },
     "dropout": {
       "title": "Time to dropout",
-      "subtitle": "Week where user first fails adherence or becomes inactive",
+      "subtitle": "First week a patient misses adherence or becomes inactive",
       "y_label": "Users",
       "empty": "No dropouts detected yet.",
-      "info": "Histogram showing the distribution of the week where patients first failed to meet adherence and never recovered. A dropout is defined as the first week a patient misses the adherence threshold (≥2 sessions AND ≥6 min) with no subsequent week meeting it. Concentration in early weeks suggests onboarding friction; later dropout may indicate fatigue."
+      "info": "First week a patient missed the adherence target (≥2 sessions and ≥6 min) and did not return to it. Early spikes point to onboarding friction; later ones point to fatigue."
     },
     "heatmap": {
       "title": "Adherence trend",
@@ -396,22 +396,22 @@
       "patient": "Patient",
       "met": "Met",
       "missed": "Missed",
-      "info": "Per-patient weekly adherence grid. A filled dot means the patient met the threshold (≥2 sessions AND ≥6 minutes of practice) that week; an empty ring means they missed it. Reveals patterns like consistent high performers, intermittent users, or patients who disengage after a specific week. Scroll horizontally for more weeks."
+      "info": "Weekly adherence per patient. Filled dot: met target (≥2 sessions and ≥6 min). Empty ring: missed."
     },
     "severity": {
       "title": "Self-reported severity change",
       "subtitle": "Final minus baseline severity score (CBSA-SR, lower = improvement)",
       "change": "Change",
       "empty": "No severity data available yet.",
-      "info": "Change in self-reported stuttering severity using the CBSA-SR (Communication-Based Self-Assessment of Stuttering, Self-Report) scale. Compares each patient's onboarding baseline score against their most recent weekly assessment. Negative values (green bars) indicate improvement; positive values (red bars) indicate worsening. Patients need both a baseline and at least one follow-up assessment to appear here."
+      "info": "CBSA-SR (Communication-Based Self-Assessment of Stuttering, Self-Report) change from onboarding baseline to latest weekly check-in. Negative (green) means improvement; positive (red) means worsening. Requires a baseline and at least one follow-up."
     },
     "kpi": {
       "retention_week_8": "Retention at week 8",
       "retention_helper": "% of users active in week 8",
-      "retention_info": "Percentage of pilot patients who are still actively using the platform in week 8. A patient is considered active if they completed at least 1 practice session that week. This KPI is only available once the pilot has been running for 8+ weeks. Control group patients are excluded.",
+      "retention_info": "Share of pilot patients (excluding control) with at least 1 session in week 8. Available once the pilot reaches 8 weeks.",
       "week1_activation": "Week 1 activation",
       "week1_helper": "% completing ≥2 sessions in first week",
-      "week1_info": "Percentage of pilot patients who completed at least 2 practice sessions during their first week in the programme. A session counts when exercise recordings total ≥3 minutes or a quiz exercise is completed. Target: ≥60%. This is a leading indicator. Low activation predicts higher dropout.",
+      "week1_info": "Share of pilot patients completing ≥2 sessions in week 1 (≥3 minutes of recordings or a completed quiz). Target: ≥60%.",
       "not_available": "N/A"
     },
     "alerts": {
@@ -464,7 +464,7 @@
     "headline_cbsa": "CBSA {{change}}",
     "headline_effect": "d={{d}}",
     "headline_retention": "{{pct}}% retention",
-    "load_failed": "Failed to load this pilot's report.",
+    "load_failed": "Couldn't load this pilot's report.",
     "loading": "Loading report…",
     "metric_avg_minutes": "Avg practice minutes",
     "metric_exercises": "Exercises completed",
