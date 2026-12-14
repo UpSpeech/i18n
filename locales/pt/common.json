@@ -1001,10 +1001,23 @@
         "any": "{{name, o_start}}, depois de qualquer prática",
         "only_you": "Só tu",
         "label": "Quem conclui o passo",
-        "count_required": "Escolhe de 1 a 99 práticas."
+        "count_required": "Escolhe de 1 a 99 práticas.",
+        "each_one": "{{name, o_start}}, depois de cada exercício {{count}} vez",
+        "each_other": "{{name, o_start}}, depois de cada exercício {{count}} vezes",
+        "each_zero": "{{name, o_start}}, depois de cada exercício {{count}} vezes",
+        "each_auto_one": "Conclui-se sozinho depois de cada exercício {{count}} vez",
+        "each_auto_other": "Conclui-se sozinho depois de cada exercício {{count}} vezes",
+        "each_auto_zero": "Conclui-se sozinho depois de cada exercício {{count}} vezes",
+        "each_before": "{{name, o_start}}, depois de cada exercício",
+        "each_before_auto": "Conclui-se sozinho depois de cada exercício",
+        "each_after_one": "vez",
+        "each_after_other": "vezes",
+        "each_after_zero": "vezes"
       },
       "completion_count_required": "Escolhe de 1 a 99 práticas.",
-      "path_composer_preview_no_description": "O que fazer aparece aqui."
+      "path_composer_preview_no_description": "O que fazer aparece aqui.",
+      "add_another_exercise": "Adicionar outro exercício",
+      "remove_exercise": "Remover {{title}}"
     },
     "dashboard_title": "Percursos de aprendizagem",
     "dashboard_subtitle": "Monitoriza e gere os percursos de aprendizagem dos teus pacientes",
@@ -2302,7 +2315,13 @@
         "count_auto_one": "Este passo conclui-se sozinho ao fim de {{count}} prática.",
         "count_auto_other": "Este passo conclui-se sozinho ao fim de {{count}} práticas.",
         "count_auto_zero": "Este passo conclui-se sozinho ao fim de {{count}} práticas.",
-        "already_met": "{{name, o_start}} já praticou o suficiente, por isso o passo fica concluído quando guardares."
+        "already_met": "{{name, o_start}} já praticou o suficiente, por isso o passo fica concluído quando guardares.",
+        "each_one": "{{name, o_start}} pode concluir este passo depois de fazer cada exercício {{count}} vez.",
+        "each_other": "{{name, o_start}} pode concluir este passo depois de fazer cada exercício {{count}} vezes.",
+        "each_zero": "{{name, o_start}} pode concluir este passo depois de fazer cada exercício {{count}} vezes.",
+        "each_auto_one": "Este passo conclui-se sozinho quando cada exercício estiver feito {{count}} vez.",
+        "each_auto_other": "Este passo conclui-se sozinho quando cada exercício estiver feito {{count}} vezes.",
+        "each_auto_zero": "Este passo conclui-se sozinho quando cada exercício estiver feito {{count}} vezes."
       },
       "rule_already_met": "{{name, o_start}} já praticou o suficiente, por isso o passo fica concluído quando guardares.",
       "practices_target_one": "{{count}} prática",
@@ -2410,7 +2429,11 @@
     "private_note_helper": "Só tu e o resto da equipa veem esta nota.",
     "private_note_placeholder": "Progresso, desafios ou observações para a equipa",
     "notes_saved": "Notas guardadas",
-    "notes_save_failed": "As notas não foram guardadas. Tenta de novo."
+    "notes_save_failed": "As notas não foram guardadas. Tenta de novo.",
+    "choose_one": "Escolhe um",
+    "do_each_one": "Faz cada um",
+    "do_each_other": "Faz cada um {{count}} vezes",
+    "do_each_zero": "Faz cada um {{count}} vezes"
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",

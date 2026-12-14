@@ -988,10 +988,20 @@
         "any": "{{name}}, after any practice",
         "only_you": "Only you",
         "label": "Who completes the step",
-        "count_required": "Pick 1 to 99 practices."
+        "count_required": "Pick 1 to 99 practices.",
+        "each_one": "{{name}}, after each exercise {{count}} time",
+        "each_other": "{{name}}, after each exercise {{count}} times",
+        "each_auto_one": "Completes itself after each exercise {{count}} time",
+        "each_auto_other": "Completes itself after each exercise {{count}} times",
+        "each_before": "{{name}}, after each exercise",
+        "each_before_auto": "Completes itself after each exercise",
+        "each_after_one": "time",
+        "each_after_other": "times"
       },
       "completion_count_required": "Pick 1 to 99 practices.",
-      "path_composer_preview_no_description": "What to do goes here."
+      "path_composer_preview_no_description": "What to do goes here.",
+      "add_another_exercise": "Add another exercise",
+      "remove_exercise": "Remove {{title}}"
     },
     "dashboard_title": "Learning paths",
     "dashboard_subtitle": "Monitor and manage your patients' learning paths",
@@ -2238,7 +2248,11 @@
         "dose_auto": "This step completes itself once the dose is met.",
         "count_auto_one": "This step completes itself after {{count}} practice.",
         "count_auto_other": "This step completes itself after {{count}} practices.",
-        "already_met": "{{name}} has already done this much practice, so the step completes when you save."
+        "already_met": "{{name}} has already done this much practice, so the step completes when you save.",
+        "each_one": "{{name}} can complete this step after doing each exercise {{count}} time.",
+        "each_other": "{{name}} can complete this step after doing each exercise {{count}} times.",
+        "each_auto_one": "This step completes itself once each exercise is done {{count}} time.",
+        "each_auto_other": "This step completes itself once each exercise is done {{count}} times."
       },
       "rule_already_met": "{{name}} has already done this much practice, so the step completes when you save.",
       "practices_target_one": "{{count}} practice",
@@ -2342,7 +2356,10 @@
     "private_note_helper": "Only you and other staff see this.",
     "private_note_placeholder": "Progress, challenges or observations for the care team",
     "notes_saved": "Notes saved",
-    "notes_save_failed": "The notes did not save. Try again."
+    "notes_save_failed": "The notes did not save. Try again.",
+    "choose_one": "Choose one",
+    "do_each_one": "Do each one",
+    "do_each_other": "Do each one {{count}} times"
   },
   "questionnaire": {
     "progress": "{{current}} of {{total}}",
