@@ -989,10 +989,10 @@
         "only_you": "Solo tú",
         "label": "Quién termina el paso",
         "count_required": "Elige de 1 a 99 prácticas.",
-        "each_one": "{{name}}, tras cada ejercicio {{count}} vez",
-        "each_other": "{{name}}, tras cada ejercicio {{count}} veces",
-        "each_auto_one": "Se termina solo tras cada ejercicio {{count}} vez",
-        "each_auto_other": "Se termina solo tras cada ejercicio {{count}} veces",
+        "each_one": "{{name}}, tras cada ejercicio una vez",
+        "each_other": "{{name}}, tras cada ejercicio {{count}} veces",
+        "each_auto_one": "Se termina solo cuando cada ejercicio esté hecho",
+        "each_auto_other": "Se termina solo tras cada ejercicio {{count}} veces",
         "each_before": "{{name}}, tras cada ejercicio",
         "each_before_auto": "Se termina solo tras cada ejercicio",
         "each_after_one": "vez",
@@ -1244,6 +1244,7 @@
     "exercise_count_one": "{{count}} ejercicio",
     "exercise_list": "Ejercicios disponibles",
     "variation_n_of_total": "Variación {{current}} de {{total}}",
+    "exercise_n_of_total": "Ejercicio {{current}} de {{total}}",
     "all_completed_short": "Todas completadas",
     "n_completed": "{{count}} completada(s)",
     "see_all_variations": "Ver todas",
@@ -2249,10 +2250,10 @@
         "count_auto_one": "Este paso se termina solo tras {{count}} práctica.",
         "count_auto_other": "Este paso se termina solo tras {{count}} prácticas.",
         "already_met": "{{name}} ya ha practicado lo suficiente, así que el paso queda terminado cuando guardes.",
-        "each_one": "{{name}} puede terminar este paso tras hacer cada ejercicio {{count}} vez.",
-        "each_other": "{{name}} puede terminar este paso tras hacer cada ejercicio {{count}} veces.",
-        "each_auto_one": "Este paso se termina solo cuando cada ejercicio esté hecho {{count}} vez.",
-        "each_auto_other": "Este paso se termina solo cuando cada ejercicio esté hecho {{count}} veces."
+        "each_one": "{{name}} puede terminar este paso tras hacer cada ejercicio una vez.",
+        "each_other": "{{name}} puede terminar este paso tras hacer cada ejercicio {{count}} veces.",
+        "each_auto_one": "Este paso se termina solo cuando cada ejercicio esté hecho.",
+        "each_auto_other": "Este paso se termina solo cuando cada ejercicio esté hecho {{count}} veces."
       },
       "rule_already_met": "{{name}} ya ha practicado lo suficiente, así que el paso queda terminado cuando guardes.",
       "practices_target_one": "{{count}} práctica",
@@ -2359,7 +2360,7 @@
     "notes_save_failed": "Las notas no se guardaron. Inténtalo de nuevo.",
     "choose_one": "Elige uno",
     "do_each_one": "Haz cada uno",
-    "do_each_other": "Haz cada uno {{count}} veces"
+    "do_each_other": "Haz cada uno {{count}} veces"
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",
