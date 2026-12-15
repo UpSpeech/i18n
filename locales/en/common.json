@@ -1001,7 +1001,8 @@
       "completion_count_required": "Pick 1 to 99 practices.",
       "path_composer_preview_no_description": "What to do goes here.",
       "add_another_exercise": "Add another exercise",
-      "remove_exercise": "Remove {{title}}"
+      "remove_exercise": "Remove {{title}}",
+      "see_on_phone": "See it on the phone"
     },
     "dashboard_title": "Learning paths",
     "dashboard_subtitle": "Monitor and manage your patients' learning paths",

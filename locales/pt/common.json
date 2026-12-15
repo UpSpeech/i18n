@@ -1017,7 +1017,8 @@
       "completion_count_required": "Escolhe de 1 a 99 práticas.",
       "path_composer_preview_no_description": "O que fazer aparece aqui.",
       "add_another_exercise": "Adicionar outro exercício",
-      "remove_exercise": "Remover {{title}}"
+      "remove_exercise": "Remover {{title}}",
+      "see_on_phone": "Ver no telemóvel"
     },
     "dashboard_title": "Percursos de aprendizagem",
     "dashboard_subtitle": "Monitoriza e gere os percursos de aprendizagem dos teus pacientes",
