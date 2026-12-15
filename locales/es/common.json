@@ -893,8 +893,6 @@
       "pill_times": "{{count}}× por semana",
       "placement_label": "Cuándo empieza esto",
       "plan_window": "Semanas para practicarlo",
-      "preview_days": "¿Qué días te vienen bien?",
-      "preview_days_note": "{{name}} elige los días que le vienen bien.",
       "preview_eyebrow": "Cómo lo verá {{name}}",
       "preview_label": "Cómo lo verá {{name}}",
       "preview_no_description": "Aquí va tu mensaje.",
@@ -1002,7 +1000,6 @@
       "path_composer_preview_no_description": "Aquí va qué hacer.",
       "add_another_exercise": "Añadir otro ejercicio",
       "remove_exercise": "Quitar {{title}}",
-      "see_on_phone": "Verlo en el móvil",
       "phone_waiting": "Escribe un título y un mensaje para ver el paso en el móvil.",
       "phone_changed": "El paso cambió después de que el móvil lo cargara."
     },
@@ -1250,7 +1247,6 @@
     "exercise_n_of_total": "Ejercicio {{current}} de {{total}}",
     "all_completed_short": "Todas completadas",
     "n_completed": "{{count}} completada(s)",
-    "see_all_variations": "Ver todas",
     "see_all_exercises": "Ver todos",
     "variation_list": "Variaciones del ejercicio",
     "step_review": {

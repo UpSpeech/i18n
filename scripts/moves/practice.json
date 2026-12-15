@@ -142,7 +142,7 @@
   "exercise_variation_of": "learning_path.variation_n_of_total",
   "exercise_all_completed": "exercises.common.all_completed",
   "exercise_n_completed": "exercises.common.n_completed",
-  "exercise_see_all": "learning_path.see_all_variations",
+  "exercise_see_all": "learning_path.see_all_exercises",
   "exercise_category_quiz": "exercises.category.quiz",
   "exercise_category_reflection": "exercises.category.reflection",
   "exercise_category_observation": "exercises.category.observation",
