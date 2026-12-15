@@ -2253,7 +2253,15 @@
         "each_one": "{{name}} puede terminar este paso tras hacer cada ejercicio una vez.",
         "each_other": "{{name}} puede terminar este paso tras hacer cada ejercicio {{count}} veces.",
         "each_auto_one": "Este paso se termina solo cuando cada ejercicio esté hecho.",
-        "each_auto_other": "Este paso se termina solo cuando cada ejercicio esté hecho {{count}} veces."
+        "each_auto_other": "Este paso se termina solo cuando cada ejercicio esté hecho {{count}} veces.",
+        "count_before": "{{name}} puede terminar este paso tras",
+        "count_before_auto": "Este paso se termina solo tras",
+        "count_after_one": "práctica.",
+        "count_after_other": "prácticas.",
+        "each_before": "{{name}} puede terminar este paso tras hacer cada ejercicio",
+        "each_before_auto": "Este paso se termina solo cuando cada ejercicio esté hecho",
+        "each_after_one": "vez.",
+        "each_after_other": "veces."
       },
       "rule_already_met": "{{name}} ya ha practicado lo suficiente, así que el paso queda terminado cuando guardes.",
       "practices_target_one": "{{count}} práctica",
@@ -2302,7 +2310,8 @@
       "path_paused_hint": "La práctica está cerrada hasta que lo reanudes. Reanúdalo desde la aplicación web.",
       "path_finished_title": "{{name}} ha terminado el plan",
       "path_waiting_title": "No hay ningún paso abierto para {{name}}",
-      "path_waiting_hint": "Inicia el siguiente desde la pestaña Ruta."
+      "path_waiting_hint": "Inicia el siguiente desde la pestaña Ruta.",
+      "exercise_done_of": "{{title}} {{done}} de {{total}}"
     },
     "keep_practising": "Seguir practicando",
     "draft": {
@@ -2360,7 +2369,8 @@
     "notes_save_failed": "Las notas no se guardaron. Inténtalo de nuevo.",
     "choose_one": "Elige uno",
     "do_each_one": "Haz cada uno",
-    "do_each_other": "Haz cada uno {{count}} veces"
+    "do_each_other": "Haz cada uno {{count}} veces",
+    "title_done": "{{title}} hecho"
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",

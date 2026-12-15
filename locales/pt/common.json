@@ -2322,7 +2322,17 @@
         "each_zero": "{{name, o_start}} pode concluir este passo depois de fazer cada exercício {{count}} vezes.",
         "each_auto_one": "Este passo conclui-se sozinho quando cada exercício estiver feito.",
         "each_auto_other": "Este passo conclui-se sozinho quando cada exercício estiver feito {{count}} vezes.",
-        "each_auto_zero": "Este passo conclui-se sozinho quando cada exercício estiver feito {{count}} vezes."
+        "each_auto_zero": "Este passo conclui-se sozinho quando cada exercício estiver feito {{count}} vezes.",
+        "count_before": "{{name, o_start}} pode concluir este passo ao fim de",
+        "count_before_auto": "Este passo conclui-se sozinho ao fim de",
+        "count_after_one": "prática.",
+        "count_after_other": "práticas.",
+        "count_after_zero": "práticas.",
+        "each_before": "{{name, o_start}} pode concluir este passo depois de fazer cada exercício",
+        "each_before_auto": "Este passo conclui-se sozinho quando cada exercício estiver feito",
+        "each_after_one": "vez.",
+        "each_after_other": "vezes.",
+        "each_after_zero": "vezes."
       },
       "rule_already_met": "{{name, o_start}} já praticou o suficiente, por isso o passo fica concluído quando guardares.",
       "practices_target_one": "{{count}} prática",
@@ -2374,7 +2384,8 @@
       "path_paused_hint": "A prática está fechada até o retomares. Retoma-o na aplicação web.",
       "path_finished_title": "{{name}} terminou o plano",
       "path_waiting_title": "Nenhum passo está aberto para {{name}}",
-      "path_waiting_hint": "Inicia o seguinte no separador Percurso."
+      "path_waiting_hint": "Inicia o seguinte no separador Percurso.",
+      "exercise_done_of": "{{title}} {{done}} de {{total}}"
     },
     "keep_practising": "Continuar a praticar",
     "draft": {
@@ -2434,7 +2445,8 @@
     "choose_one": "Escolhe um",
     "do_each_one": "Faz cada um",
     "do_each_other": "Faz cada um {{count}} vezes",
-    "do_each_zero": "Faz cada um {{count}} vezes"
+    "do_each_zero": "Faz cada um {{count}} vezes",
+    "title_done": "{{title}} feito"
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",

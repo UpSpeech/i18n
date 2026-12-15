@@ -2253,7 +2253,15 @@
         "each_one": "{{name}} can complete this step after doing each exercise once.",
         "each_other": "{{name}} can complete this step after doing each exercise {{count}} times.",
         "each_auto_one": "This step completes itself once each exercise is done.",
-        "each_auto_other": "This step completes itself once each exercise is done {{count}} times."
+        "each_auto_other": "This step completes itself once each exercise is done {{count}} times.",
+        "count_before": "{{name}} can complete this step after",
+        "count_before_auto": "This step completes itself after",
+        "count_after_one": "practice.",
+        "count_after_other": "practices.",
+        "each_before": "{{name}} can complete this step after doing each exercise",
+        "each_before_auto": "This step completes itself once each exercise is done",
+        "each_after_one": "time.",
+        "each_after_other": "times."
       },
       "rule_already_met": "{{name}} has already done this much practice, so the step completes when you save.",
       "practices_target_one": "{{count}} practice",
@@ -2302,7 +2310,8 @@
       "path_paused_hint": "Practice is closed until you resume it. Resume it from the web app.",
       "path_finished_title": "{{name}} has finished the plan",
       "path_waiting_title": "No step is open for {{name}}",
-      "path_waiting_hint": "Start the next one from the Learning path tab."
+      "path_waiting_hint": "Start the next one from the Learning path tab.",
+      "exercise_done_of": "{{title}} {{done}} of {{total}}"
     },
     "keep_practising": "Keep practising",
     "draft": {
@@ -2360,7 +2369,8 @@
     "notes_save_failed": "The notes did not save. Try again.",
     "choose_one": "Choose one",
     "do_each_one": "Do each one",
-    "do_each_other": "Do each one {{count}} times"
+    "do_each_other": "Do each one {{count}} times",
+    "title_done": "{{title}} done"
   },
   "questionnaire": {
     "progress": "{{current}} of {{total}}",
