@@ -1018,7 +1018,9 @@
       "path_composer_preview_no_description": "O que fazer aparece aqui.",
       "add_another_exercise": "Adicionar outro exercício",
       "remove_exercise": "Remover {{title}}",
-      "see_on_phone": "Ver no telemóvel"
+      "see_on_phone": "Ver no telemóvel",
+      "phone_waiting": "Escreve um título e uma mensagem para veres o passo no telemóvel.",
+      "phone_changed": "O passo mudou depois de o telemóvel o carregar."
     },
     "dashboard_title": "Percursos de aprendizagem",
     "dashboard_subtitle": "Monitoriza e gere os percursos de aprendizagem dos teus pacientes",
