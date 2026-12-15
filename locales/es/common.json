@@ -988,10 +988,20 @@
         "any": "{{name}}, después de cualquier práctica",
         "only_you": "Solo tú",
         "label": "Quién termina el paso",
-        "count_required": "Elige de 1 a 99 prácticas."
+        "count_required": "Elige de 1 a 99 prácticas.",
+        "each_one": "{{name}}, tras cada ejercicio una vez",
+        "each_other": "{{name}}, tras cada ejercicio {{count}} veces",
+        "each_auto_one": "Se termina solo cuando cada ejercicio esté hecho",
+        "each_auto_other": "Se termina solo tras cada ejercicio {{count}} veces",
+        "each_before": "{{name}}, tras cada ejercicio",
+        "each_before_auto": "Se termina solo tras cada ejercicio",
+        "each_after_one": "vez",
+        "each_after_other": "veces"
       },
       "completion_count_required": "Elige de 1 a 99 prácticas.",
-      "path_composer_preview_no_description": "Aquí va qué hacer."
+      "path_composer_preview_no_description": "Aquí va qué hacer.",
+      "add_another_exercise": "Añadir otro ejercicio",
+      "remove_exercise": "Quitar {{title}}"
     },
     "dashboard_title": "Rutas de aprendizaje",
     "dashboard_subtitle": "Monitorea y gestiona las rutas de aprendizaje de tus pacientes",
@@ -1234,6 +1244,7 @@
     "exercise_count_one": "{{count}} ejercicio",
     "exercise_list": "Ejercicios disponibles",
     "variation_n_of_total": "Variación {{current}} de {{total}}",
+    "exercise_n_of_total": "Ejercicio {{current}} de {{total}}",
     "all_completed_short": "Todas completadas",
     "n_completed": "{{count}} completada(s)",
     "see_all_variations": "Ver todas",
@@ -2238,7 +2249,19 @@
         "dose_auto": "Este paso se termina solo después de cumplir la dosis.",
         "count_auto_one": "Este paso se termina solo tras {{count}} práctica.",
         "count_auto_other": "Este paso se termina solo tras {{count}} prácticas.",
-        "already_met": "{{name}} ya ha practicado lo suficiente, así que el paso queda terminado cuando guardes."
+        "already_met": "{{name}} ya ha practicado lo suficiente, así que el paso queda terminado cuando guardes.",
+        "each_one": "{{name}} puede terminar este paso tras hacer cada ejercicio una vez.",
+        "each_other": "{{name}} puede terminar este paso tras hacer cada ejercicio {{count}} veces.",
+        "each_auto_one": "Este paso se termina solo cuando cada ejercicio esté hecho.",
+        "each_auto_other": "Este paso se termina solo cuando cada ejercicio esté hecho {{count}} veces.",
+        "count_before": "{{name}} puede terminar este paso tras",
+        "count_before_auto": "Este paso se termina solo tras",
+        "count_after_one": "práctica.",
+        "count_after_other": "prácticas.",
+        "each_before": "{{name}} puede terminar este paso tras hacer cada ejercicio",
+        "each_before_auto": "Este paso se termina solo cuando cada ejercicio esté hecho",
+        "each_after_one": "vez.",
+        "each_after_other": "veces."
       },
       "rule_already_met": "{{name}} ya ha practicado lo suficiente, así que el paso queda terminado cuando guardes.",
       "practices_target_one": "{{count}} práctica",
@@ -2287,7 +2310,8 @@
       "path_paused_hint": "La práctica está cerrada hasta que lo reanudes. Reanúdalo desde la aplicación web.",
       "path_finished_title": "{{name}} ha terminado el plan",
       "path_waiting_title": "No hay ningún paso abierto para {{name}}",
-      "path_waiting_hint": "Inicia el siguiente desde la pestaña Ruta."
+      "path_waiting_hint": "Inicia el siguiente desde la pestaña Ruta.",
+      "exercise_done_of": "{{title}} {{done}} de {{total}}"
     },
     "keep_practising": "Seguir practicando",
     "draft": {
@@ -2342,7 +2366,11 @@
     "private_note_helper": "Solo tú y el resto del equipo ven esta nota.",
     "private_note_placeholder": "Progreso, dificultades u observaciones para el equipo",
     "notes_saved": "Notas guardadas",
-    "notes_save_failed": "Las notas no se guardaron. Inténtalo de nuevo."
+    "notes_save_failed": "Las notas no se guardaron. Inténtalo de nuevo.",
+    "choose_one": "Elige uno",
+    "do_each_one": "Haz cada uno",
+    "do_each_other": "Haz cada uno {{count}} veces",
+    "title_done": "{{title}} hecho"
   },
   "questionnaire": {
     "progress": "{{current}} de {{total}}",
