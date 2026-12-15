@@ -1002,7 +1002,9 @@
       "path_composer_preview_no_description": "What to do goes here.",
       "add_another_exercise": "Add another exercise",
       "remove_exercise": "Remove {{title}}",
-      "see_on_phone": "See it on the phone"
+      "see_on_phone": "See it on the phone",
+      "phone_waiting": "Write a title and a message to see the step on the phone.",
+      "phone_changed": "The step changed after the phone loaded it."
     },
     "dashboard_title": "Learning paths",
     "dashboard_subtitle": "Monitor and manage your patients' learning paths",

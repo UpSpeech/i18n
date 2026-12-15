@@ -1002,7 +1002,9 @@
       "path_composer_preview_no_description": "Aquí va qué hacer.",
       "add_another_exercise": "Añadir otro ejercicio",
       "remove_exercise": "Quitar {{title}}",
-      "see_on_phone": "Verlo en el móvil"
+      "see_on_phone": "Verlo en el móvil",
+      "phone_waiting": "Escribe un título y un mensaje para ver el paso en el móvil.",
+      "phone_changed": "El paso cambió después de que el móvil lo cargara."
     },
     "dashboard_title": "Rutas de aprendizaje",
     "dashboard_subtitle": "Monitorea y gestiona las rutas de aprendizaje de tus pacientes",
