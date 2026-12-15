@@ -1273,6 +1273,7 @@
     "all_completed_short": "Todas concluídas",
     "n_completed": "{{count}} concluída(s)",
     "see_all_variations": "Ver todas",
+    "see_all_exercises": "Ver todos",
     "variation_list": "Variações do exercício",
     "step_review": {
       "upload_failed": "Esta gravação não foi enviada.",

@@ -1251,6 +1251,7 @@
     "all_completed_short": "All completed",
     "n_completed": "{{count}} completed",
     "see_all_variations": "See all",
+    "see_all_exercises": "See all",
     "variation_list": "Exercise variations",
     "step_review": {
       "upload_failed": "This recording didn't upload.",
