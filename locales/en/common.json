@@ -2111,6 +2111,7 @@
       "back_to_path": "Back to the path",
       "save_step": "Save step",
       "live_note": "A step you add here reaches {{name}}'s path straight away.",
+      "live_note_pending": "Marked changes reach {{name}} only when you save. A step you add on its own goes on {{name}}'s path straight away.",
       "back_to_step": "Back to the step",
       "left_no_steps": "Add a step",
       "left_goal_name": "Goal {{position}}: add a name",
@@ -2183,7 +2184,9 @@
       "steps_progress": "{{done}} of {{total}} steps",
       "past_title_confirm_title": "Rename a finished step?",
       "past_title_confirm_body": "{{name}} already practised this step. History will show the new name.",
-      "past_title_confirm_action": "Rename"
+      "past_title_confirm_action": "Rename",
+      "steps_progress_one": "{{done}} of {{total}} step",
+      "steps_progress_other": "{{done}} of {{total}} steps"
     },
     "view": {
       "title": "Path",
@@ -2370,7 +2373,49 @@
     "choose_one": "Choose one",
     "do_each_one": "Do each one",
     "do_each_other": "Do each one {{count}} times",
-    "title_done": "{{title}} done"
+    "title_done": "{{title}} done",
+    "add_template": {
+      "action": "Add from a template",
+      "title": "Add from a template",
+      "source_system": "Made by UpSpeech",
+      "open_failed": "That template could not be opened",
+      "placement_legend": "Where the new steps go",
+      "placement_into_goal": "At the end of {{goal}}",
+      "new": "New",
+      "source_you_plain": "You saved this on {{date}}",
+      "source_author_plain": "{{author}} saved this on {{date}}",
+      "placement_after_one": "As a new goal after {{goal}}",
+      "placement_after_other": "As new goals after {{goal}}",
+      "add": "Add",
+      "added_pending": "Added"
+    },
+    "start_over": {
+      "action": "Clear unpractised steps"
+    },
+    "pending": {
+      "will_be_removed": "Will be removed",
+      "keep": "Keep",
+      "removing_one": "Removing {{count}} step",
+      "removing_other": "Removing {{count}} steps",
+      "adding_one": "Adding {{count}} step",
+      "adding_other": "Adding {{count}} steps",
+      "discard": "Discard",
+      "save": "Save changes",
+      "permanent": "Removed steps can't be brought back after saving.",
+      "leave_title": "Discard changes to {{name}}'s path?",
+      "keep_editing": "Keep editing",
+      "saved": "Changes saved to {{name}}'s path",
+      "save_failed": "The changes could not be saved",
+      "edit_title": "Edit the new step",
+      "edit_note": "It goes on {{name}}'s path when you save the changes.",
+      "edit_done": "Done",
+      "and_goals_one": "and {{count}} goal",
+      "and_goals_other": "and {{count}} goals",
+      "keep_all": "Keep all",
+      "dont_add": "Don't add",
+      "edit_note_instant": "It goes on {{name}}'s path straight away.",
+      "dont_add_named": "Don't add {{title}}"
+    }
   },
   "questionnaire": {
     "progress": "{{current}} of {{total}}",
