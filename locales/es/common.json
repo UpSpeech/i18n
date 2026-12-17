@@ -2419,7 +2419,11 @@
       "keep_named": "Mantener {{title}}",
       "confirm_title": "¿Guardar los cambios en la ruta de {{name}}?",
       "editing_one": "Cambiando {{count}} paso",
-      "editing_other": "Cambiando {{count}} pasos"
+      "editing_other": "Cambiando {{count}} pasos",
+      "removing_goals_one": "Quitando {{count}} objetivo",
+      "removing_goals_other": "Quitando {{count}} objetivos",
+      "adding_goals_one": "Añadiendo {{count}} objetivo",
+      "adding_goals_other": "Añadiendo {{count}} objetivos"
     }
   },
   "questionnaire": {

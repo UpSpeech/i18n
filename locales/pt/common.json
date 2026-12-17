@@ -2502,7 +2502,13 @@
       "confirm_title": "Guardar as alterações ao percurso {{name, de}}?",
       "editing_zero": "A alterar {{count}} passos",
       "editing_one": "A alterar {{count}} passo",
-      "editing_other": "A alterar {{count}} passos"
+      "editing_other": "A alterar {{count}} passos",
+      "removing_goals_zero": "A remover {{count}} objetivos",
+      "removing_goals_one": "A remover {{count}} objetivo",
+      "removing_goals_other": "A remover {{count}} objetivos",
+      "adding_goals_zero": "A adicionar {{count}} objetivos",
+      "adding_goals_one": "A adicionar {{count}} objetivo",
+      "adding_goals_other": "A adicionar {{count}} objetivos"
     }
   },
   "questionnaire": {

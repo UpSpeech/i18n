@@ -2419,7 +2419,11 @@
       "keep_named": "Keep {{title}}",
       "confirm_title": "Save the changes to {{name}}'s path?",
       "editing_one": "Changing {{count}} step",
-      "editing_other": "Changing {{count}} steps"
+      "editing_other": "Changing {{count}} steps",
+      "removing_goals_one": "Removing {{count}} goal",
+      "removing_goals_other": "Removing {{count}} goals",
+      "adding_goals_one": "Adding {{count}} goal",
+      "adding_goals_other": "Adding {{count}} goals"
     }
   },
   "questionnaire": {
