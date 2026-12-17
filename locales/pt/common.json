@@ -2171,7 +2171,6 @@
       "back_to_path": "Voltar ao percurso",
       "save_step": "Guardar passo",
       "live_note": "Um passo que adiciones aqui entra logo no percurso {{name, de}}.",
-      "live_note_pending": "As alterações marcadas só chegam {{name, a}} quando guardares. Um passo que adiciones sozinho entra logo no percurso {{name, de}}.",
       "back_to_step": "Voltar ao passo",
       "left_no_steps": "Adiciona um passo",
       "left_goal_name": "Objetivo {{position}}: falta um nome",
@@ -2250,7 +2249,10 @@
       "past_title_confirm_action": "Mudar o nome",
       "steps_progress_zero": "{{done}} de {{total}} passos",
       "steps_progress_one": "{{done}} de {{total}} passo",
-      "steps_progress_other": "{{done}} de {{total}} passos"
+      "steps_progress_other": "{{done}} de {{total}} passos",
+      "add_menu": "Adicionar",
+      "add_menu_goal": "Um objetivo",
+      "add_menu_template": "De um modelo"
     },
     "view": {
       "title": "Percurso",
@@ -2454,18 +2456,13 @@
     "add_template": {
       "action": "Adicionar de um modelo",
       "title": "Adicionar de um modelo",
-      "source_system": "Feito pela UpSpeech",
       "open_failed": "Não foi possível abrir esse modelo",
       "placement_legend": "Onde ficam os passos novos",
       "placement_into_goal": "No fim de {{goal}}",
       "new": "Novo",
-      "source_you_plain": "Guardaste isto a {{date}}",
-      "source_author_plain": "{{author}} guardou isto a {{date}}",
       "placement_after_zero": "Como objetivos novos depois de {{goal}}",
       "placement_after_one": "Como um objetivo novo depois de {{goal}}",
-      "placement_after_other": "Como objetivos novos depois de {{goal}}",
-      "add": "Adicionar",
-      "added_pending": "Adicionado"
+      "placement_after_other": "Como objetivos novos depois de {{goal}}"
     },
     "start_over": {
       "action": "Limpar passos não praticados"
@@ -2487,15 +2484,14 @@
       "saved": "Alterações guardadas no percurso {{name, de}}",
       "save_failed": "Não foi possível guardar as alterações",
       "edit_title": "Editar o passo novo",
-      "edit_note": "Entra no percurso {{name, de}} quando guardares as alterações.",
       "edit_done": "Feito",
       "and_goals_zero": "e {{count}} objetivos",
       "and_goals_one": "e {{count}} objetivo",
       "and_goals_other": "e {{count}} objetivos",
-      "keep_all": "Manter todos",
       "dont_add": "Não adicionar",
-      "edit_note_instant": "Entra logo no percurso {{name, de}}.",
-      "dont_add_named": "Não adicionar {{title}}"
+      "dont_add_named": "Não adicionar {{title}}",
+      "keep_named": "Manter {{title}}",
+      "confirm_title": "Guardar as alterações ao percurso {{name, de}}?"
     }
   },
   "questionnaire": {

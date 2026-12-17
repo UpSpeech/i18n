@@ -2111,7 +2111,6 @@
       "back_to_path": "Volver a la ruta",
       "save_step": "Guardar paso",
       "live_note": "Un paso que añadas aquí entra en la ruta de {{name}} al momento.",
-      "live_note_pending": "Los cambios marcados solo llegan a {{name}} cuando guardes. Un paso que añadas por separado entra al momento en la ruta de {{name}}.",
       "back_to_step": "Volver al paso",
       "left_no_steps": "Añade un paso",
       "left_goal_name": "Objetivo {{position}}: falta un nombre",
@@ -2186,7 +2185,10 @@
       "past_title_confirm_body": "{{name}} ya practicó este paso. El historial mostrará el nombre nuevo.",
       "past_title_confirm_action": "Cambiar el nombre",
       "steps_progress_one": "{{done}} de {{total}} paso",
-      "steps_progress_other": "{{done}} de {{total}} pasos"
+      "steps_progress_other": "{{done}} de {{total}} pasos",
+      "add_menu": "Añadir",
+      "add_menu_goal": "Un objetivo",
+      "add_menu_template": "De una plantilla"
     },
     "view": {
       "title": "Ruta",
@@ -2377,17 +2379,12 @@
     "add_template": {
       "action": "Añadir de una plantilla",
       "title": "Añadir de una plantilla",
-      "source_system": "Hecho por UpSpeech",
       "open_failed": "No se pudo abrir esa plantilla",
       "placement_legend": "Dónde van los pasos nuevos",
       "placement_into_goal": "Al final de {{goal}}",
       "new": "Nuevo",
-      "source_you_plain": "Guardaste esto el {{date}}",
-      "source_author_plain": "{{author}} guardó esto el {{date}}",
       "placement_after_one": "Como un objetivo nuevo después de {{goal}}",
-      "placement_after_other": "Como objetivos nuevos después de {{goal}}",
-      "add": "Añadir",
-      "added_pending": "Añadida"
+      "placement_after_other": "Como objetivos nuevos después de {{goal}}"
     },
     "start_over": {
       "action": "Quitar los pasos sin practicar"
@@ -2407,14 +2404,13 @@
       "saved": "Cambios guardados en la ruta de {{name}}",
       "save_failed": "No se pudieron guardar los cambios",
       "edit_title": "Editar el paso nuevo",
-      "edit_note": "Entra en la ruta de {{name}} cuando guardes los cambios.",
       "edit_done": "Hecho",
       "and_goals_one": "y {{count}} objetivo",
       "and_goals_other": "y {{count}} objetivos",
-      "keep_all": "Mantener todos",
       "dont_add": "No añadir",
-      "edit_note_instant": "Entra al momento en la ruta de {{name}}.",
-      "dont_add_named": "No añadir {{title}}"
+      "dont_add_named": "No añadir {{title}}",
+      "keep_named": "Mantener {{title}}",
+      "confirm_title": "¿Guardar los cambios en la ruta de {{name}}?"
     }
   },
   "questionnaire": {
