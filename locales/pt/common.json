@@ -2497,6 +2497,7 @@
       "dont_add_named": "Não adicionar {{title}}",
       "keep_named": "Manter {{title}}",
       "confirm_title": "Guardar as alterações ao percurso {{name, de}}?",
+      "editing_zero": "A alterar {{count}} passos",
       "editing_one": "A alterar {{count}} passo",
       "editing_other": "A alterar {{count}} passos"
     }
