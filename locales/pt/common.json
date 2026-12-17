@@ -2410,7 +2410,8 @@
       "edited": "Alterado",
       "skipped_zero": "{{count}} alterações já não cabiam no percurso e ficaram de fora.",
       "skipped_one": "{{count}} alteração já não cabia no percurso e ficou de fora.",
-      "skipped_other": "{{count}} alterações já não cabiam no percurso e ficaram de fora."
+      "skipped_other": "{{count}} alterações já não cabiam no percurso e ficaram de fora.",
+      "write_failed": "Não foi possível juntar essa alteração ao rascunho"
     },
     "save_template": {
       "action": "Guardar como modelo",
@@ -2508,7 +2509,10 @@
       "removing_goals_other": "A remover {{count}} objetivos",
       "adding_goals_zero": "A adicionar {{count}} objetivos",
       "adding_goals_one": "A adicionar {{count}} objetivo",
-      "adding_goals_other": "A adicionar {{count}} objetivos"
+      "adding_goals_other": "A adicionar {{count}} objetivos",
+      "changes_waiting_zero": "{{count}} alterações à espera",
+      "changes_waiting_one": "{{count}} alteração à espera",
+      "changes_waiting_other": "{{count}} alterações à espera"
     }
   },
   "questionnaire": {

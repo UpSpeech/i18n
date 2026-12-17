@@ -2333,7 +2333,8 @@
       "waiting_named": "Borrador de {{name}}",
       "edited": "Modificado",
       "skipped_one": "{{count}} cambio ya no encajaba en la ruta y se quedó fuera.",
-      "skipped_other": "{{count}} cambios ya no encajaban en la ruta y se quedaron fuera."
+      "skipped_other": "{{count}} cambios ya no encajaban en la ruta y se quedaron fuera.",
+      "write_failed": "No se pudo añadir ese cambio al borrador"
     },
     "save_template": {
       "action": "Guardar como plantilla",
@@ -2423,7 +2424,9 @@
       "removing_goals_one": "Quitando {{count}} objetivo",
       "removing_goals_other": "Quitando {{count}} objetivos",
       "adding_goals_one": "Añadiendo {{count}} objetivo",
-      "adding_goals_other": "Añadiendo {{count}} objetivos"
+      "adding_goals_other": "Añadiendo {{count}} objetivos",
+      "changes_waiting_one": "{{count}} cambio pendiente",
+      "changes_waiting_other": "{{count}} cambios pendientes"
     }
   },
   "questionnaire": {

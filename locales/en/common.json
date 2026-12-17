@@ -2333,7 +2333,8 @@
       "waiting_named": "Draft by {{name}}",
       "edited": "Changed",
       "skipped_one": "{{count}} change no longer fitted the path and was left out.",
-      "skipped_other": "{{count}} changes no longer fitted the path and were left out."
+      "skipped_other": "{{count}} changes no longer fitted the path and were left out.",
+      "write_failed": "That change could not be added to the draft"
     },
     "save_template": {
       "action": "Save as template",
@@ -2423,7 +2424,9 @@
       "removing_goals_one": "Removing {{count}} goal",
       "removing_goals_other": "Removing {{count}} goals",
       "adding_goals_one": "Adding {{count}} goal",
-      "adding_goals_other": "Adding {{count}} goals"
+      "adding_goals_other": "Adding {{count}} goals",
+      "changes_waiting_one": "{{count}} change waiting",
+      "changes_waiting_other": "{{count}} changes waiting"
     }
   },
   "questionnaire": {
