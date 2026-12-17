@@ -2186,7 +2186,7 @@
       "past_title_confirm_action": "Cambiar el nombre",
       "steps_progress_one": "{{done}} de {{total}} paso",
       "steps_progress_other": "{{done}} de {{total}} pasos",
-      "add_menu": "Añadir",
+      "add_menu": "Añadir objetivo o plantilla",
       "add_menu_goal": "Un objetivo",
       "add_menu_template": "De una plantilla"
     },
@@ -2410,7 +2410,8 @@
       "dont_add": "No añadir",
       "dont_add_named": "No añadir {{title}}",
       "keep_named": "Mantener {{title}}",
-      "confirm_title": "¿Guardar los cambios en la ruta de {{name}}?"
+      "confirm_title": "¿Guardar los cambios en la ruta de {{name}}?",
+      "edit_note_instant": "Entra al momento en la ruta de {{name}}."
     }
   },
   "questionnaire": {

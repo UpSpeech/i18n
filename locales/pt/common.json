@@ -2250,7 +2250,7 @@
       "steps_progress_zero": "{{done}} de {{total}} passos",
       "steps_progress_one": "{{done}} de {{total}} passo",
       "steps_progress_other": "{{done}} de {{total}} passos",
-      "add_menu": "Adicionar",
+      "add_menu": "Adicionar objetivo ou modelo",
       "add_menu_goal": "Um objetivo",
       "add_menu_template": "De um modelo"
     },
@@ -2491,7 +2491,8 @@
       "dont_add": "Não adicionar",
       "dont_add_named": "Não adicionar {{title}}",
       "keep_named": "Manter {{title}}",
-      "confirm_title": "Guardar as alterações ao percurso {{name, de}}?"
+      "confirm_title": "Guardar as alterações ao percurso {{name, de}}?",
+      "edit_note_instant": "Entra logo no percurso {{name, de}}."
     }
   },
   "questionnaire": {

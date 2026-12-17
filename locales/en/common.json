@@ -2186,7 +2186,7 @@
       "past_title_confirm_action": "Rename",
       "steps_progress_one": "{{done}} of {{total}} step",
       "steps_progress_other": "{{done}} of {{total}} steps",
-      "add_menu": "Add",
+      "add_menu": "Add a goal or template",
       "add_menu_goal": "A goal",
       "add_menu_template": "From a template"
     },
@@ -2410,7 +2410,8 @@
       "dont_add": "Don't add",
       "dont_add_named": "Don't add {{title}}",
       "keep_named": "Keep {{title}}",
-      "confirm_title": "Save the changes to {{name}}'s path?"
+      "confirm_title": "Save the changes to {{name}}'s path?",
+      "edit_note_instant": "It goes on {{name}}'s path straight away."
     }
   },
   "questionnaire": {
