@@ -2426,7 +2426,9 @@
       "adding_goals_one": "Añadiendo {{count}} objetivo",
       "adding_goals_other": "Añadiendo {{count}} objetivos",
       "changes_waiting_one": "{{count}} cambio pendiente",
-      "changes_waiting_other": "{{count}} cambios pendientes"
+      "changes_waiting_other": "{{count}} cambios pendientes",
+      "editing_goals_one": "Cambiando {{count}} objetivo",
+      "editing_goals_other": "Cambiando {{count}} objetivos"
     }
   },
   "questionnaire": {

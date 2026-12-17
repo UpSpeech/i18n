@@ -2512,7 +2512,10 @@
       "adding_goals_other": "A adicionar {{count}} objetivos",
       "changes_waiting_zero": "{{count}} alterações à espera",
       "changes_waiting_one": "{{count}} alteração à espera",
-      "changes_waiting_other": "{{count}} alterações à espera"
+      "changes_waiting_other": "{{count}} alterações à espera",
+      "editing_goals_zero": "A alterar {{count}} objetivos",
+      "editing_goals_one": "A alterar {{count}} objetivo",
+      "editing_goals_other": "A alterar {{count}} objetivos"
     }
   },
   "questionnaire": {

@@ -2426,7 +2426,9 @@
       "adding_goals_one": "Adding {{count}} goal",
       "adding_goals_other": "Adding {{count}} goals",
       "changes_waiting_one": "{{count}} change waiting",
-      "changes_waiting_other": "{{count}} changes waiting"
+      "changes_waiting_other": "{{count}} changes waiting",
+      "editing_goals_one": "Changing {{count}} goal",
+      "editing_goals_other": "Changing {{count}} goals"
     }
   },
   "questionnaire": {
