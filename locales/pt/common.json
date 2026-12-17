@@ -2170,7 +2170,6 @@
       "status_done": "Feito",
       "back_to_path": "Voltar ao percurso",
       "save_step": "Guardar passo",
-      "live_note": "Um passo que adiciones aqui entra logo no percurso {{name, de}}.",
       "back_to_step": "Voltar ao passo",
       "left_no_steps": "Adiciona um passo",
       "left_goal_name": "Objetivo {{position}}: falta um nome",
@@ -2402,7 +2401,13 @@
       "continue": "Continuar a construir",
       "discard": "Descartar",
       "discard_title": "Descartar este percurso?",
-      "discard_message": "Isto apaga os objetivos e passos que escreveste. Não podes desfazer isto."
+      "discard_message": "Isto apaga os objetivos e passos que escreveste. Não podes desfazer isto.",
+      "leave_title": "Sair sem guardar?",
+      "leave_body": "As alterações ficam como rascunho.",
+      "leave_confirm": "Sair",
+      "waiting": "Rascunho",
+      "waiting_named": "Rascunho de {{name}}",
+      "edited": "Alterado"
     },
     "save_template": {
       "action": "Guardar como modelo",
@@ -2492,7 +2497,8 @@
       "dont_add_named": "Não adicionar {{title}}",
       "keep_named": "Manter {{title}}",
       "confirm_title": "Guardar as alterações ao percurso {{name, de}}?",
-      "edit_note_instant": "Entra logo no percurso {{name, de}}."
+      "editing_one": "A alterar {{count}} passo",
+      "editing_other": "A alterar {{count}} passos"
     }
   },
   "questionnaire": {

@@ -2110,7 +2110,6 @@
       "status_done": "Done",
       "back_to_path": "Back to the path",
       "save_step": "Save step",
-      "live_note": "A step you add here reaches {{name}}'s path straight away.",
       "back_to_step": "Back to the step",
       "left_no_steps": "Add a step",
       "left_goal_name": "Goal {{position}}: add a name",
@@ -2326,7 +2325,13 @@
       "continue": "Keep building",
       "discard": "Discard",
       "discard_title": "Discard this path?",
-      "discard_message": "This deletes the goals and steps you wrote. You cannot undo it."
+      "discard_message": "This deletes the goals and steps you wrote. You cannot undo it.",
+      "leave_title": "Leave without saving?",
+      "leave_body": "Your changes stay as a draft.",
+      "leave_confirm": "Leave",
+      "waiting": "Draft",
+      "waiting_named": "Draft by {{name}}",
+      "edited": "Changed"
     },
     "save_template": {
       "action": "Save as template",
@@ -2411,7 +2416,8 @@
       "dont_add_named": "Don't add {{title}}",
       "keep_named": "Keep {{title}}",
       "confirm_title": "Save the changes to {{name}}'s path?",
-      "edit_note_instant": "It goes on {{name}}'s path straight away."
+      "editing_one": "Changing {{count}} step",
+      "editing_other": "Changing {{count}} steps"
     }
   },
   "questionnaire": {

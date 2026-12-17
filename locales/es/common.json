@@ -2110,7 +2110,6 @@
       "status_done": "Hecho",
       "back_to_path": "Volver a la ruta",
       "save_step": "Guardar paso",
-      "live_note": "Un paso que añadas aquí entra en la ruta de {{name}} al momento.",
       "back_to_step": "Volver al paso",
       "left_no_steps": "Añade un paso",
       "left_goal_name": "Objetivo {{position}}: falta un nombre",
@@ -2326,7 +2325,13 @@
       "continue": "Seguir construyendo",
       "discard": "Descartar",
       "discard_title": "¿Descartar esta ruta?",
-      "discard_message": "Esto borra los objetivos y pasos que escribiste. No puedes deshacerlo."
+      "discard_message": "Esto borra los objetivos y pasos que escribiste. No puedes deshacerlo.",
+      "leave_title": "¿Salir sin guardar?",
+      "leave_body": "Los cambios se quedan como borrador.",
+      "leave_confirm": "Salir",
+      "waiting": "Borrador",
+      "waiting_named": "Borrador de {{name}}",
+      "edited": "Modificado"
     },
     "save_template": {
       "action": "Guardar como plantilla",
@@ -2411,7 +2416,8 @@
       "dont_add_named": "No añadir {{title}}",
       "keep_named": "Mantener {{title}}",
       "confirm_title": "¿Guardar los cambios en la ruta de {{name}}?",
-      "edit_note_instant": "Entra al momento en la ruta de {{name}}."
+      "editing_one": "Cambiando {{count}} paso",
+      "editing_other": "Cambiando {{count}} pasos"
     }
   },
   "questionnaire": {
