@@ -2331,7 +2331,9 @@
       "leave_confirm": "Leave",
       "waiting": "Draft",
       "waiting_named": "Draft by {{name}}",
-      "edited": "Changed"
+      "edited": "Changed",
+      "skipped_one": "{{count}} change no longer fitted the path and was left out.",
+      "skipped_other": "{{count}} changes no longer fitted the path and were left out."
     },
     "save_template": {
       "action": "Save as template",

@@ -2407,7 +2407,10 @@
       "leave_confirm": "Sair",
       "waiting": "Rascunho",
       "waiting_named": "Rascunho de {{name}}",
-      "edited": "Alterado"
+      "edited": "Alterado",
+      "skipped_zero": "{{count}} alterações já não cabiam no percurso e ficaram de fora.",
+      "skipped_one": "{{count}} alteração já não cabia no percurso e ficou de fora.",
+      "skipped_other": "{{count}} alterações já não cabiam no percurso e ficaram de fora."
     },
     "save_template": {
       "action": "Guardar como modelo",

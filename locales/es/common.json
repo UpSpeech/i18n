@@ -2331,7 +2331,9 @@
       "leave_confirm": "Salir",
       "waiting": "Borrador",
       "waiting_named": "Borrador de {{name}}",
-      "edited": "Modificado"
+      "edited": "Modificado",
+      "skipped_one": "{{count}} cambio ya no encajaba en la ruta y se quedó fuera.",
+      "skipped_other": "{{count}} cambios ya no encajaban en la ruta y se quedaron fuera."
     },
     "save_template": {
       "action": "Guardar como plantilla",
