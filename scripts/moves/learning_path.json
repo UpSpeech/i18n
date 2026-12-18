@@ -61,7 +61,6 @@
   "path_editor_remove_goal_title": "learning_path.builder.remove_goal_title",
   "path_editor_remove_goal_body_steps": "learning_path.builder.remove_goal_body_steps",
   "path_editor_remove_goal_body_empty": "learning_path.builder.remove_goal_body_empty",
-  "path_editor_goal_removed": "learning_path.builder.goal_removed",
   "path_editor_goal_kept_title": "learning_path.builder.goal_kept_title",
   "path_editor_goal_kept_started": "learning_path.builder.goal_kept_started",
   "path_editor_goal_kept_curriculum": "learning_path.builder.goal_kept_curriculum",
