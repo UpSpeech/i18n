@@ -2412,7 +2412,7 @@
       "description_own": "Só tu o vês, na tua página de Modelos.",
       "update": "Atualizar modelo",
       "update_which": "Modelo a atualizar",
-      "update_replaces": "Os passos deste percurso substituem os que lá estão.",
+      "update_replaces": "Substitui os objetivos e os passos do modelo pelos deste percurso.",
       "updated": "{{name}} atualizado",
       "changes_first": "Guarda primeiro as tuas alterações"
     },

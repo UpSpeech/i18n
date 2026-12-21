@@ -2337,7 +2337,7 @@
       "description_own": "Solo tú la ves, en tu página de Plantillas.",
       "update": "Actualizar plantilla",
       "update_which": "Plantilla que actualizar",
-      "update_replaces": "Los pasos de esta ruta sustituyen a los que tiene.",
+      "update_replaces": "Sustituye los objetivos y los pasos de la plantilla por los de esta ruta.",
       "updated": "{{name}} actualizada",
       "changes_first": "Guarda primero tus cambios"
     },
