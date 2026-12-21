@@ -889,6 +889,7 @@
       "dose_helper": "Quanta prática, durante quanto tempo.",
       "goal_label": "Pertence ao objetivo",
       "goal_name_required": "Dá um nome ao novo objetivo",
+      "quiz_topic_required": "Escolhe um tema.",
       "max_per_session": "Minutos por sessão, no máximo",
       "minutes_value": "{{count}} min",
       "new_goal": "Começar um novo objetivo",
