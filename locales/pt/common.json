@@ -2409,7 +2409,12 @@
       "in_step": "Objetivo {{goal}}, passo {{step}}",
       "name_found": "{{where}} menciona {{name}}",
       "in_name": "O nome do modelo",
-      "description_own": "Só tu o vês, na tua página de Modelos."
+      "description_own": "Só tu o vês, na tua página de Modelos.",
+      "update": "Atualizar modelo",
+      "update_which": "Modelo a atualizar",
+      "update_replaces": "Os passos deste percurso substituem os que lá estão.",
+      "updated": "{{name}} atualizado",
+      "changes_first": "Guarda primeiro as tuas alterações"
     },
     "consultation_exercises": {
       "create": "Novo exercício",

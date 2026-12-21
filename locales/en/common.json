@@ -2334,7 +2334,12 @@
       "in_step": "Goal {{goal}}, step {{step}}",
       "name_found": "{{where}} mentions {{name}}",
       "in_name": "The template name",
-      "description_own": "Only you see it, on your Templates page."
+      "description_own": "Only you see it, on your Templates page.",
+      "update": "Update template",
+      "update_which": "Template to update",
+      "update_replaces": "This path's steps replace the ones in it.",
+      "updated": "{{name}} updated",
+      "changes_first": "Save your changes first"
     },
     "consultation_exercises": {
       "create": "New exercise",
