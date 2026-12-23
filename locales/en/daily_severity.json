@@ -46,5 +46,20 @@
     "title": "Day by day",
     "subtitle": "Your quick daily check-ins between the weekly ones.",
     "hint": "0 is no stuttering, 10 is extremely severe."
+  },
+  "caregiver": {
+    "daily_question": "How much did {{child}} stutter today?",
+    "daily_helper": "Think of the whole day.",
+    "weekly_question": "How satisfied are you with {{child}}'s communication this week?",
+    "weekly_min": "not at all",
+    "weekly_max": "completely",
+    "value_of": "{{value}} of 9",
+    "submit": "Save",
+    "later": "Later",
+    "submit_error": "Couldn't save. Try again.",
+    "daily_chart_title": "Stuttering in the day",
+    "weekly_chart_title": "Satisfaction with communication",
+    "chart_by": "Answers from {{caregiver}}",
+    "no_data": "No answers yet."
   }
 }

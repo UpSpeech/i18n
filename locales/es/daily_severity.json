@@ -46,5 +46,20 @@
     "title": "Día a día",
     "subtitle": "Tus registros diarios rápidos entre los semanales.",
     "hint": "0 es sin tartamudez, 10 es extremadamente grave."
+  },
+  "caregiver": {
+    "daily_question": "¿Cuánto tartamudeó {{child}} hoy?",
+    "daily_helper": "Piensa en todo el día.",
+    "weekly_question": "¿Cuál es tu satisfacción con la comunicación de {{child}} esta semana?",
+    "weekly_min": "ninguna",
+    "weekly_max": "total",
+    "value_of": "{{value}} de 9",
+    "submit": "Guardar",
+    "later": "Más tarde",
+    "submit_error": "No se pudo guardar. Inténtalo de nuevo.",
+    "daily_chart_title": "Tartamudez en el día",
+    "weekly_chart_title": "Satisfacción con la comunicación",
+    "chart_by": "Respuestas de {{caregiver}}",
+    "no_data": "Aún no hay respuestas."
   }
 }
