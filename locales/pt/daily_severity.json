@@ -48,7 +48,7 @@
     "hint": "0 é sem gaguez, 10 é extremamente grave."
   },
   "caregiver": {
-    "daily_question": "Quanta gaguez teve {{child, o}} ao longo do dia?",
+    "daily_question": "Qual foi a gravidade da gaguez {{child, de}} ao longo do dia?",
     "weekly_question": "Qual é a tua satisfação com a comunicação {{child, de}} esta semana?",
     "weekly_min": "nenhuma",
     "weekly_max": "total",
