@@ -56,7 +56,7 @@
     "later": "Mais tarde",
     "progress_label": "{{child}}, pergunta {{current}} de {{total}}",
     "submit_error": "Não foi possível guardar. Tenta novamente.",
-    "daily_chart_title": "Gaguez no dia",
+    "daily_chart_title": "Gravidade da gaguez",
     "weekly_chart_title": "Satisfação com a comunicação",
     "chart_by": "Respostas {{caregiver, de}}",
     "no_data": "Ainda sem respostas."
