@@ -250,6 +250,7 @@
     "gated_tooltip_cbsaWeekly": "Complete this week's assessment to continue",
     "game_catalogue": "Exercise catalogue",
     "resource_library": "Resource library",
+    "aid_library": "Documents & aids",
     "journey": "Journey",
     "coach": "Assistant",
     "settings": "Settings",
@@ -860,6 +861,7 @@
     "invites": "Invites",
     "game_catalogue": "Exercise catalogue",
     "resource_library": "Resource library",
+    "aid_library": "Documents & aids",
     "walkthrough": "Guide",
     "profile": "Profile & settings",
     "path_templates": "Templates",
@@ -2714,6 +2716,13 @@
       "parts_missing": "Part of this picture is no longer in the library and was left out.",
       "catalogue_failed": "The picture library could not be loaded. Try again."
     }
+  },
+  "aid_library": {
+    "subtitle": "Upload documents and pictures once, then show them on any step.",
+    "uploaded_by": "By {{name}}",
+    "empty": "No aids yet. Upload the first one.",
+    "empty_filtered": "No aids match these filters.",
+    "open": "Open {{title}}"
   },
   "reminder_custom": "Custom time",
   "reminder_hour": "Hour",

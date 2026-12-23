@@ -241,6 +241,7 @@
     "gated_tooltip_cbsaWeekly": "Completa la evaluación de esta semana para continuar",
     "game_catalogue": "Catálogo de ejercicios",
     "resource_library": "Biblioteca de recursos",
+    "aid_library": "Documentos y ayudas",
     "journey": "Camino",
     "coach": "Asistente",
     "settings": "Ajustes",
@@ -860,6 +861,7 @@
     "invites": "Invitaciones",
     "game_catalogue": "Catálogo de ejercicios",
     "resource_library": "Biblioteca de recursos",
+    "aid_library": "Documentos y ayudas",
     "walkthrough": "Guía",
     "profile": "Perfil y ajustes",
     "path_templates": "Plantillas",
@@ -2714,6 +2716,13 @@
       "parts_missing": "Parte de esta imagen ya no está en la biblioteca y se ha quedado fuera.",
       "catalogue_failed": "No se pudo cargar la biblioteca de imágenes. Inténtalo de nuevo."
     }
+  },
+  "aid_library": {
+    "subtitle": "Sube documentos e imágenes una vez y muéstralos en cualquier paso.",
+    "uploaded_by": "Por {{name}}",
+    "empty": "Todavía no hay ayudas. Sube la primera.",
+    "empty_filtered": "Ninguna ayuda coincide con estos filtros.",
+    "open": "Abrir {{title}}"
   },
   "reminder_custom": "Hora personalizada",
   "reminder_hour": "Hora",
