@@ -48,14 +48,13 @@
     "hint": "0 é sem gaguez, 10 é extremamente grave."
   },
   "caregiver": {
-    "daily_question": "Quanta gaguez teve {{child, o}} hoje?",
-    "daily_helper": "Pensa no dia todo.",
+    "daily_question": "Quanta gaguez teve {{child, o}} ao longo do dia?",
     "weekly_question": "Qual é a tua satisfação com a comunicação {{child, de}} esta semana?",
     "weekly_min": "nenhuma",
     "weekly_max": "total",
     "value_of": "{{value}} de 9",
-    "submit": "Guardar",
     "later": "Mais tarde",
+    "progress_label": "{{child}}, pergunta {{current}} de {{total}}",
     "submit_error": "Não foi possível guardar. Tenta novamente.",
     "daily_chart_title": "Gaguez no dia",
     "weekly_chart_title": "Satisfação com a comunicação",
