@@ -159,11 +159,11 @@
     },
     "report_generation": {
       "question": "Como funciona a geração de relatórios por IA?",
-      "answer": "Escolhe Gerar um relatório e grava a tua sessão de terapia. A IA transcreve-a e redige um relatório estruturado, que revês e editas antes de o exportar como PDF. Para arquivar o relatório na ficha de um paciente, usa Atribuir relatório ao paciente na página do relatório."
+      "answer": "Abre o paciente e escolhe Gravar sessão, ou Carregar uma gravação se já tiveres uma. A IA transcreve-a e redige um relatório estruturado, que revês e editas antes de o exportar como PDF."
     },
     "report_types": {
       "question": "Que tipos de relatório estão disponíveis?",
-      "answer": "Existem dois tipos: Relatórios de Avaliação para avaliações iniciais e Relatórios de Sessão para documentar sessões de terapia individuais. Escolhe o tipo que corresponde ao propósito da tua sessão ao carregar a gravação de áudio."
+      "answer": "Existem dois tipos: Relatórios de Avaliação para avaliações iniciais e Relatórios de Sessão para documentar sessões de terapia individuais. Ao gravar uma sessão, recebes um Relatório de Sessão. Ao carregar uma gravação, escolhes o tipo."
     },
     "edit_report": {
       "question": "Posso editar um relatório depois de ser gerado?",
@@ -231,7 +231,7 @@
     },
     "transcription_process": {
       "question": "Como funciona o processo de transcrição?",
-      "answer": "Após carregar uma gravação de sessão, o reconhecimento de fala com IA transcreve automaticamente o teu áudio. O processo leva alguns minutos dependendo da duração da gravação. Podes acompanhar o estado (pendente, a processar, processado) na página do relatório. Quando termina, a UpSpeech usa a transcrição para gerar o teu relatório terapêutico."
+      "answer": "Depois de enviares ou carregares uma gravação de sessão, o reconhecimento de fala com IA transcreve automaticamente o teu áudio. O processo leva alguns minutos dependendo da duração da gravação. Podes acompanhar o estado (pendente, a processar, processado) na página do relatório. Quando termina, a UpSpeech usa a transcrição para gerar o teu relatório terapêutico."
     },
     "support": {
       "question": "Como contacto o suporte?",
@@ -515,16 +515,13 @@
     "generate_report": {
       "title": "Gera um relatório",
       "web": {
-        "1": "Começa um novo relatório na página de relatórios.",
-        "2": "Começa a gravar a sessão.",
-        "3": "Para a gravação quando a sessão terminar.",
-        "4": "Abre a lista de pacientes.",
-        "5": "Escolhe o paciente desta sessão.",
-        "6": "Abre a lista de tipos de relatório.",
-        "7": "Escolhe o tipo de relatório de que precisas.",
-        "8": "Confirma que o paciente consentiu esta gravação.",
-        "9": "Carrega a gravação para redigir o relatório.",
-        "10": "O rascunho do relatório abre aqui, pronto a rever."
+        "1": "Abre o paciente que vais atender.",
+        "2": "Começa a gravar quando a sessão começar.",
+        "3": "Escreve uma nota enquanto grava.",
+        "4": "Para quando a sessão terminar.",
+        "5": "Confirma que o paciente consentiu a gravação.",
+        "6": "Envia a gravação para o relatório.",
+        "7": "O rascunho do relatório abre aqui, pronto a rever."
       },
       "ios": {
         "1": "Abre Relatórios.",
@@ -665,9 +662,7 @@
           "1": {
             "1": "Os pacientes que precisam de ti hoje, os mais urgentes primeiro.",
             "2": "O que o paciente escolhido precisa, e o que fazer a seguir.",
-            "3": "Grava uma sessão e recebe um rascunho de relatório.",
-            "4": "Encontra qualquer paciente pelo nome.",
-            "5": "Pergunta como fazer qualquer coisa na UpSpeech."
+            "3": "Pergunta como fazer qualquer coisa na UpSpeech."
           }
         },
         "ios": {

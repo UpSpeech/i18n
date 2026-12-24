@@ -159,11 +159,11 @@
     },
     "report_generation": {
       "question": "How does AI report generation work?",
-      "answer": "Choose Generate a report and record your therapy session. The AI transcribes it and drafts a structured report, which you review and edit before exporting it as a PDF. To file the report under a patient, use Assign report to patient on the report page."
+      "answer": "Open the patient and choose Record session, or Upload a recording if you already have one. The AI transcribes it and drafts a structured report, which you review and edit before exporting it as a PDF."
     },
     "report_types": {
       "question": "What report types are available?",
-      "answer": "There are two types: Assessment reports for initial evaluations and Session reports for documenting individual therapy sessions. Choose the type that matches your session purpose when uploading the audio recording."
+      "answer": "There are two types: Assessment reports for initial evaluations and Session reports for documenting individual therapy sessions. Recording a session gives you a Session report. When you upload a recording, you choose the type."
     },
     "edit_report": {
       "question": "Can I edit a report after it's generated?",
@@ -231,7 +231,7 @@
     },
     "transcription_process": {
       "question": "How does the transcription process work?",
-      "answer": "After uploading a session recording, AI speech recognition automatically transcribes your audio. The process takes a few minutes depending on the recording length. You can track the status (pending, processing, processed) on the report page. When it finishes, UpSpeech uses the transcription to generate your therapy report."
+      "answer": "After you send or upload a session recording, AI speech recognition automatically transcribes your audio. The process takes a few minutes depending on the recording length. You can track the status (pending, processing, processed) on the report page. When it finishes, UpSpeech uses the transcription to generate your therapy report."
     },
     "support": {
       "question": "How do I contact support?",
@@ -515,16 +515,13 @@
     "generate_report": {
       "title": "Generate a report",
       "web": {
-        "1": "Start a new report from your reports page.",
-        "2": "Start recording the session.",
-        "3": "Stop the recording when the session ends.",
-        "4": "Open the patient list.",
-        "5": "Choose the patient this session belongs to.",
-        "6": "Open the list of report types.",
-        "7": "Choose the type of report you need.",
-        "8": "Confirm the patient agreed to this recording.",
-        "9": "Upload the recording to draft the report.",
-        "10": "Your draft report opens here, ready to review."
+        "1": "Open the patient you are seeing.",
+        "2": "Start recording when the session begins.",
+        "3": "Write a note while it records.",
+        "4": "Stop when the session ends.",
+        "5": "Confirm the patient agreed to the recording.",
+        "6": "Send the recording for the report.",
+        "7": "Your draft report opens here, ready to review."
       },
       "ios": {
         "1": "Open Reports.",
@@ -665,9 +662,7 @@
           "1": {
             "1": "Patients who need you today, most urgent first.",
             "2": "What the selected patient needs, and the next thing to do.",
-            "3": "Record a session and get a draft report.",
-            "4": "Find any patient by name.",
-            "5": "Ask how to do anything in UpSpeech."
+            "3": "Ask how to do anything in UpSpeech."
           }
         },
         "ios": {

@@ -159,11 +159,11 @@
     },
     "report_generation": {
       "question": "¿Cómo funciona la generación de informes por IA?",
-      "answer": "Elige Generar un informe y graba tu sesión de terapia. La IA la transcribe y redacta un informe estructurado, que revisas y editas antes de exportarlo como PDF. Para archivar el informe en la ficha de un paciente, usa Asignar informe al paciente en la página del informe."
+      "answer": "Abre el paciente y elige Grabar sesión, o Subir una grabación si ya tienes una. La IA la transcribe y redacta un informe estructurado, que revisas y editas antes de exportarlo como PDF."
     },
     "report_types": {
       "question": "¿Qué tipos de informe están disponibles?",
-      "answer": "Hay dos tipos: Informes de Evaluación para evaluaciones iniciales e Informes de Sesión para documentar sesiones de terapia individuales. Elige el tipo que corresponda al propósito de tu sesión al cargar la grabación de audio."
+      "answer": "Hay dos tipos: Informes de Evaluación para evaluaciones iniciales e Informes de Sesión para documentar sesiones de terapia individuales. Al grabar una sesión, recibes un Informe de Sesión. Al subir una grabación, eliges el tipo."
     },
     "edit_report": {
       "question": "¿Puedo editar un informe después de ser generado?",
@@ -231,7 +231,7 @@
     },
     "transcription_process": {
       "question": "¿Cómo funciona el proceso de transcripción?",
-      "answer": "Después de cargar una grabación de sesión, el reconocimiento de voz con IA transcribe automáticamente tu audio. El proceso toma unos minutos dependiendo de la duración de la grabación. Puedes hacer seguimiento del estado (pendiente, procesando, procesado) en la página del informe. Cuando termina, UpSpeech usa la transcripción para generar tu informe terapéutico."
+      "answer": "Después de enviar o subir una grabación de sesión, el reconocimiento de voz con IA transcribe automáticamente tu audio. El proceso toma unos minutos dependiendo de la duración de la grabación. Puedes hacer seguimiento del estado (pendiente, procesando, procesado) en la página del informe. Cuando termina, UpSpeech usa la transcripción para generar tu informe terapéutico."
     },
     "support": {
       "question": "¿Cómo contacto con soporte?",
@@ -515,16 +515,13 @@
     "generate_report": {
       "title": "Genera un informe",
       "web": {
-        "1": "Empieza un nuevo informe desde la página de informes.",
-        "2": "Empieza a grabar la sesión.",
-        "3": "Detén la grabación cuando termine la sesión.",
-        "4": "Abre la lista de pacientes.",
-        "5": "Elige el paciente de esta sesión.",
-        "6": "Abre la lista de tipos de informe.",
-        "7": "Elige el tipo de informe que necesitas.",
-        "8": "Confirma que el paciente aceptó esta grabación.",
-        "9": "Sube la grabación para redactar el informe.",
-        "10": "El borrador del informe se abre aquí, listo para revisar."
+        "1": "Abre el perfil del paciente que vas a atender.",
+        "2": "Empieza a grabar cuando empiece la sesión.",
+        "3": "Escribe una nota mientras se graba.",
+        "4": "Detén la grabación cuando termine la sesión.",
+        "5": "Confirma que el paciente aceptó la grabación.",
+        "6": "Envía la grabación para el informe.",
+        "7": "El borrador del informe se abre aquí, listo para revisar."
       },
       "ios": {
         "1": "Abre Informes.",
@@ -665,9 +662,7 @@
           "1": {
             "1": "Los pacientes que te necesitan hoy, los más urgentes primero.",
             "2": "Lo que necesita el paciente elegido, y qué hacer a continuación.",
-            "3": "Graba una sesión y recibe un borrador de informe.",
-            "4": "Encuentra a cualquier paciente por su nombre.",
-            "5": "Pregunta cómo hacer cualquier cosa en UpSpeech."
+            "3": "Pregunta cómo hacer cualquier cosa en UpSpeech."
           }
         },
         "ios": {
