@@ -10,13 +10,13 @@
     "no_file_available": "Gravação não disponível"
   },
   "delete_recording": "Eliminar gravação de áudio",
-  "delete_confirmation": "Tens a certeza de que desejas eliminar esta gravação de áudio ({{filename}})? Isto também eliminará todas as transcrições e relatórios associados. Esta ação não pode ser desfeita.",
+  "delete_confirmation": "Eliminar {{filename}} e as transcrições e relatórios associados? Esta ação não pode ser desfeita.",
   "retry": "Tentar novamente",
   "retry_confirmation": "Tentar processar novamente {{filename}}? A IA irá transcrever e regenerar o relatório.",
   "annotations": {
     "addAnnotation": "Adicionar anotação",
     "commentPlaceholder": "Adiciona o teu comentário...",
-    "confirmDelete": "Tens a certeza de que desejas eliminar esta anotação?",
+    "confirmDelete": "Eliminar esta anotação?",
     "deleteError": "Falha ao eliminar anotação",
     "helpText": "Seleciona texto no relatório para adicionar anotações",
     "noAnnotations": "Ainda sem anotações",
@@ -47,26 +47,26 @@
     "upload_and_analyze": "Carregar e redigir relatório",
     "clear_recording": "Apagar gravação",
     "clear_confirmation_title": "Apagar gravação?",
-    "clear_recording_confirmation_message": "Tens a certeza de que queres apagar esta gravação? Esta ação não pode ser desfeita.",
+    "clear_recording_confirmation_message": "Esta ação não pode ser desfeita.",
     "confirm_clear": "Sim, apagar",
     "uploading_audio": "A carregar áudio",
     "uploading_audio_message": "A carregar a gravação...",
     "tips_title": "Dicas para melhores resultados:",
     "tips": {
-      "quiet_environment": "Grava num ambiente silencioso com ruído de fundo mínimo",
+      "quiet_environment": "Grava num local silencioso",
       "speak_clearly": "Fala claramente e a um ritmo normal",
       "good_microphone": "Usa um microfone de boa qualidade quando possível"
     },
     "resume": "Retomar",
     "pause": "Pausar",
-    "unsaved_data_warning": "Tens dados de gravação não guardados. Tens a certeza de que queres sair?",
+    "unsaved_data_warning": "Sair sem guardar a gravação?",
     "recording_in_progress_warning": "A gravação está em curso. Não mudes de página nem atualizes.",
-    "unsaved_recording_warning": "Tens uma gravação não guardada. Certifica-te de que a carregas antes de saíres desta página.",
+    "unsaved_recording_warning": "Carrega a gravação antes de saíres desta página.",
     "errors": {
       "processing_failed": "O processamento falhou. Tenta novamente.",
       "ai_processing_failed": "O processamento de IA falhou",
       "processing_timeout": "Tempo limite de processamento. Verifica a tua página de relatórios mais tarde",
-      "duplicate_file": "Este ficheiro de áudio já foi enviado. Verifica as gravações existentes ou seleciona um ficheiro diferente.",
+      "duplicate_file": "Este ficheiro já foi carregado. Escolhe outro.",
       "file_processing": "Este ficheiro de áudio está a ser processado. Aguarda que termine ou verifica a tua página de relatórios."
     },
     "duplicate_file_redirecting": "Este ficheiro já foi processado. A redirecionar para o relatório existente...",
@@ -80,6 +80,6 @@
     "entity_audio_file": "Ficheiro de áudio",
     "select_patient_placeholder": "Seleciona um paciente...",
     "no_patients_title": "Adiciona primeiro um paciente",
-    "no_patients_description": "Uma gravação fica guardada no registo de um paciente, e ainda não tens pacientes atribuídos."
+    "no_patients_description": "Ainda não tens pacientes atribuídos."
   }
 }

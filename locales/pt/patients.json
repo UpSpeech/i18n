@@ -41,7 +41,7 @@
     "consistency": "Consistência",
     "activity_window": "(últimos 7 dias)",
     "consistency_window": "(últimos 30 dias)",
-    "activity_help": "Em quantos dias o paciente praticou nos últimos 7 dias. Mede a atividade recente.",
+    "activity_help": "Em quantos dos últimos 7 dias o paciente praticou.",
     "consistency_help": "Quão regularmente o paciente praticou nos últimos 30 dias. O tempo desde a última sessão baixa a pontuação.",
     "activity_days": "{{days}}/7 dias",
     "learning_path": "Percurso",
@@ -115,7 +115,7 @@
     "password_strength": "A palavra-passe deve conter pelo menos uma letra e um número",
     "passwords_must_match": "As palavras-passe devem coincidir",
     "submit": "Criar conta",
-    "success": "Conta de paciente criada!",
+    "success": "Conta de paciente criada",
     "failed": "Falha ao criar paciente. Tenta novamente."
   },
   "invite_modal": {
@@ -129,7 +129,7 @@
     "revoke": "Revogar",
     "close": "Fechar"
   },
-  "delete_confirmation": "Tens a certeza de que desejas eliminar {{name}}? Esta ação não pode ser desfeita.",
+  "delete_confirmation": "Eliminar {{name}}? Esta ação não pode ser desfeita.",
   "invitation_sent": "Convite",
   "activity": "Atividade",
   "consistency": "Consistência",
@@ -138,7 +138,7 @@
   "entity_invite_link": "Link de convite",
   "entity_patient": "Paciente",
   "errors": {
-    "revoke_failed": "Falha ao revogar convite. Por favor, tenta novamente."
+    "revoke_failed": "Falha ao revogar o convite. Tenta novamente."
   },
   "quick_review": {
     "button_label": "Rever treino pendente ({{count}})",
@@ -199,7 +199,7 @@
     },
     "finish_error": "Não foi possível enviar o feedback. Tenta novamente.",
     "save_error": "Não foi possível guardar o feedback. Tenta novamente.",
-    "save_success": "Guardado, mas ainda não enviado. O paciente recebe quando concluir e notificar.",
+    "save_success": "Guardado, ainda não enviado. O paciente recebe-o quando concluíres e notificares.",
     "success_toast": "Feedback enviado e paciente notificado.",
     "success_toast_no_notify": "Feedback guardado. A notificação está desativada de momento.",
     "save_and_continue": "Guardar e continuar",
@@ -273,7 +273,7 @@
     "empty_description_named": "{{therapist, o_start}} deixa notas depois de ver um treino.",
     "empty_action": "Ir para a tua jornada",
     "error_title": "Não foi possível carregar o feedback",
-    "load_error": "Algo correu mal. Tenta atualizar a página.",
+    "load_error": "Tenta atualizar a página.",
     "view_step": "Ver passo",
     "message_from": "Mensagem {{name, de}}",
     "first_recording": "A tua primeira gravação",
@@ -320,10 +320,10 @@
     "monologue": "Monólogo",
     "no_recording": "Nenhuma gravação disponível",
     "empty_title": "Ainda não há avaliações",
-    "empty_description": "As avaliações de fala aparecerão aqui assim que este paciente concluir uma.",
+    "empty_description": "Aparecem quando este paciente concluir uma.",
     "title": "Avaliações da fala",
     "empty": "Nenhuma avaliação encontrada",
-    "empty_hint": "As avaliações da fala aparecerão aqui quando este paciente gravar uma.",
+    "empty_hint": "Aparecem quando este paciente gravar uma.",
     "view": "Ver avaliações"
   },
   "add_wizard": {
@@ -401,11 +401,11 @@
       "progress": "Criança {{current}} de {{total}}"
     },
     "empty": {
-      "body_rule": "Vai ser pedido ao paciente que a preencha no próximo início de sessão.",
+      "body_rule": "O paciente preenche-a no próximo início de sessão.",
       "remind": "Enviar um lembrete",
       "remind_named": "Lembrar {{name}}",
       "title": "A entrevista ainda não foi feita",
-      "body": "Quando for, as respostas chegam aqui como um resumo pré-consulta. Vai vê-lo antes de entrar na sala."
+      "body": "Quando for, as respostas chegam aqui como um resumo pré-consulta."
     },
     "badge": {
       "self_completed": "Preenchido pelo próprio",
@@ -437,8 +437,8 @@
       "done_body": "Obrigado. O teu terapeuta lê isto antes da próxima sessão.",
       "done_body_named": "Obrigado. {{therapist, o_start}} lê isto antes da próxima sessão.",
       "filing": "A guardar as tuas respostas",
-      "file_failed": "As tuas respostas não chegaram até nós. Fala com o teu terapeuta e não feches este separador: o que disseste continua aqui.",
-      "file_failed_named": "As tuas respostas não chegaram até nós. Fala com {{therapist, o}} e não feches este separador: o que disseste continua aqui.",
+      "file_failed": "As tuas respostas não chegaram até nós e continuam neste separador. Não o feches e fala com o teu terapeuta.",
+      "file_failed_named": "As tuas respostas não chegaram até nós e continuam neste separador. Não o feches e fala com {{therapist, o}}.",
       "resume_failed": "Não conseguimos retomar a tua entrevista. Tenta novamente daqui a pouco.",
       "resume_retry": "Tentar novamente",
       "send_failed": "Isso não foi enviado. Tenta novamente daqui a pouco.",
@@ -472,7 +472,7 @@
         "anything_else": "Mais alguma coisa"
       },
       "shapes_plan": "Ajuda a desenhar o plano",
-      "intake_interview_done_body": "Obrigado! {{therapist, o_start}} vai ler isto antes da próxima sessão.",
+      "intake_interview_done_body": "Obrigado. {{therapist, o_start}} lê isto antes da próxima sessão.",
       "file_failed_title": "Ainda não ficou guardado",
       "intake_interview_file_failed": "Não conseguimos guardar as tuas respostas.",
       "invited_by_therapist_named": "Definido {{therapist, por}}"
@@ -492,7 +492,7 @@
     "linked": "Associado",
     "unlink": "Desassociar",
     "unlink_title": "Desassociar {{caregiver}} {{child, de}}?",
-    "unlink_body": "{{caregiver}} deixa de ver a prática {{child, de}} e já não a pode orientar. Nada é apagado e podes enviar um novo pedido mais tarde.",
+    "unlink_body": "{{caregiver}} deixa de ver a prática {{child, de}} e já não a pode orientar. Nada é apagado.",
     "unlink_confirm": "Desassociar",
     "unlink_error": "Não foi possível desassociar. Tenta novamente."
   },
@@ -619,9 +619,9 @@
     "refused": "A demonstração não está ativa na tua clínica."
   },
   "list": {
-    "empty": "Vamos começar?",
-    "empty_he": "Pronto para começar?",
-    "empty_she": "Pronta para começar?",
+    "empty": "Ainda sem pacientes",
+    "empty_he": "Ainda sem pacientes",
+    "empty_she": "Ainda sem pacientes",
     "empty_description": "Adiciona o teu primeiro paciente para começar.",
     "empty_what": "Cada paciente que adicionares terá uma página com as gravações, o progresso e as tuas notas.",
     "no_results": "Nenhum paciente encontrado",

@@ -7,7 +7,7 @@
   "all": "Todas",
   "empty_unread": "Sin notificaciones no leídas",
   "empty_filtered": "Sin notificaciones de {{type}}",
-  "all_caught_up": "¡Estás al día!",
+  "all_caught_up": "Estás al día",
   "empty_what": "Aquí aparecerán los comentarios, mensajes y recordatorios de tu terapeuta.",
   "actions": {
     "practice_now": "Practicar ahora",
@@ -21,7 +21,7 @@
     "missing_feedback": "{{patient_name}} tiene {{count}} grabaciones por revisar, la más antigua desde hace {{days}} días",
     "missing_feedback_one": "{{patient_name}} tiene una grabación por revisar desde hace {{days}} días",
     "missing_feedback_other": "{{patient_name}} tiene {{count}} grabaciones por revisar, la más antigua desde hace {{days}} días",
-    "practice_reminder": "Hora de practicar. Tu próximo paso te está esperando.",
+    "practice_reminder": "Tu próximo paso te está esperando.",
     "practice_reminder_days_one": "Ha pasado un día desde tu última práctica.",
     "practice_reminder_days_other": "Han pasado {{count}} días desde tu última práctica.",
     "therapist_feedback": "{{therapist_name}} dejó comentarios en tu envío de {{exercise_name}}",
@@ -149,7 +149,7 @@
   "empty_what_caregiver": "Los mensajes del terapeuta y los recordatorios sobre la práctica de tu hijo o hija aparecen aquí.",
   "inbox": {
     "title": "Notificaciones",
-    "empty": "¡Todo al día!",
+    "empty": "Todo al día",
     "empty_description": "Actualizaciones de tu terapeuta y hitos de progreso aparecerán aquí.",
     "empty_description_named": "Actualizaciones de {{therapist}} y hitos de progreso aparecerán aquí.",
     "mark_all_read": "Marcar todas como leídas",

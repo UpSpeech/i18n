@@ -2,7 +2,7 @@
   "title": "Pilot control room",
   "subtitle": "Operational dashboard for monitoring pilot engagement",
   "select_tenant": "Select a tenant to view pilot data",
-  "no_pilot_patients": "No patients are marked as 'in pilot' for this tenant. Use the enrolment section below to add participants.",
+  "no_pilot_patients": "No patients are enrolled in the pilot for this tenant.",
   "key_metrics": {
     "active_pct": "Active patients",
     "active_pct_helper": "With 2+ sessions this week",
@@ -16,7 +16,7 @@
   },
   "immediate_risks": {
     "title": "Immediate risks",
-    "subtitle": "Patients inactive for 3+ days who need attention",
+    "subtitle": "Patients inactive for 3+ days",
     "patient": "Patient",
     "therapist": "Therapist",
     "days_inactive": "Days inactive",
@@ -24,7 +24,7 @@
     "action": "Action",
     "notify": "Notify therapist",
     "never_active": "Never active",
-    "empty": "No patients at risk. All pilot participants are active.",
+    "empty": "No patients at risk.",
     "info": "Patients who have not had any platform activity (recordings, exercises, or completed scenarios) in 3 or more days, or who have never been active. Days inactive shows how long since their last activity. Use Notify therapist to alert the assigned therapist about disengaged patients."
   },
   "missing_feedback": {
@@ -36,7 +36,7 @@
     "action": "Action",
     "remind": "Remind therapist",
     "hours_ago": "{{count}}h ago",
-    "empty": "All submissions have been reviewed, no pending feedback.",
+    "empty": "No pending feedback.",
     "info": "Exercise recordings submitted by patients that have been waiting for therapist review for more than 48 hours. Only exercise-related recordings (mini-games, learning path exercises) are tracked here. Waiting time shows hours since submission."
   },
   "weekly_activity": {
@@ -125,7 +125,7 @@
     "request_new_tooltip": "Assign new speech recordings to all pilot patients. Patients who already have a pending assessment are skipped.",
     "requested": "Created {{count}} new assessment(s)",
     "confirm_title": "Request new speech recordings?",
-    "confirm_message": "This will assign a new speech assessment to every pilot patient who doesn't already have one pending. Patients will need to record two new speech samples (reading + monologue) before they can continue using the platform.",
+    "confirm_message": "Every pilot patient with no assessment pending gets a new one. They need to record two speech samples (reading + monologue) before they can continue using the platform.",
     "confirm_button": "Request recordings",
     "round_number": "Round {{count}}",
     "round_label": {
@@ -146,7 +146,7 @@
     "date_cleared": "Pilot start date cleared",
     "clear_tooltip": "Clear pilot start date",
     "banner_title": "Set the pilot start date to unlock analytics",
-    "banner_subtitle": "Adherence, retention and dropoff charts populate once the pilot has a start date."
+    "banner_subtitle": "Adherence, retention and dropoff charts appear once the pilot has a start date."
   },
   "errors": {
     "load_failed": "Failed to load pilot data. Check your connection and try again.",
@@ -428,7 +428,7 @@
       "inactive_7d_one": "{{count}} patient inactive for 7+ days",
       "inactive_3d": "{{count}} patients inactive for 3+ days",
       "inactive_3d_one": "{{count}} patient inactive for 3+ days",
-      "no_alerts": "No alerts. The pilot is on track."
+      "no_alerts": "No alerts."
     },
     "snapshots": {
       "compare_label": "Compare with",

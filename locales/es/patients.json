@@ -41,7 +41,7 @@
     "consistency": "Consistencia",
     "activity_window": "(últimos 7 días)",
     "consistency_window": "(últimos 30 días)",
-    "activity_help": "Cuántos días practicó el paciente en los últimos 7 días. Mide la actividad reciente.",
+    "activity_help": "En cuántos de los últimos 7 días practicó el paciente.",
     "consistency_help": "Con qué regularidad practicó el paciente durante los últimos 30 días. El tiempo desde su última sesión baja la puntuación.",
     "activity_days": "{{days}}/7 días",
     "learning_path": "Ruta",
@@ -115,7 +115,7 @@
     "password_strength": "La contraseña debe contener al menos una letra y un número",
     "passwords_must_match": "Las contraseñas deben coincidir",
     "submit": "Crear cuenta",
-    "success": "¡Cuenta de paciente creada!",
+    "success": "Cuenta de paciente creada",
     "failed": "Error al crear el paciente. Inténtalo de nuevo."
   },
   "invite_modal": {
@@ -129,7 +129,7 @@
     "revoke": "Revocar",
     "close": "Cerrar"
   },
-  "delete_confirmation": "¿Seguro que quieres eliminar a {{name}}? Esta acción no se puede deshacer.",
+  "delete_confirmation": "¿Eliminar a {{name}}? Esta acción no se puede deshacer.",
   "invitation_sent": "Invitación",
   "activity": "Actividad",
   "consistency": "Consistencia",
@@ -138,7 +138,7 @@
   "entity_invite_link": "Enlace de invitación",
   "entity_patient": "Paciente",
   "errors": {
-    "revoke_failed": "Error al revocar la invitación. Por favor, inténtalo de nuevo."
+    "revoke_failed": "Error al revocar la invitación. Inténtalo de nuevo."
   },
   "quick_review": {
     "button_label": "Revisar práctica pendiente ({{count}})",
@@ -199,7 +199,7 @@
     },
     "finish_error": "No se pudo enviar el comentario. Inténtalo de nuevo.",
     "save_error": "No se pudo guardar el comentario. Inténtalo de nuevo.",
-    "save_success": "Guardado, pero todavía sin enviar. El paciente lo recibe cuando termines y notifiques.",
+    "save_success": "Guardado, todavía sin enviar. El paciente lo recibe cuando termines y notifiques.",
     "success_toast": "Comentario enviado y paciente notificado.",
     "success_toast_no_notify": "Comentario guardado. La notificación está desactivada por el momento.",
     "save_and_continue": "Guardar y continuar",
@@ -272,7 +272,7 @@
     "empty_description_named": "{{therapist}} deja notas después de ver una práctica.",
     "empty_action": "Ir a tu recorrido",
     "error_title": "No se pudo cargar el feedback",
-    "load_error": "Algo salió mal. Intenta recargar la página.",
+    "load_error": "Intenta recargar la página.",
     "view_step": "Ver paso",
     "message_from": "Mensaje de {{name}}",
     "first_recording": "Tu primera grabación",
@@ -319,10 +319,10 @@
     "monologue": "Monólogo",
     "no_recording": "No hay grabación disponible",
     "empty_title": "Aún no hay evaluaciones",
-    "empty_description": "Las evaluaciones de habla aparecerán aquí cuando este paciente complete una.",
+    "empty_description": "Aparecen cuando este paciente complete una.",
     "title": "Evaluaciones del habla",
     "empty": "No se encontraron evaluaciones",
-    "empty_hint": "Las evaluaciones del habla aparecerán aquí cuando este paciente registre una.",
+    "empty_hint": "Aparecen cuando este paciente registre una.",
     "view": "Ver evaluaciones"
   },
   "add_wizard": {
@@ -399,11 +399,11 @@
       "progress": "Menor {{current}} de {{total}}"
     },
     "empty": {
-      "body_rule": "Se le pedirá al paciente que la complete la próxima vez que inicie sesión.",
+      "body_rule": "El paciente la completa la próxima vez que inicie sesión.",
       "remind": "Enviar un recordatorio",
       "remind_named": "Recordar a {{name}}",
       "title": "La entrevista aún no se ha completado",
-      "body": "Cuando se complete, las respuestas llegan aquí como un resumen previo a la consulta. Lo verás antes de entrar en la sala."
+      "body": "Cuando se complete, las respuestas llegan aquí como un resumen previo a la consulta."
     },
     "badge": {
       "self_completed": "Completado por el paciente",
@@ -435,8 +435,8 @@
       "done_body": "Gracias. Tu terapeuta lee esto antes de la próxima sesión.",
       "done_body_named": "Gracias. {{therapist}} lee esto antes de la próxima sesión.",
       "filing": "Guardando tus respuestas",
-      "file_failed": "Tus respuestas no llegaron. Habla con tu terapeuta y no cierres esta pestaña: lo que dijiste sigue aquí.",
-      "file_failed_named": "Tus respuestas no llegaron. Habla con {{therapist}} y no cierres esta pestaña: lo que dijiste sigue aquí.",
+      "file_failed": "Tus respuestas no llegaron y siguen en esta pestaña. No la cierres y habla con tu terapeuta.",
+      "file_failed_named": "Tus respuestas no llegaron y siguen en esta pestaña. No la cierres y habla con {{therapist}}.",
       "resume_failed": "No pudimos retomar tu entrevista. Inténtalo de nuevo en un momento.",
       "resume_retry": "Intentar de nuevo",
       "send_failed": "Eso no se envió. Inténtalo de nuevo en un momento.",
@@ -489,7 +489,7 @@
     "linked": "Vinculado",
     "unlink": "Desvincular",
     "unlink_title": "¿Desvincular a {{caregiver}} de {{child}}?",
-    "unlink_body": "{{caregiver}} dejará de ver la práctica de {{child}} y ya no podrá dirigirla. No se borra nada y puedes enviar una nueva solicitud más tarde.",
+    "unlink_body": "{{caregiver}} dejará de ver la práctica de {{child}} y ya no podrá dirigirla. No se borra nada.",
     "unlink_confirm": "Desvincular",
     "unlink_error": "No pudimos desvincular. Inténtalo de nuevo."
   },
@@ -613,9 +613,9 @@
     "refused": "La demostración no está activada en tu clínica."
   },
   "list": {
-    "empty": "¿Empezamos?",
-    "empty_he": "¿Listo para empezar?",
-    "empty_she": "¿Lista para empezar?",
+    "empty": "Aún sin pacientes",
+    "empty_he": "Aún sin pacientes",
+    "empty_she": "Aún sin pacientes",
     "empty_description": "Añade tu primer paciente para empezar.",
     "empty_what": "Cada paciente que añadas tendrá una página con sus grabaciones, su progreso y tus notas.",
     "no_results": "No se encontraron pacientes",

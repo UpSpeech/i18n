@@ -7,7 +7,7 @@
   "all": "All",
   "empty_unread": "No unread notifications",
   "empty_filtered": "No {{type}} notifications",
-  "all_caught_up": "You're all caught up!",
+  "all_caught_up": "You're all caught up",
   "empty_what": "Feedback, messages and reminders from your therapist appear here.",
   "actions": {
     "practice_now": "Practise now",
@@ -21,7 +21,7 @@
     "missing_feedback": "{{patient_name}} has {{count}} recordings waiting for your review, the oldest for {{days}} days",
     "missing_feedback_one": "{{patient_name}} has a recording waiting for your review for {{days}} days",
     "missing_feedback_other": "{{patient_name}} has {{count}} recordings waiting for your review, the oldest for {{days}} days",
-    "practice_reminder": "Time to practise. Your next step is waiting.",
+    "practice_reminder": "Your next step is waiting.",
     "practice_reminder_days_one": "It has been a day since you last practised.",
     "practice_reminder_days_other": "It has been {{count}} days since you last practised.",
     "therapist_feedback": "{{therapist_name}} left feedback on your {{exercise_name}} submission",
@@ -149,7 +149,7 @@
   "empty_what_caregiver": "Messages from your child's therapist and reminders about their practice appear here.",
   "inbox": {
     "title": "Notifications",
-    "empty": "All caught up!",
+    "empty": "All caught up",
     "empty_description": "Updates from your therapist and progress milestones will appear here.",
     "empty_description_named": "Updates from {{therapist}} and progress milestones will appear here.",
     "mark_all_read": "Mark all read",

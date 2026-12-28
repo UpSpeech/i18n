@@ -15,7 +15,7 @@
   "copy_link": "Copiar link",
   "revoke": "Revogar",
   "revoke_title": "Revogar convite",
-  "revoke_confirmation": "Tens a certeza de que desejas revogar o convite para {{email}}? Esta ação não pode ser desfeita.",
+  "revoke_confirmation": "Revogar o convite para {{email}}? Esta ação não pode ser desfeita.",
   "status": "Estado",
   "status_valid": "Válido",
   "status_used": "Utilizado",
@@ -50,7 +50,7 @@
   "invite_expires": "Expira {{date}}",
   "share": "Partilhar",
   "revoke_failed": "Falha ao revogar convite.",
-  "share_message": "Tens um convite para a UpSpeech! Regista-te aqui: {{link}}",
+  "share_message": "Tens um convite para a UpSpeech. Regista-te aqui: {{link}}",
   "for_child": "Para {{name}}",
   "revoke_confirm_title": "Revogar este convite?",
   "revoke_confirm_body": "O link enviado para {{email}} deixa de funcionar."

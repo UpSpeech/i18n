@@ -11,13 +11,13 @@
     "all_time": "Todo o período"
   },
   "error": {
-    "message": "Não conseguimos carregar o progresso do paciente. Por favor, tenta novamente."
+    "message": "Não conseguimos carregar o progresso do paciente. Tenta novamente."
   },
   "learning_path": {
     "title": "Progresso do percurso de aprendizagem",
     "view_details": "Ver detalhes",
     "no_path_title": "Ainda não há percurso de aprendizagem",
-    "no_path_description": "Este paciente ainda não tem percurso. Começa um de raiz, com um modelo ou com uma sugestão.",
+    "no_path_description": "Começa um de raiz, com um modelo ou com uma sugestão.",
     "no_path_body": "Escolhe os passos que vai praticar entre sessões.",
     "no_path_action_named": "Dá um percurso de aprendizagem {{name, a}}",
     "no_path_action_unnamed": "Dá um percurso de aprendizagem a este paciente",

@@ -2,7 +2,7 @@
   "title": "Sala de control piloto",
   "subtitle": "Panel operativo para monitorizar la participación del piloto",
   "select_tenant": "Selecciona una clínica para ver los datos del piloto",
-  "no_pilot_patients": "Ningún paciente está marcado como 'en piloto' para esta clínica. Usa la sección de inscripción para añadir participantes.",
+  "no_pilot_patients": "Ningún paciente está inscrito en el piloto en esta clínica.",
   "group_filter": {
     "label": "Grupo",
     "all": "Todos los grupos",
@@ -28,7 +28,7 @@
   },
   "immediate_risks": {
     "title": "Riesgos inmediatos",
-    "subtitle": "Pacientes inactivos durante 3+ días que requieren atención",
+    "subtitle": "Pacientes inactivos durante 3+ días",
     "patient": "Paciente",
     "therapist": "Terapeuta",
     "days_inactive": "Días de inactividad",
@@ -36,7 +36,7 @@
     "action": "Acción",
     "notify": "Notificar terapeuta",
     "never_active": "Nunca activo",
-    "empty": "Ningún paciente en riesgo. Todos los participantes del piloto están activos.",
+    "empty": "Ningún paciente en riesgo.",
     "info": "Pacientes sin actividad en la plataforma (grabaciones, ejercicios o escenarios completados) durante 3 o más días, o que nunca han estado activos. Días de inactividad muestra cuánto tiempo ha pasado desde su última actividad. Usa Notificar terapeuta para alertar al terapeuta asignado sobre pacientes desvinculados."
   },
   "missing_feedback": {
@@ -48,7 +48,7 @@
     "action": "Acción",
     "remind": "Recordar terapeuta",
     "hours_ago": "hace {{count}}h",
-    "empty": "Todos los envíos han sido revisados, sin feedback pendiente.",
+    "empty": "Sin feedback pendiente.",
     "info": "Grabaciones de ejercicios enviadas por pacientes que llevan más de 48 horas esperando la revisión del terapeuta. Solo se monitorizan grabaciones relacionadas con ejercicios (mini-juegos, ejercicios del recorrido de aprendizaje). El tiempo de espera muestra las horas desde el envío."
   },
   "weekly_activity": {
@@ -137,7 +137,7 @@
     "request_new_tooltip": "Asignar nuevas grabaciones de habla a todos los pacientes del piloto. Los pacientes que ya tienen una evaluación pendiente se omiten.",
     "requested": "Creada(s) {{count}} nueva(s) evaluación(es)",
     "confirm_title": "¿Solicitar nuevas grabaciones de habla?",
-    "confirm_message": "Esto asignará una nueva evaluación de habla a cada paciente del piloto que aún no tenga una pendiente. Los pacientes deberán grabar dos nuevas muestras de habla (lectura + monólogo) antes de poder continuar usando la plataforma.",
+    "confirm_message": "Cada paciente del piloto sin evaluación pendiente recibe una nueva. Tiene que grabar dos muestras de habla (lectura + monólogo) antes de seguir usando la plataforma.",
     "confirm_button": "Solicitar grabaciones",
     "round_number": "Ronda {{count}}",
     "round_label": {
@@ -158,7 +158,7 @@
     "date_cleared": "Fecha de inicio del piloto eliminada",
     "clear_tooltip": "Eliminar fecha de inicio del piloto",
     "banner_title": "Establece la fecha de inicio del piloto para desbloquear las analíticas",
-    "banner_subtitle": "Los gráficos de adherencia, retención y abandono se rellenan una vez que el piloto tenga fecha de inicio."
+    "banner_subtitle": "Los gráficos de adherencia, retención y abandono aparecen cuando el piloto tenga fecha de inicio."
   },
   "errors": {
     "load_failed": "No se pudieron cargar los datos del piloto. Comprueba la conexión e inténtalo de nuevo.",
@@ -428,7 +428,7 @@
       "inactive_7d_one": "{{count}} paciente inactivo por 7+ días",
       "inactive_3d": "{{count}} pacientes inactivos por 3+ días",
       "inactive_3d_one": "{{count}} paciente inactivo por 3+ días",
-      "no_alerts": "Sin alertas. El piloto va por buen camino."
+      "no_alerts": "Sin alertas."
     },
     "snapshots": {
       "compare_label": "Comparar con",

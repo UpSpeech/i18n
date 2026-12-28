@@ -4,7 +4,7 @@
   "permissions": {
     "control_room_access": {
       "title": "Acceso a revisión de grabaciones",
-      "description": "Acceder al panel de Revisión de Grabaciones para revisar grabaciones de pacientes en toda la organización."
+      "description": "Revisar grabaciones de pacientes de toda la organización."
     }
   },
   "granted_users": {
@@ -28,6 +28,6 @@
     "granted": "Acceso otorgado.",
     "revoked": "Acceso revocado."
   },
-  "confirm_revoke": "¿Seguro que quieres revocar el acceso de {{name}}? Ya no podrá utilizar esta funcionalidad.",
-  "inherent_access_note": "Los administradores y propietarios siempre tienen este acceso. Usa esta sección para otorgarlo a terapeutas específicos."
+  "confirm_revoke": "¿Revocar el acceso de {{name}}? Ya no podrá usar esta funcionalidad.",
+  "inherent_access_note": "Los administradores y propietarios siempre tienen este acceso."
 }

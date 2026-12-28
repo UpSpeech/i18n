@@ -7,7 +7,7 @@
   "all": "Todas",
   "empty_unread": "Sem notificações por ler",
   "empty_filtered": "Sem notificações de {{type}}",
-  "all_caught_up": "Está tudo em dia!",
+  "all_caught_up": "Está tudo em dia",
   "empty_what": "Aqui aparecem os comentários, mensagens e lembretes que recebes.",
   "actions": {
     "practice_now": "Praticar agora",
@@ -17,13 +17,13 @@
     "collapsed_zero": "mais {{count}} como este"
   },
   "types": {
-    "inactive_patient": "{{patient_name}} está inativo(a) há {{days_inactive}} dias",
+    "inactive_patient": "{{patient_name}} sem atividade há {{days_inactive}} dias",
     "path_ran_out": "{{patient_name}} concluiu {{step_title}}. O plano não tem mais nada a seguir.",
     "missing_feedback": "{{patient_name}} tem {{count}} gravações por rever, a mais antiga há {{days}} dias",
     "missing_feedback_one": "{{patient_name}} tem uma gravação por rever há {{days}} dias",
     "missing_feedback_other": "{{patient_name}} tem {{count}} gravações por rever, a mais antiga há {{days}} dias",
     "missing_feedback_zero": "{{patient_name}} tem {{count}} gravações por rever, a mais antiga há {{days}} dias",
-    "practice_reminder": "Hora de praticar. O teu próximo passo está à espera.",
+    "practice_reminder": "O teu próximo passo está à espera.",
     "practice_reminder_days_one": "Passou um dia desde a tua última prática.",
     "practice_reminder_days_other": "Passaram {{count}} dias desde a tua última prática.",
     "practice_reminder_days_zero": "Passaram {{count}} dias desde a tua última prática.",
@@ -152,7 +152,7 @@
   "empty_what_caregiver": "As mensagens do terapeuta e os lembretes sobre a prática da tua criança aparecem aqui.",
   "inbox": {
     "title": "Notificações",
-    "empty": "Tudo em dia!",
+    "empty": "Tudo em dia",
     "empty_description": "Atualizações do teu terapeuta e marcos de progresso aparecerão aqui.",
     "empty_description_named": "Atualizações {{therapist, de}} e marcos de progresso aparecerão aqui.",
     "mark_all_read": "Marcar todas como lidas",

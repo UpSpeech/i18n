@@ -7,7 +7,7 @@
   "search_placeholder": "Search for help...",
   "video_library": "Video library",
   "faq_title": "Frequently asked questions",
-  "no_results": "No results found. Try a different search term.",
+  "no_results": "No results. Try a different term.",
   "show_more_videos": "Show more videos",
   "show_less": "Show less",
   "more": "more",
@@ -131,7 +131,7 @@
     },
     "exercise_types": {
       "question": "What types of exercises are available?",
-      "answer": "There are two main types. Mini games are daily practice exercises assigned by your therapist that you complete at home, with streak tracking. AI scenarios let you practise real-life conversations (job interviews, phone calls, etc.) with an AI partner."
+      "answer": "There are two main types. Mini games are daily practice exercises assigned by your therapist, which you complete at home and which count towards your streak. AI scenarios let you practise real-life conversations (job interviews, phone calls, etc.) with an AI partner."
     },
     "complete_daily_exercise": {
       "question": "How do I complete a daily exercise?",
@@ -151,7 +151,7 @@
     },
     "what_are_scenarios": {
       "question": "What are AI practice scenarios?",
-      "answer": "AI scenarios let you practise real-life conversations in a safe environment. You can practise situations like job interviews, phone calls, ordering food, medical appointments, public speaking, and more. The AI responds naturally, and you use your fluency techniques as you go."
+      "answer": "AI scenarios let you practise real-life conversations, like job interviews, phone calls, ordering food, medical appointments or public speaking. The AI responds naturally, and you use your fluency techniques as you go."
     },
     "how_scenarios_work": {
       "question": "How do AI scenarios work?",
@@ -175,7 +175,7 @@
     },
     "disfluency_annotations": {
       "question": "What are disfluency annotations?",
-      "answer": "Disfluency annotations mark specific moments in a recording where speech disruptions occur. You can annotate repetitions, prolongations, blocks, escape behaviours, avoidance behaviours, and starter/postponement patterns. Each annotation is timestamped to the exact moment in the recording, so patterns show up over time."
+      "answer": "Disfluency annotations mark moments of speech disruption: repetitions, prolongations, blocks, escape behaviours, avoidance, and starters/postponements. Each annotation records the exact moment in the recording."
     },
     "technique_annotations": {
       "question": "What are technique annotations?",
@@ -191,7 +191,7 @@
     },
     "accept_invite": {
       "question": "How do I join my therapist's organisation?",
-      "answer": "Your therapist will send you an email invitation with a link. Click the link to create your account and you'll be automatically linked to your therapist. Invite links expire after 7 days, so sign up before then."
+      "answer": "Your therapist sends you an email invitation with a link. Click the link to create your account, which is linked to your therapist. Invite links expire after 7 days."
     },
     "therapist_add_patient": {
       "question": "How do I add patients as a therapist?",
@@ -199,11 +199,11 @@
     },
     "therapist_visibility": {
       "question": "What can my therapist see about my progress?",
-      "answer": "Your therapist can see your completed exercises, exercise streaks, practice recordings, disfluency and technique annotations, learning path progress, and overall activity statistics. They cannot see your account password."
+      "answer": "Your therapist sees your completed exercises, streaks, practice recordings, annotations, learning path progress, and activity statistics. They do not see your password."
     },
     "view_progress": {
       "question": "Where can I track my progress?",
-      "answer": "Your Dashboard shows an overview of your activity, streaks, and recent exercises. The Assignments page tracks your exercise completions and deadlines. My Journey shows your learning path progress across milestones. Therapists can see detailed patient progress from the Patients page."
+      "answer": "On the Dashboard, see your activity, streaks, and recent exercises. On Assignments, check your completed exercises and deadlines. On My Journey, see your progress by milestone. Therapists check the details on Patients."
     },
     "view_recordings_reports": {
       "question": "Where can I see my recordings and reports?",
@@ -235,7 +235,7 @@
     },
     "support": {
       "question": "How do I contact support?",
-      "answer": "Email us at support@upspeech.com or use the Email support button below. We typically respond within 24 hours."
+      "answer": "Email support@upspeech.app. We typically respond within 24 hours."
     },
     "expert_reviews": {
       "question": "What is the Recording Reviews feature?",
@@ -362,7 +362,7 @@
         "3": "Check the language and how you'll record, then carry on.",
         "4": "Choose guided mode and begin.",
         "5": "Read the briefing, then start the conversation.",
-        "6": "The other person speaks first, so listen to them.",
+        "6": "Listen to the other person first.",
         "7": "Click to start your answer.",
         "8": "Say your answer, then click again to send it.",
         "9": "Open Chat to read the conversation.",
@@ -679,12 +679,12 @@
   "sections": {
     "title": "Help centre",
     "getting_started": "Getting started",
-    "getting_started_body": "Welcome to UpSpeech! Your therapist will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_he": "Welcome to UpSpeech! Your therapist will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_she": "Welcome to UpSpeech! Your therapist will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_named": "Welcome to UpSpeech! {{therapist}} will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_named_he": "Welcome to UpSpeech! {{therapist}} will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
-    "getting_started_body_named_she": "Welcome to UpSpeech! {{therapist}} will assign exercises and set up your learning path. Start by checking the Home tab for today's exercises.",
+    "getting_started_body": "Your therapist assigns exercises and sets up your learning path. Today's exercises are on the Home tab.",
+    "getting_started_body_he": "Your therapist assigns exercises and sets up your learning path. Today's exercises are on the Home tab.",
+    "getting_started_body_she": "Your therapist assigns exercises and sets up your learning path. Today's exercises are on the Home tab.",
+    "getting_started_body_named": "{{therapist}} assigns exercises and sets up your learning path. Today's exercises are on the Home tab.",
+    "getting_started_body_named_he": "{{therapist}} assigns exercises and sets up your learning path. Today's exercises are on the Home tab.",
+    "getting_started_body_named_she": "{{therapist}} assigns exercises and sets up your learning path. Today's exercises are on the Home tab.",
     "exercises": "How do exercises work?",
     "exercises_body": "Each exercise is part of your learning path. Tap on a step to see its exercises, then tap an exercise to begin. Some exercises involve recording audio or video. Grant camera and microphone permissions when asked.",
     "recordings": "Recording & uploads",
@@ -693,7 +693,7 @@
     "progress_body": "Your progress is shown on the Home tab (completion rate, streak) and the Journey tab (milestone timeline). Your therapist can see your progress and provide feedback.",
     "progress_body_named": "Your progress is shown on the Home tab (completion rate, streak) and the Journey tab (milestone timeline). {{therapist}} can see your progress and provide feedback.",
     "practice": "Standalone practice",
-    "practice_body": "The Practice tab lets you do extra practice outside your learning path. Browse exercises by technique and practise at your own pace.",
+    "practice_body": "The Practice tab has extra exercises outside your learning path, organised by technique.",
     "notifications": "Notifications",
     "notifications_body": "Enable push notifications to get reminders about new exercises, therapist feedback, and practice streaks. You can manage notification permissions in your device settings.",
     "account": "Account & settings",
