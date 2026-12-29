@@ -41,8 +41,6 @@
   "my_exercises": {
     "subtitle": "Practica ejercicios asignados por tu terapeuta",
     "subtitle_named": "Practica ejercicios asignados por {{therapist}}",
-    "subtitle_therapist": "Rastrea ejercicios que has asignado a tus pacientes",
-    "subtitle_admin": "Monitorea todas las asignaciones de ejercicios en tu organización",
     "no_exercises": "Aún no hay ejercicios asignados",
     "no_active_exercises": "No tienes ejercicios activos.",
     "no_active_exercises_therapist": "No se encontraron asignaciones de pacientes. Asigna ejercicios desde la Biblioteca de ejercicios.",
@@ -271,7 +269,6 @@
     "expected_completions_label": "Finalizaciones esperadas",
     "expected_completions_helper": "¿Cuántas veces debe completar el paciente este ejercicio? (Una por día)",
     "assign_daily_exercise": "Asignar ejercicio diario",
-    "assignment_description": "Crea una asignación de ejercicio diario para tu(s) paciente(s)",
     "select_all": "Seleccionar todo",
     "selected_count": "{{selected}}/{{total}} seleccionados",
     "selected_patient": "Paciente seleccionado",
@@ -364,7 +361,6 @@
       "select_patient": "Selecciona al menos un paciente",
       "start_date_required": "La fecha de inicio es obligatoria"
     },
-    "subtitle": "Ejercicios de práctica diaria para tus pacientes",
     "assignment_partial_failure": "No se pudieron crear algunas asignaciones: {{names}}. El resto se asignaron. Vuelve a intentarlo para enviar solo estas."
   },
   "completion": {
@@ -507,12 +503,10 @@
         "description": "Mira este video de principio a fin. Observa cómo fluye el habla naturalmente y cómo aparecen momentos de tartamudeo. No hay nada que hacer todavía, solo observa con curiosidad.",
         "continue": "Continuar",
         "continue_he": "Estoy listo para continuar",
-        "continue_she": "Estoy lista para continuar",
-        "revisit_hint": "Puedes volver a ver en cualquier momento."
+        "continue_she": "Estoy lista para continuar"
       },
       "identify_primary": {
         "description": "Reproduce el video y toca un botón cada vez que notes una disfluencia primaria.",
-        "tip": "No pasa nada si no identificas algunas. Esto es sobre construir consciencia, no perfección.",
         "empty": "Reproduce el video y marca lo que notes.",
         "continue": "Continuar a clasificación",
         "submit": "Completar identificación"
@@ -866,7 +860,6 @@
     "truncated": "Mostrando {{scanned}} de tus pacientes. {{missing}} no están en esta lista. Elige un paciente para ver todo lo suyo.",
     "all_patients": "Todos los pacientes",
     "page_title": "Envíos",
-    "page_subtitle": "Revisa todos los envíos de pacientes en ejercicios, escenarios y evaluaciones",
     "filter_title": "Filtrar envíos",
     "select_patient": "Selecciona un paciente",
     "select_patient_description": "Elige un paciente para ver sus envíos",

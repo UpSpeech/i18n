@@ -353,12 +353,9 @@
     "start_practicing": "Start practising now",
     "annotate": "Annotate",
     "history_title": "Practice history",
-    "history_subtitle": "View your practice session recordings",
     "scenarios": "Scenarios",
-    "history_subtitle_scenarios": "View your completed scenario sessions",
     "mini_game_recordings": "Mini game recordings",
     "scenario_sessions": "Scenario sessions",
-    "scenarios_subtitle": "Practise conversations in realistic scenarios.",
     "scenarios_title": "Scenarios",
     "start": "Practise now",
     "complete": "Practice complete",
@@ -383,7 +380,6 @@
     "day_today": "today",
     "history": {
       "empty": "No completed exercises yet",
-      "empty_description": "Complete your first exercise and it will show up here.",
       "completions": "{{count}} completions",
       "completions_one": "{{count}} completion",
       "free_practice": "Free practice"
@@ -1007,7 +1003,6 @@
       "phone_changed": "The step changed after the phone loaded it."
     },
     "dashboard_title": "Learning paths",
-    "dashboard_subtitle": "Monitor and manage your patients' learning paths",
     "editor": {
       "add_step": "Add a step",
       "closed_but_not_added": "{{title}} closed, but the new step was not added. Add it again.",
@@ -1166,7 +1161,6 @@
       "practice_done": "Practice done",
       "queue_counter": "{{current}} of {{total}} achievements",
       "tap_hint_dynamic": "Press {{label}} to continue",
-      "step_subtitle": "Well done.",
       "milestone_subtitle": "You've completed {{title}}.",
       "journey_subtitle": "You've completed your learning path.",
       "finish": "Finish"
@@ -1459,7 +1453,6 @@
     },
     "sync_from_templates": "Sync from templates",
     "add_exercise": "Add exercise",
-    "add_exercises_prompt": "Use the Add exercise button below to create one.",
     "all_exercises_hidden_notice": "The patient will see no exercises in this step.",
     "all_exercises_hidden_warning": "Hiding the last exercise leaves this step empty for the patient.",
     "batch_completed": "{{count}} steps completed",
@@ -1482,7 +1475,6 @@
     "edit_exercise": "Edit",
     "edit_exercise_title": "Edit exercise",
     "exercise_visible": "Visible to patient",
-    "exercise_visible_hint": "When off, this exercise is hidden from the patient",
     "exercises_built_in": "Exercises for this step are built into the curriculum.",
     "exercises_when_step_opens": "The patient gets these exercises when the step opens.",
     "exercises_editable_when_open": "You can add or change exercises once the step opens.",
@@ -1496,7 +1488,6 @@
     "pause_impact": "The patient cannot practise until you resume.",
     "paused_description": "Your therapist has paused your journey.",
     "paused_description_named": "{{therapist}} has paused your journey.",
-    "paused_reassurance": "Your progress is saved and waiting for you.",
     "paused_title": "Your journey is on pause",
     "play_audio": "Play audio",
     "progress_summary": "{{completed}} of {{total}} steps",
@@ -1563,9 +1554,6 @@
     "reassign_step": "Assign again",
     "origin": {
       "title": "Start their path",
-      "subtitle": "However you start, you can rearrange anything they have not reached yet.",
-      "subtitle_he": "However you start, you can rearrange anything they have not reached yet.",
-      "subtitle_she": "However you start, you can rearrange anything they have not reached yet.",
       "template": "Start from a template",
       "template_help": "The standard path, or one you saved from another patient.",
       "template_action": "Choose one",
@@ -2088,7 +2076,6 @@
     "builder": {
       "document_title": "Build a path",
       "title": "{{name}}'s path",
-      "subtitle": "The goals and steps, and the step you are writing.",
       "outline_label": "Goals and steps",
       "no_goals": "Every step lands in a goal. Add one to start.",
       "goal_placeholder": "Name this goal",
@@ -2347,7 +2334,6 @@
     "consultation_exercises": {
       "create": "New exercise",
       "empty": "No exercises yet",
-      "empty_hint": "Create your first consultation exercise.",
       "delete_confirm": "Delete this exercise? This action cannot be undone.",
       "field_description": "Description",
       "field_technique": "Technique",
@@ -2676,7 +2662,6 @@
     "upload_recording": "Upload a recording"
   },
   "resource_library": {
-    "subtitle": "The pictures your steps are played with: your clinic's own, and the ones UpSpeech provides.",
     "kind_label": "Exercise",
     "all_kinds": "All exercises",
     "technique_practice": "Picture description",
@@ -2869,7 +2854,6 @@
     "tenant_section_team": "Team",
     "tenant_saved": "Settings saved",
     "special_access_empty": "No permissions granted",
-    "special_access_empty_hint": "Grant special access to therapists.",
     "special_access_grant": "Grant access",
     "special_access_revoke_confirm": "Revoke this permission?",
     "special_access_revoke_body": "They lose control room access straight away.",
@@ -2891,7 +2875,6 @@
     "tenants_created_on": "Created {{date}}",
     "tenants_search": "Search tenants...",
     "feedback_empty": "No feedback",
-    "feedback_empty_hint": "Feedback from users will appear here.",
     "feedback_updated": "Feedback updated"
   },
   "error_boundary_description": "An unexpected error occurred. Try again.",

@@ -344,12 +344,9 @@
     "start_practicing": "Comenzar a practicar ahora",
     "annotate": "Anotar",
     "history_title": "Historial de práctica",
-    "history_subtitle": "Ve las grabaciones de tus sesiones de práctica",
     "scenarios": "Escenarios",
-    "history_subtitle_scenarios": "Ver tus sesiones de escenario completadas",
     "mini_game_recordings": "Grabaciones de mini juegos",
     "scenario_sessions": "Sesiones de escenario",
-    "scenarios_subtitle": "Practica conversaciones en escenarios realistas.",
     "scenarios_title": "Escenarios",
     "start": "Practicar ahora",
     "complete": "Práctica completa",
@@ -374,7 +371,6 @@
     "day_today": "hoy",
     "history": {
       "empty": "Aún no hay ejercicios completados",
-      "empty_description": "Completa tu primer ejercicio y aparecerá aquí.",
       "completions": "{{count}} completados",
       "completions_one": "{{count}} completado",
       "free_practice": "Práctica libre"
@@ -1007,7 +1003,6 @@
       "phone_changed": "El paso cambió después de que el móvil lo cargara."
     },
     "dashboard_title": "Rutas de aprendizaje",
-    "dashboard_subtitle": "Monitorea y gestiona las rutas de aprendizaje de tus pacientes",
     "editor": {
       "add_step": "Añadir un paso",
       "closed_but_not_added": "{{title}} se cerró, pero el paso nuevo no se añadió. Añádelo otra vez.",
@@ -1175,7 +1170,6 @@
       "practice_done": "Práctica completada",
       "queue_counter": "{{current}} de {{total}} logros",
       "tap_hint_dynamic": "Pulsa {{label}} para continuar",
-      "step_subtitle": "Bien hecho.",
       "milestone_subtitle": "Has completado {{title}}.",
       "journey_subtitle": "Has completado tu ruta de aprendizaje.",
       "finish": "Finalizar"
@@ -1459,7 +1453,6 @@
     },
     "sync_from_templates": "Sincronizar desde plantillas",
     "add_exercise": "Añadir ejercicio",
-    "add_exercises_prompt": "Usa el botón Añadir ejercicio de abajo para crear uno.",
     "all_exercises_hidden_notice": "El paciente no verá ejercicios en este paso.",
     "all_exercises_hidden_warning": "Ocultar el último ejercicio deja este paso vacío para el paciente.",
     "batch_completed": "{{count}} pasos completados",
@@ -1482,7 +1475,6 @@
     "edit_exercise": "Editar",
     "edit_exercise_title": "Editar ejercicio",
     "exercise_visible": "Visible para el paciente",
-    "exercise_visible_hint": "Cuando está desactivado, este ejercicio queda oculto para el paciente",
     "exercises_built_in": "Los ejercicios para este paso forman parte del currículo.",
     "exercises_when_step_opens": "El paciente recibe estos ejercicios cuando se abra el paso.",
     "exercises_editable_when_open": "Puedes añadir o cambiar ejercicios cuando se abra el paso.",
@@ -1496,7 +1488,6 @@
     "pause_impact": "El paciente no puede practicar hasta que lo reanudes.",
     "paused_description": "Tu terapeuta ha puesto tu camino en pausa.",
     "paused_description_named": "{{therapist}} ha puesto tu camino en pausa.",
-    "paused_reassurance": "Tu progreso está guardado y te espera.",
     "paused_title": "Tu recorrido está en pausa",
     "play_audio": "Reproducir audio",
     "progress_summary": "{{completed}} de {{total}} pasos",
@@ -1563,9 +1554,6 @@
     "reassign_step": "Asignar otra vez",
     "origin": {
       "title": "Empezar su ruta",
-      "subtitle": "Empieces como empieces, puedes reorganizar todo lo que aún no haya alcanzado.",
-      "subtitle_he": "Empieces como empieces, puedes reorganizar todo lo que aún no haya alcanzado.",
-      "subtitle_she": "Empieces como empieces, puedes reorganizar todo lo que aún no haya alcanzado.",
       "template": "Empezar desde una plantilla",
       "template_help": "La ruta estándar, o una que guardaste de otro paciente.",
       "template_action": "Elegir una",
@@ -2088,7 +2076,6 @@
     "builder": {
       "document_title": "Construir una ruta",
       "title": "Ruta de {{name}}",
-      "subtitle": "Los objetivos y los pasos, y el paso que estás escribiendo.",
       "outline_label": "Objetivos y pasos",
       "no_goals": "Cada paso va en un objetivo. Añade uno para empezar.",
       "goal_placeholder": "Ponle nombre a este objetivo",
@@ -2347,7 +2334,6 @@
     "consultation_exercises": {
       "create": "Nuevo ejercicio",
       "empty": "Aún sin ejercicios",
-      "empty_hint": "Crea tu primer ejercicio de consulta.",
       "delete_confirm": "¿Eliminar este ejercicio? Esta acción no se puede deshacer.",
       "field_description": "Descripción",
       "field_technique": "Técnica",
@@ -2676,7 +2662,6 @@
     "upload_recording": "Subir una grabación"
   },
   "resource_library": {
-    "subtitle": "Las imágenes con las que se juegan tus pasos: las de tu clínica y las que ofrece UpSpeech.",
     "kind_label": "Ejercicio",
     "all_kinds": "Todos los ejercicios",
     "technique_practice": "Descripción de imágenes",
@@ -2869,7 +2854,6 @@
     "tenant_section_team": "Equipo",
     "tenant_saved": "Configuración guardada",
     "special_access_empty": "Sin permisos otorgados",
-    "special_access_empty_hint": "Otorga acceso especial a terapeutas.",
     "special_access_grant": "Otorgar acceso",
     "special_access_revoke_confirm": "¿Revocar este permiso?",
     "special_access_revoke_body": "Pierde el acceso a la sala de control de inmediato.",
@@ -2891,7 +2875,6 @@
     "tenants_created_on": "Creada el {{date}}",
     "tenants_search": "Buscar clínicas...",
     "feedback_empty": "Sin comentarios",
-    "feedback_empty_hint": "Los comentarios de los usuarios aparecerán aquí.",
     "feedback_updated": "Comentario actualizado"
   },
   "error_boundary_description": "Ocurrió un error inesperado. Inténtalo de nuevo.",

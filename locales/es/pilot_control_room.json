@@ -1,6 +1,5 @@
 {
   "title": "Sala de control piloto",
-  "subtitle": "Panel operativo para monitorizar la participación del piloto",
   "select_tenant": "Selecciona una clínica para ver los datos del piloto",
   "no_pilot_patients": "Ningún paciente está inscrito en el piloto en esta clínica.",
   "group_filter": {
@@ -93,7 +92,6 @@
   },
   "enrollment": {
     "title": "Inscripción en el piloto",
-    "subtitle": "Alternar qué usuarios participan en el piloto",
     "name": "Nombre",
     "email": "Email",
     "role": "Rol",
@@ -373,7 +371,6 @@
     },
     "dau": {
       "title": "Usuarios activos diarios",
-      "subtitle": "Número de usuarios activos por día",
       "y_label": "Usuarios",
       "info": "Número de pacientes únicos que grabaron un ejercicio o completaron un ejercicio de cuestionario en cada día. Ayuda a identificar patrones de uso (tendencias entre semana vs fin de semana) y a detectar caídas repentinas en la participación. Cada paciente se cuenta solo una vez por día, independientemente de cuántas actividades completó."
     },
@@ -488,7 +485,6 @@
       "arms_value": "{{intervention}} intervención · {{control}} control",
       "bullet_archive": "Este piloto pasa a Pilotos anteriores (solo lectura).",
       "bullet_freeze": "Las métricas se congelan en este periodo; la actividad posterior se excluye.",
-      "bullet_restart": "Puedes iniciar un nuevo piloto después.",
       "cancel": "Cancelar",
       "confirm": "Finalizar y archivar",
       "date_hint": "Puede ser una fecha pasada para cerrar un piloto que olvidaste finalizar.",

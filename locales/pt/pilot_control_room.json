@@ -1,6 +1,5 @@
 {
   "title": "Programa-piloto",
-  "subtitle": "Painel operacional para monitorizar o envolvimento do piloto",
   "select_tenant": "Seleciona uma clínica para ver os dados do piloto",
   "no_pilot_patients": "Nenhum paciente está inscrito no piloto nesta clínica.",
   "group_filter": {
@@ -94,7 +93,6 @@
   },
   "enrollment": {
     "title": "Inscrição no piloto",
-    "subtitle": "Alternar quais utilizadores participam no piloto",
     "name": "Nome",
     "email": "Email",
     "role": "Função",
@@ -374,7 +372,6 @@
     },
     "dau": {
       "title": "Utilizadores ativos diários",
-      "subtitle": "Número de utilizadores ativos por dia",
       "y_label": "Utilizadores",
       "info": "Número de pacientes únicos que gravaram um exercício ou completaram um exercício de questionário em cada dia. Ajuda a identificar padrões de utilização (tendências dia de semana vs fim de semana) e a detetar quedas repentinas no envolvimento. Cada paciente é contado apenas uma vez por dia, independentemente de quantas atividades completou."
     },
@@ -496,7 +493,6 @@
       "arms_value": "{{intervention}} intervenção · {{control}} controlo",
       "bullet_archive": "Este piloto passa para Pilotos anteriores (apenas leitura).",
       "bullet_freeze": "As métricas congelam neste período; a atividade posterior é excluída.",
-      "bullet_restart": "Podes iniciar um novo piloto depois.",
       "cancel": "Cancelar",
       "confirm": "Terminar e arquivar",
       "date_hint": "Pode ser uma data passada, para fechar um piloto que te esqueceste de terminar.",

@@ -67,7 +67,6 @@
       "skip": "Omitir",
       "skipped": "Omitido",
       "skip_item": "Omitir {{item}}",
-      "footer_hint": "Completa estos pasos a tu ritmo",
       "patient": {
         "watch_video": "Conoce UpSpeech",
         "watch_video_description": "Un recorrido rápido por la app",
@@ -208,7 +207,6 @@
         },
         "journey": {
           "progress_title": "Tu ruta terapéutica",
-          "progress_content": "Este es tu recorrido personalizado. Cada paso complementa el anterior.",
           "current_step_title": "Paso actual",
           "current_step_content": "Aquí es donde estás ahora. Toca para empezar.",
           "indicators_title": "Indicadores de progreso",

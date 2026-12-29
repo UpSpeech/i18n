@@ -108,7 +108,6 @@
   "biometric_sign_in_stop_body": "auth.biometric_sign_in.stop_body",
   "biometric_sign_in_stop_enable": "auth.biometric_sign_in.stop_enable",
   "biometric_sign_in_stop_not_now": "auth.biometric_sign_in.stop_not_now",
-  "biometric_sign_in_stop_change_later": "auth.biometric_sign_in.stop_change_later",
   "biometric_sign_in_prompt": "auth.biometric_sign_in.prompt",
   "biometric_sign_in_button": "auth.biometric_sign_in.button",
   "biometric_sign_in_button_fingerprint": "auth.biometric_sign_in.button_fingerprint",

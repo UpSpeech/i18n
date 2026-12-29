@@ -1,6 +1,5 @@
 {
   "patient_progress": "Progresso do paciente",
-  "view_patient_metrics": "Visualizar métricas e tendências do paciente",
   "time_range": {
     "label": "Intervalo de tempo",
     "7_days": "Últimos 7 dias",

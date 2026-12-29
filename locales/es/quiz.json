@@ -305,7 +305,6 @@
     "see_results": "Ver resultados",
     "correct": "Correcto",
     "incorrect": "No del todo",
-    "encouragement": "Tómate tu tiempo. Esto es para aprender.",
     "results": {
       "title": "Cuestionario completo",
       "score": "Acertaste {{correct}} de {{total}}",
@@ -327,7 +326,6 @@
     "try_again": "Repasar y practicar de nuevo",
     "no_questions": "No hay preguntas configuradas para este paso.",
     "question_of": "Pregunta {{current}} de {{total}}",
-    "exercise_quiz_encouragement": "Sin prisa, tómate tu tiempo.",
     "pick_answer": "Elige primero una respuesta."
   }
 }

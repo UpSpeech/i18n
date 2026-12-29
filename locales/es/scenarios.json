@@ -64,14 +64,12 @@
   "objectives_in_call_hint": "Habla con naturalidad. La IA te guiará hacia tus objetivos.",
   "tab": {
     "title": "Práctica de escenarios",
-    "subtitle": "Practica conversaciones del mundo real, sin presión",
     "browseCategories": "Explorar categorías",
     "quickStart": "Plantillas de inicio rápido",
     "yourSessions": "Tus sesiones",
     "newScenario": "Nuevo escenario",
     "showAll": "Mostrar todo",
     "noSessionsTitle": "Sin escenarios aún",
-    "noSessionsDescription": "Comienza a practicar conversaciones del mundo real creando tu primer escenario",
     "startPracticing": "Empezar a practicar",
     "scenariosCount": "{{count}} escenarios",
     "scenariosCount_one": "{{count}} escenario"
@@ -131,7 +129,6 @@
     "defaultTitle": "Práctica de escenario",
     "objectivesHeading": "Lo que vas a practicar",
     "modeHeading": "Cómo prefieres hablar",
-    "modeHelper": "Puedes cambiarlo en cualquier momento.",
     "modeGuided": {
       "label": "Guiado",
       "description": "Empiezas y paras cuando quieras.",
@@ -302,7 +299,6 @@
     "objectives_met": "objetivos",
     "recordingTooShort": "Grabación demasiado corta. Graba al menos 1 segundo.",
     "session_complete": "Sesión completada",
-    "session_complete_subtitle": "Revisa tu desempeño a continuación.",
     "turns_count": "{{count}} turnos",
     "turns_count_one": "{{count}} turno",
     "ambientMute": "Silenciar sonido de fondo",
@@ -400,7 +396,6 @@
     "languageHelperText": "Idioma para el habla y las respuestas",
     "selectCategory": "Selecciona una categoría (opcional)",
     "categoryLabel": "Categoría del escenario",
-    "categoryHelperText": "Elige una categoría para guiar la conversación",
     "descriptionLabel": "Descripción del escenario",
     "descriptionHelperText": "Ejemplo: 'Estoy llamando para programar una cita médica. Necesito describir mis síntomas y preguntar sobre horarios disponibles.'",
     "descriptionPlaceholder": "Describe el escenario que quieres practicar...",
@@ -464,7 +459,6 @@
   },
   "submissions": {
     "page_title": "Envíos de escenarios",
-    "page_subtitle": "Revisar sesiones de práctica de escenarios de los pacientes",
     "filter_title": "Filtrar escenarios",
     "empty_title": "Sin sesiones de escenario",
     "empty_description": "Asigna escenarios a los pacientes para empezar.",

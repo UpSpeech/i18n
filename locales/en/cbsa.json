@@ -83,7 +83,6 @@
   },
   "patient_progress": {
     "page_title": "Your check-ins",
-    "page_subtitle": "How your speaking has felt over time",
     "card": {
       "title": "Your check-ins",
       "see_all": "See your check-ins",

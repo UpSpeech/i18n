@@ -42,8 +42,6 @@
     "active_days": "Active days",
     "subtitle": "Practice exercises assigned by your therapist",
     "subtitle_named": "Practice exercises assigned by {{therapist}}",
-    "subtitle_therapist": "Track exercises you've assigned to your patients",
-    "subtitle_admin": "Monitor all exercise assignments across your organisation",
     "no_exercises": "No exercises found",
     "no_active_exercises": "You have no active exercises.",
     "no_active_exercises_therapist": "No patient assignments found. Assign exercises from the Exercise Library.",
@@ -237,7 +235,6 @@
     "mini_game": "Mini game",
     "mini_game_placeholder": "Select a mini game",
     "assign_daily_exercise": "Assign daily exercise",
-    "assignment_description": "Create a daily exercise assignment for your patient(s)",
     "select_all": "Select all",
     "selected_count": "{{selected}}/{{total}} selected",
     "selected_patient": "Selected patient",
@@ -364,7 +361,6 @@
       "select_patient": "Select at least one patient",
       "start_date_required": "Start date is required"
     },
-    "subtitle": "Daily practice exercises for your patients",
     "assignment_partial_failure": "Some assignments could not be created: {{names}}. The rest were assigned. Retry to send just these."
   },
   "completion": {
@@ -507,12 +503,10 @@
         "description": "Watch this video from beginning to end. Notice how speech flows naturally, and how moments of stuttering appear. There is nothing to do yet, just observe with curiosity.",
         "continue": "I'm ready to continue",
         "continue_he": "I'm ready to continue",
-        "continue_she": "I'm ready to continue",
-        "revisit_hint": "You can return to re-watch at any point."
+        "continue_she": "I'm ready to continue"
       },
       "identify_primary": {
         "description": "Play the video and tap a button whenever you notice a primary disfluency.",
-        "tip": "It's okay to miss some. This is about building awareness, not perfection.",
         "empty": "Play the video and mark what you notice.",
         "continue": "Continue to classification",
         "submit": "Complete identification"
@@ -866,7 +860,6 @@
     "truncated": "Showing {{scanned}} of your patients. {{missing}} are not in this list. Pick a patient to see all of theirs.",
     "all_patients": "All patients",
     "page_title": "Submissions",
-    "page_subtitle": "Review all patient submissions across exercises, scenarios, and assessments",
     "filter_title": "Filter submissions",
     "select_patient": "Select a patient",
     "select_patient_description": "Choose a patient to view their submissions",

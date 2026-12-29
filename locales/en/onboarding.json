@@ -67,7 +67,6 @@
       "skip": "Skip",
       "skipped": "Skipped",
       "skip_item": "Skip {{item}}",
-      "footer_hint": "Complete these steps at your own pace",
       "patient": {
         "watch_video": "Get to know UpSpeech",
         "watch_video_description": "A quick tour of the app",
@@ -208,7 +207,6 @@
         },
         "journey": {
           "progress_title": "Your therapy path",
-          "progress_content": "This is your personalised journey. Each step builds on the last.",
           "current_step_title": "Current step",
           "current_step_content": "This is where you are now. Tap to start working on it.",
           "indicators_title": "Progress indicators",

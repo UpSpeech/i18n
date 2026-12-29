@@ -117,7 +117,6 @@
     "adding": "Adding...",
     "add_note": "Add note",
     "no_notes_yet": "No notes yet.",
-    "add_first_note": "Add the first note above.",
     "user": "User",
     "at": "at"
   },
@@ -133,7 +132,6 @@
   },
   "view_page": {
     "assign_to_patient_title": "Assign report to patient",
-    "assign_to_patient_description": "Change which patient this report is assigned to",
     "loading_report": "Loading report...",
     "back_to_reports": "Back to reports",
     "edit_report": "Edit report",

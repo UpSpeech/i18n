@@ -1,5 +1,4 @@
 {
-  "overview": "Resumen de tu progreso en análisis del habla",
   "overview_patient": "Lo que tu terapeuta te ha marcado esta semana.",
   "overview_patient_named": "Lo que {{therapist}} te ha marcado esta semana.",
   "overview_therapist": "Tus pacientes, y lo que te está esperando.",
@@ -7,12 +6,6 @@
   "overview_owner": "Todas las organizaciones, y la actividad en toda la plataforma.",
   "upload_subtitle": "Graba una sesión y recibe un informe redactado",
   "reports_subtitle": "Los más recientes primero.",
-  "users_subtitle": "Gestiona usuarios del sistema y permisos",
-  "analytics_subtitle": "Ver análisis e información del sistema",
-  "patients_subtitle_therapist": "Gestionar tus pacientes asignados y rastrear su progreso",
-  "patients_subtitle_admin": "Gestionar todos los pacientes en tu organización y rastrear su progreso",
-  "tenant_subtitle": "Configurar los ajustes de tu organización",
-  "tenants_subtitle": "Gestionar todas las organizaciones en el sistema",
   "client": {
     "greeting_morning": "Buenos días",
     "greeting_afternoon": "Buenas tardes",
@@ -330,7 +323,6 @@
     "greeting_morning": "Buenos días",
     "greeting_afternoon": "Buenas tardes",
     "greeting_evening": "Buenas noches",
-    "subtitle": "Gestiona usuarios, terapeutas y monitorea la actividad de tu organización.",
     "stats": {
       "total_users": "Total de usuarios",
       "active_clients": "Pacientes activos",
@@ -348,7 +340,6 @@
     "no_therapists": "No se encontraron terapeutas",
     "no_therapists_description": "Sin asignaciones de terapeutas activas",
     "last_30_days": "Últimos 30 días",
-    "no_recent_activity_description": "No hay actividad reciente para mostrar",
     "no_recent_users_description": "No hay nuevos usuarios en este período",
     "system_management": "Gestión del sistema",
     "actions": {
@@ -368,7 +359,6 @@
   },
   "owner_dashboard": {
     "title": "Panel de propietario, sistema global",
-    "subtitle": "Monitorea todas las organizaciones, usuarios y actividad del sistema UpSpeech.",
     "status": {
       "healthy": "Saludable",
       "warning": "Advertencia",
@@ -392,14 +382,11 @@
       "all_reports_description": "Sistema completo"
     },
     "tenant_activity": "Actividad por organización",
-    "tenant_activity_description": "Las métricas detalladas por organización aparecerán aquí.",
     "system_monitoring": "Monitoreo del sistema",
-    "system_monitoring_description": "Estado del servicio y métricas de rendimiento.",
     "view_detailed_analytics": "Ver analíticas detalladas",
     "processing_queue": "Cola de procesamiento",
     "storage_usage": "Uso de almacenamiento",
     "no_tenant_activity": "No hay actividad de organización",
-    "no_tenant_activity_description": "No hay actividad de organización para mostrar",
     "system_settings": "Configuración del sistema",
     "view_system_details": "Ver detalles del sistema",
     "users": "Usuarios",
@@ -461,7 +448,6 @@
       "other": "Cuidador"
     },
     "coach_title": "Eres tú quien guía",
-    "coach_body": "Tres cosas que conviene saber antes de la primera sesión.",
     "coach_time_title": "De 5 a 10 minutos al día",
     "coach_time_body": "Unos minutos al día funcionan mejor que una sesión larga.",
     "coach_guilt_title": "Fácil de olvidar",

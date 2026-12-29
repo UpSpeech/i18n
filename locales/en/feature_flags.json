@@ -1,6 +1,5 @@
 {
   "page_title": "Feature flag management",
-  "page_description": "Manage feature flags across all tenants (Owner only)",
   "intro": {
     "title": "How feature flags work",
     "description_html": "Each flag resolves to one of three values for a given tenant: a <strong>global override</strong> (forces a value across every tenant), a <strong>per-tenant override</strong> (a custom value just for this tenant), or the <strong>default</strong> defined in code.",
@@ -52,8 +51,7 @@
     "clear_override": "Clear override",
     "toggled": "Flag updated",
     "section": "Flags",
-    "empty": "No feature flags",
-    "empty_hint": "There are no feature flags to configure for this tenant."
+    "empty": "No feature flags"
   },
   "system_tenant": {
     "title": "Global feature flags",

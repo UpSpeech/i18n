@@ -1,5 +1,4 @@
 {
-  "overview": "Visão geral do teu progresso na análise da fala",
   "overview_patient": "O que o teu terapeuta marcou para ti esta semana.",
   "overview_patient_named": "O que {{therapist, o}} marcou para ti esta semana.",
   "overview_therapist": "Os teus pacientes, e o que está à tua espera.",
@@ -7,12 +6,6 @@
   "overview_owner": "Todas as organizações, e a atividade em toda a plataforma.",
   "upload_subtitle": "Grava uma sessão e recebe um relatório redigido",
   "reports_subtitle": "Os mais recentes primeiro.",
-  "users_subtitle": "Gerir utilizadores do sistema e permissões",
-  "analytics_subtitle": "Ver análise e informações de todo o sistema",
-  "patients_subtitle_therapist": "Gere os teus pacientes atribuídos e acompanha o progresso deles",
-  "patients_subtitle_admin": "Gere todos os pacientes da tua organização e acompanha o progresso deles",
-  "tenant_subtitle": "Configura as definições da tua organização",
-  "tenants_subtitle": "Gere todas as organizações do sistema",
   "client": {
     "greeting_morning": "Bom dia",
     "greeting_afternoon": "Boa tarde",
@@ -348,7 +341,6 @@
     "greeting_morning": "Bom dia",
     "greeting_afternoon": "Boa tarde",
     "greeting_evening": "Boa noite",
-    "subtitle": "Gere utilizadores, terapeutas e monitoriza a atividade da tua organização.",
     "stats": {
       "total_users": "Total de utilizadores",
       "active_clients": "Pacientes ativos",
@@ -366,7 +358,6 @@
     "no_therapists": "Nenhum terapeuta encontrado",
     "no_therapists_description": "Sem atribuições de terapeutas ativas",
     "last_30_days": "Últimos 30 dias",
-    "no_recent_activity_description": "Sem atividade recente para exibir",
     "no_recent_users_description": "Sem novos utilizadores neste período",
     "system_management": "Gestão do sistema",
     "actions": {
@@ -386,7 +377,6 @@
   },
   "owner_dashboard": {
     "title": "Painel do proprietário, sistema global",
-    "subtitle": "Monitoriza todas as organizações, os utilizadores e a atividade do sistema.",
     "status": {
       "healthy": "Saudável",
       "warning": "Aviso",
@@ -410,14 +400,11 @@
       "all_reports_description": "Sistema completo"
     },
     "tenant_activity": "Atividade por organização",
-    "tenant_activity_description": "Métricas detalhadas por organização aparecerão aqui.",
     "system_monitoring": "Monitorização do sistema",
-    "system_monitoring_description": "Estado dos serviços e métricas de performance.",
     "view_detailed_analytics": "Ver análise detalhada",
     "processing_queue": "Fila de processamento",
     "storage_usage": "Uso de armazenamento",
     "no_tenant_activity": "Sem atividade de organizações",
-    "no_tenant_activity_description": "Sem atividade de organizações para exibir",
     "system_settings": "Definições do sistema",
     "view_system_details": "Ver detalhes do sistema",
     "users": "Utilizadores",
@@ -482,7 +469,6 @@
       "other": "Cuidador"
     },
     "coach_title": "És tu que orientas",
-    "coach_body": "Três coisas que vale a pena saber antes da primeira sessão virtual.",
     "coach_time_title": "5 a 10 minutos por dia",
     "coach_time_body": "Uns minutos por dia funcionam melhor do que uma sessão longa.",
     "coach_guilt_title": "Fácil de esquecer",

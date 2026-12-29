@@ -1,6 +1,5 @@
 {
   "page_title": "Special access",
-  "page_subtitle": "Grant additional capabilities to individual therapists beyond their standard role permissions.",
   "permissions": {
     "control_room_access": {
       "title": "Recording reviews access",
