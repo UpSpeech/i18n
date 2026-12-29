@@ -13,12 +13,12 @@
   },
   "monologue": {
     "title": "Free speaking",
-    "instruction": "Tell us what you're interested in and we'll suggest topics for you to talk about freely. There are no right or wrong answers.",
+    "instruction": "Tell us what you're interested in and we'll suggest topics for you to talk about freely.",
     "interest_label": "What would you like to talk about?",
     "interest_placeholder": "e.g., cooking, travel, sports...",
     "suggest": "Suggest topics",
     "or_pick": "or pick one:",
-    "pick_topic": "Here are some ideas. Pick one, or just speak freely:",
+    "pick_topic": "Pick an idea, or just speak freely:",
     "loading_topics": "Finding topic suggestions...",
     "topics_error": "Couldn't load topics. Try again.",
     "quick_cooking": "Cooking",
@@ -39,16 +39,16 @@
     "submit": "Send recording",
     "uploading": "Sending...",
     "upload_error": "The recording didn't send. Check your connection and try again.",
-    "too_short": "This recording is shorter than 2 minutes. We recommend 2–3 minutes for the best results.",
+    "too_short": "This recording is shorter than 2 minutes. We recommend 2 to 3 minutes.",
     "confirm_short_title": "Recording is short",
-    "confirm_short_body": "Your recording is shorter than the recommended 2 minutes. Would you like to submit it anyway, or keep recording?",
+    "confirm_short_body": "Your recording is shorter than 2 minutes. Submit it anyway, or keep recording?",
     "confirm_short_submit": "Submit anyway",
     "confirm_short_cancel": "Keep recording",
     "min_reached": "You've passed the 2-minute mark. You can stop whenever you're ready.",
     "min_remaining": "Keep going. {{time}} until the 2-minute mark"
   },
   "thank_you": {
-    "title": "Thank you, {{name}}!",
+    "title": "Thank you, {{name}}",
     "message": "We've received both of your recordings. Your therapist will review them and get back to you soon.",
     "message_named": "We've received both of your recordings. {{therapist}} will review them and get back to you soon.",
     "stay_message": "You can close this page now. We'll let you know when your full platform access is ready.",
@@ -57,14 +57,14 @@
   },
   "control_group": {
     "title": "You're enrolled, {{name}}",
-    "message": "We've received your recordings. Thank you for participating in this study! Your therapist will be in touch about your practice plan.",
-    "message_named": "We've received your recordings. Thank you for participating in this study! {{therapist}} will be in touch about your practice plan.",
+    "message": "We've received your recordings. Thank you for participating in this study. Your therapist will be in touch about your practice plan.",
+    "message_named": "We've received your recordings. Thank you for participating in this study. {{therapist}} will be in touch about your practice plan.",
     "practice_hint": "There's nothing else you need to do here for now. We'll reach out when the study period is complete.",
     "contact_hint": "Questions? Reach out to your therapist directly.",
     "contact_hint_named": "Questions? Reach out to {{therapist}} directly."
   },
   "errors": {
-    "load_failed": "Something went wrong loading the assessment. Please refresh the page.",
+    "load_failed": "The assessment did not load. Refresh the page.",
     "submit_failed": "Couldn't save your progress. Please try again."
   }
 }

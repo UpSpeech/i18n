@@ -1,12 +1,12 @@
 {
   "title_onboarding": "Evaluación inicial del habla",
   "title_weekly": "Check-in semanal",
-  "description_onboarding": "Responde basándote en tu experiencia de la última semana. No hay respuestas correctas o incorrectas.",
+  "description_onboarding": "Responde basándote en tu experiencia de la última semana.",
   "description_weekly": "¿Cómo ha estado tu habla esta semana? Tú y tu terapeuta pueden comparar tus respuestas semana a semana.",
   "description_weekly_named": "¿Cómo ha estado tu habla esta semana? Tú y {{therapist}} pueden comparar tus respuestas semana a semana.",
   "onboarding_gate": {
     "title": "Un paso rápido antes de comenzar",
-    "description": "Estas 10 preguntas son tu punto de partida, para compararlas con los próximos check-ins. Toma unos 3 minutos.",
+    "description": "10 preguntas como punto de partida. Unos 3 minutos.",
     "cta": "Empecemos"
   },
   "dashboard_card": {
@@ -63,7 +63,7 @@
     "onboarding_assessment": "Evaluación inicial",
     "weekly_assessment": "Check-in semanal",
     "no_assessments": "Ninguna evaluación completada",
-    "no_assessments_description": "Las evaluaciones aparecerán aquí cuando el paciente complete su primer check-in.",
+    "no_assessments_description": "Aparecen cuando el paciente complete su primer check-in.",
     "total_assessments": "Total",
     "average_severity": "Severidad promedio",
     "latest_score": "Última puntuación",
@@ -87,17 +87,17 @@
     "card": {
       "title": "Tus registros",
       "see_all": "Ver tus registros",
-      "improving": "{{points}} puntos menos que en tu último registro. Sigue así.",
+      "improving": "{{points}} puntos menos que en tu último registro.",
       "steady": "Te mantienes estable desde tu último registro.",
-      "harder": "Esta semana fue un poco más difícil. Pasa."
+      "harder": "Esta semana fue un poco más difícil."
     },
     "headline_first": "Este es tu primer registro. Vuelve cada semana para ver cómo cambian las cosas.",
-    "headline_improving": "Vas bajando, {{points}} puntos menos que en tu último registro. Buen trabajo.",
+    "headline_improving": "{{points}} puntos menos que en tu último registro.",
     "headline_steady": "Te mantienes estable desde tu último registro.",
-    "headline_harder": "Esta semana fue un poco más difícil que la anterior. Pasa.",
+    "headline_harder": "Esta semana fue un poco más difícil que la anterior.",
     "trend_title": "Cómo te has sentido al hablar con el tiempo",
     "trend_series": "Puntuación del registro",
-    "lower_is_better": "Más bajo es más tranquilo. Una línea que baja significa que las cosas se van haciendo más fáciles.",
+    "lower_is_better": "Una línea que baja significa que las cosas se van haciendo más fáciles.",
     "dimensions_title": "Cómo estás ahora",
     "dimensions_subtitle": "Último registro, con el cambio desde el anterior.",
     "dimensions_subtitle_first": "Tu último registro. La próxima semana verás qué cambió.",
@@ -106,7 +106,7 @@
     "error_title": "No pudimos cargar tus registros",
     "error_description": "Inténtalo de nuevo en un momento.",
     "empty_title": "Aún no hay registros",
-    "empty_description": "Cuando completes un registro semanal, tu progreso aparecerá aquí."
+    "empty_description": "Tu progreso aparece después de tu primer registro semanal."
   },
   "submit_success": "Evaluación enviada.",
   "submit_error": "Error al enviar la evaluación. Inténtalo de nuevo.",
@@ -120,9 +120,9 @@
     "time_onboarding": "Unos 3 minutos",
     "time_weekly": "Unos 2 minutos",
     "question_of": "Pregunta {{current}} de {{total}}",
-    "success_title": "¡Evaluación completada!",
-    "success_description": "Tus respuestas han sido registradas y compartidas con tu terapeuta.",
-    "success_description_named": "Tus respuestas han sido registradas y compartidas con {{therapist}}.",
+    "success_title": "Evaluación completada",
+    "success_description": "Tu terapeuta ya tiene tus respuestas.",
+    "success_description_named": "{{therapist}} ya tiene tus respuestas.",
     "submit_error": "No se pudieron guardar tus respuestas. Revisa tu conexión e inténtalo de nuevo.",
     "q1": "¿Qué tan grave fue tu tartamudez durante la última semana?",
     "q1_start": "Sin tartamudez",
