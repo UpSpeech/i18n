@@ -966,6 +966,7 @@
       "replace_game_confirm": "Trocar",
       "replace_game_keep": "Manter o atual",
       "attached_game_note_plain": "{{name}} joga aqui em vez de escrever uma resposta.",
+      "scenario_goal_label": "O que a conversa pratica",
       "pill_game_plain": "Mini-jogo",
       "replace_game_drop_title": "Largar o mini-jogo?",
       "replace_game_drop_body": "\"{{next}}\" não é um mini-jogo. Este passo passaria a ser instruções escritas e deixaria de abrir \"{{current}}\".",

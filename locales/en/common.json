@@ -958,6 +958,7 @@
       "replace_game_confirm": "Swap it",
       "replace_game_keep": "Keep the current one",
       "attached_game_note_plain": "{{name}} plays it here instead of writing a reply.",
+      "scenario_goal_label": "What the conversation practises",
       "pill_game_plain": "Mini-game",
       "replace_game_drop_title": "Drop the mini-game?",
       "replace_game_drop_body": "\"{{next}}\" is not a mini-game. This step would become written instructions and stop opening \"{{current}}\".",

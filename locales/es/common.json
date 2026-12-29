@@ -958,6 +958,7 @@
       "replace_game_confirm": "Cambiarlo",
       "replace_game_keep": "Mantener el actual",
       "attached_game_note_plain": "{{name}} juega aquí en vez de escribir una respuesta.",
+      "scenario_goal_label": "Qué practica la conversación",
       "pill_game_plain": "Minijuego",
       "replace_game_drop_title": "¿Quitar el minijuego?",
       "replace_game_drop_body": "«{{next}}» no es un minijuego. Este paso pasaría a ser instrucciones escritas y dejaría de abrir «{{current}}».",
