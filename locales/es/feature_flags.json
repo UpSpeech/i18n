@@ -1,6 +1,5 @@
 {
   "page_title": "Gestión de funcionalidades",
-  "page_description": "Gestionar funcionalidades en todas las organizaciones (Solo propietario)",
   "intro": {
     "title": "Cómo funcionan las funcionalidades",
     "description_html": "Cada funcionalidad se resuelve en uno de tres valores para una organización: una <strong>anulación global</strong> (fuerza un valor en todas las organizaciones), una <strong>anulación por organización</strong> (valor personalizado solo para esta organización), o el <strong>valor predeterminado</strong> definido en el código.",
@@ -52,8 +51,7 @@
     "clear_override": "Limpiar anulación",
     "toggled": "Funcionalidad actualizada",
     "section": "Funcionalidades",
-    "empty": "Sin funcionalidades",
-    "empty_hint": "No hay funcionalidades para configurar en esta clínica."
+    "empty": "Sin funcionalidades"
   },
   "system_tenant": {
     "title": "Funcionalidades globales",

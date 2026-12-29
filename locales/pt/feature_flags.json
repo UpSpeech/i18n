@@ -1,6 +1,5 @@
 {
   "page_title": "Gestão de funcionalidades",
-  "page_description": "Gerir funcionalidades em todas as organizações (Apenas proprietário)",
   "intro": {
     "title": "Como funcionam as funcionalidades",
     "description_html": "Cada funcionalidade resolve-se para um de três valores numa organização: uma <strong>substituição global</strong> (força um valor em todas as organizações), uma <strong>substituição por organização</strong> (valor personalizado apenas para esta organização), ou o <strong>valor predefinido</strong> definido no código.",
@@ -52,8 +51,7 @@
     "clear_override": "Limpar substituição",
     "toggled": "Funcionalidade atualizada",
     "section": "Funcionalidades",
-    "empty": "Sem funcionalidades",
-    "empty_hint": "Não há funcionalidades para configurar nesta clínica."
+    "empty": "Sem funcionalidades"
   },
   "system_tenant": {
     "title": "Funcionalidades globais",

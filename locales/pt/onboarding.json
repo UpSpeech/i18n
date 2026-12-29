@@ -67,7 +67,6 @@
       "skip": "Saltar",
       "skipped": "Saltado",
       "skip_item": "Saltar {{item}}",
-      "footer_hint": "Completa estes passos ao teu ritmo",
       "patient": {
         "watch_video": "Conhece a UpSpeech",
         "watch_video_description": "Um tour rápido pela app",
@@ -208,7 +207,6 @@
         },
         "journey": {
           "progress_title": "O teu percurso terapêutico",
-          "progress_content": "Esta é a tua jornada personalizada. Cada passo complementa o anterior.",
           "current_step_title": "Passo atual",
           "current_step_content": "É aqui que estás agora. Toca para começar.",
           "indicators_title": "Indicadores de progresso",

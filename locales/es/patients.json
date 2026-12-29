@@ -12,14 +12,12 @@
   },
   "invites_tab": {
     "no_invites": "No se han enviado invitaciones",
-    "no_invites_description": "Invita a un paciente para empezar",
     "no_active_invites": "Sin invitaciones activas",
     "no_active_invites_description": "Todas las invitaciones han sido utilizadas o han expirado",
     "for_child": "Para {{name}}"
   },
   "title": "Mis pacientes",
   "title_all": "Pacientes",
-  "subtitle": "Gestiona tus pacientes asignados y rastrea su progreso",
   "invite_patient": "Invitar paciente",
   "add_patient": "Crear cuenta",
   "add_new_patient": "Crear cuenta de paciente",
@@ -76,7 +74,6 @@
   },
   "empty_state": {
     "title": "Aún no hay pacientes",
-    "description": "Comienza agregando tu primer paciente",
     "what_appears": "Cada paciente que añadas tendrá una página con sus grabaciones, su progreso y tus notas."
   },
   "filters": {
@@ -143,7 +140,6 @@
   "quick_review": {
     "button_label": "Revisar práctica pendiente ({{count}})",
     "modal_title": "Revisión rápida",
-    "modal_description": "Revisa las prácticas pendientes y deja comentarios.",
     "progress_strip": "Práctica {{current}} de {{total}}",
     "last_practiced": "Última práctica: {{date}}",
     "feedback_label": "Nota sobre esta práctica",
@@ -616,7 +612,6 @@
     "empty": "Aún sin pacientes",
     "empty_he": "Aún sin pacientes",
     "empty_she": "Aún sin pacientes",
-    "empty_description": "Añade tu primer paciente para empezar.",
     "empty_what": "Cada paciente que añadas tendrá una página con sus grabaciones, su progreso y tus notas.",
     "no_results": "No se encontraron pacientes",
     "no_results_description": "Nada coincide con \"{{query}}\". Prueba otro nombre o borra la búsqueda.",

@@ -1,5 +1,4 @@
 {
-  "overview": "Overview of your speech analysis progress",
   "overview_patient": "What your therapist has set for you this week.",
   "overview_patient_named": "What {{therapist}} has set for you this week.",
   "overview_therapist": "Your caseload, and what is waiting for you.",
@@ -7,12 +6,6 @@
   "overview_owner": "Every organisation, and the activity across the platform.",
   "upload_subtitle": "Record a session and get a drafted report",
   "reports_subtitle": "Newest first.",
-  "users_subtitle": "Manage system users and permissions",
-  "analytics_subtitle": "View system-wide analytics and insights",
-  "patients_subtitle_therapist": "Manage your assigned patients and track their progress",
-  "patients_subtitle_admin": "Manage all patients in your organisation and track their progress",
-  "tenant_subtitle": "Configure your organisation settings",
-  "tenants_subtitle": "Manage all organisations in the system",
   "client": {
     "greeting_morning": "Good morning",
     "greeting_afternoon": "Good afternoon",
@@ -330,7 +323,6 @@
     "greeting_morning": "Good morning",
     "greeting_afternoon": "Good afternoon",
     "greeting_evening": "Good evening",
-    "subtitle": "Manage users, therapists and monitor your organisation's activity.",
     "stats": {
       "total_users": "Total users",
       "active_clients": "Active patients",
@@ -348,7 +340,6 @@
     "no_therapists": "No therapists found",
     "no_therapists_description": "No active therapist assignments",
     "last_30_days": "Last 30 days",
-    "no_recent_activity_description": "No recent activity to display",
     "no_recent_users_description": "No new users in this period",
     "system_management": "System management",
     "actions": {
@@ -368,7 +359,6 @@
   },
   "owner_dashboard": {
     "title": "Owner panel, global system",
-    "subtitle": "Monitor all tenants, users and UpSpeech system activity.",
     "status": {
       "healthy": "Healthy",
       "warning": "Warning",
@@ -392,14 +382,11 @@
       "all_reports_description": "Complete system"
     },
     "tenant_activity": "Activity by tenant",
-    "tenant_activity_description": "Detailed metrics by tenant will appear here.",
     "system_monitoring": "System monitoring",
-    "system_monitoring_description": "Service status and performance metrics.",
     "view_detailed_analytics": "View detailed analytics",
     "processing_queue": "Processing queue",
     "storage_usage": "Storage usage",
     "no_tenant_activity": "No tenant activity",
-    "no_tenant_activity_description": "No tenant activity to display",
     "system_settings": "System settings",
     "view_system_details": "View system details",
     "users": "users",
@@ -461,7 +448,6 @@
       "other": "Caregiver"
     },
     "coach_title": "You're the coach",
-    "coach_body": "Three things worth knowing before the first session.",
     "coach_time_title": "5 to 10 minutes a day",
     "coach_time_body": "A few minutes a day works better than one long session.",
     "coach_guilt_title": "Easy to forget",

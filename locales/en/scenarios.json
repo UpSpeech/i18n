@@ -64,14 +64,12 @@
   "objectives_in_call_hint": "Speak naturally. The AI will guide you toward your objectives.",
   "tab": {
     "title": "Scenario practice",
-    "subtitle": "Practise real-world conversations, with no pressure",
     "browseCategories": "Browse categories",
     "quickStart": "Quick start templates",
     "yourSessions": "Your sessions",
     "newScenario": "New scenario",
     "showAll": "Show all",
     "noSessionsTitle": "No scenarios yet",
-    "noSessionsDescription": "Start practising real-world conversations by creating your first scenario",
     "startPracticing": "Start practising",
     "scenariosCount": "{{count}} scenarios",
     "scenariosCount_one": "{{count}} scenario"
@@ -131,7 +129,6 @@
     "defaultTitle": "Scenario practice",
     "objectivesHeading": "What you'll practise",
     "modeHeading": "How you'd like to speak",
-    "modeHelper": "You can change this any time.",
     "modeGuided": {
       "label": "Guided",
       "description": "Start and stop whenever you want.",
@@ -302,7 +299,6 @@
     "objectives_met": "goals",
     "recordingTooShort": "Recording too short. Record at least 1 second.",
     "session_complete": "Session complete",
-    "session_complete_subtitle": "Review your performance below.",
     "turns_count": "{{count}} turns",
     "turns_count_one": "{{count}} turn",
     "ambientMute": "Mute background sound",
@@ -400,7 +396,6 @@
     "languageHelperText": "Language for speech and responses",
     "selectCategory": "Select a category (optional)",
     "categoryLabel": "Scenario category",
-    "categoryHelperText": "Choose a category to guide the conversation",
     "descriptionLabel": "Scenario description",
     "descriptionHelperText": "Example: 'I'm calling to schedule a doctor's appointment. I need to describe my symptoms and ask about available times.'",
     "descriptionPlaceholder": "Describe the scenario you want to practise...",
@@ -464,7 +459,6 @@
   },
   "submissions": {
     "page_title": "Scenario submissions",
-    "page_subtitle": "Review patient scenario practice sessions",
     "filter_title": "Filter scenarios",
     "empty_title": "No scenario sessions yet",
     "empty_description": "Assign scenarios to patients to get started.",

@@ -180,7 +180,6 @@
     "title_caregiver": "A reminder to practise with {{child}}",
     "body": "One reminder a day, at a time you pick.",
     "body_caregiver": "One reminder a day, at a time that suits you both.",
-    "change_later": "You can change this any time in Settings.",
     "enable": "Turn on reminders",
     "title_clinician": "Turn on notifications?",
     "body_clinician": "We'll tell you when a recording is waiting for your review or a patient has stopped practising.",

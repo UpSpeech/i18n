@@ -1,6 +1,5 @@
 {
   "title": "Pilot control room",
-  "subtitle": "Operational dashboard for monitoring pilot engagement",
   "select_tenant": "Select a tenant to view pilot data",
   "no_pilot_patients": "No patients are enrolled in the pilot for this tenant.",
   "key_metrics": {
@@ -81,7 +80,6 @@
   },
   "enrollment": {
     "title": "Pilot enrolment",
-    "subtitle": "Toggle which users participate in the pilot",
     "name": "Name",
     "email": "Email",
     "role": "Role",
@@ -373,7 +371,6 @@
     },
     "dau": {
       "title": "Daily active users",
-      "subtitle": "Number of users active per day",
       "y_label": "Users",
       "info": "Number of unique patients who recorded an exercise or completed a quiz exercise on each calendar day. Helps identify usage patterns (weekday vs weekend trends) and spot sudden drops in engagement. Each patient is counted only once per day regardless of how many activities they completed."
     },
@@ -488,7 +485,6 @@
       "arms_value": "{{intervention}} intervention · {{control}} control",
       "bullet_archive": "This pilot moves to Past pilots (read-only).",
       "bullet_freeze": "Metrics freeze to this window; later activity is excluded.",
-      "bullet_restart": "You can start a new pilot afterwards.",
       "cancel": "Cancel",
       "confirm": "End & archive",
       "date_hint": "Can be a past date to close a pilot you forgot to end.",

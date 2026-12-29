@@ -1,6 +1,5 @@
 {
   "page_title": "Acessos especiais",
-  "page_subtitle": "Conceder permissões adicionais a terapeutas individuais para além do perfil padrão.",
   "permissions": {
     "control_room_access": {
       "title": "Acesso à revisão de gravações",

@@ -101,10 +101,6 @@
     "keep": "phone"
   },
   "journey_paused_child": "learning_path.paused_child",
-  "journey_paused_reassurance": {
-    "to": "learning_path.paused_reassurance",
-    "keep": "phone"
-  },
   "journey_current": "learning_path.step_status.current",
   "journey_step_occurrence": "learning_path.step_occurrence",
   "journey_up_next": "learning_path.up_next",
@@ -206,7 +202,6 @@
   "step_completed_itself": "learning_path.step_completed_itself",
   "step_completed_itself_caregiver": "learning_path.step_completed_itself_caregiver",
   "acknowledgment_step_complete": "learning_path.acknowledgment.practice_recorded",
-  "acknowledgment_step_subtitle": "learning_path.acknowledgment.step_subtitle",
   "acknowledgment_step_done": "learning_path.acknowledgment.step_complete",
   "step_saved_title": "learning_path.phase.saved_title",
   "step_saved_back": "learning_path.back_to_journey",

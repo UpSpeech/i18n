@@ -17,7 +17,6 @@
     "edit_user": "Edit user",
     "delete_user": "Delete user",
     "update_user": "Update user",
-    "no_users_description": "Start by creating your first user.",
     "delete_confirmation": "Delete {{name}}? This action cannot be undone.",
     "invite_user": "Invite user",
     "add_user": "Add user",

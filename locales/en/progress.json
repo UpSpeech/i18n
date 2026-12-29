@@ -12,7 +12,6 @@
     "message": "We could not load the patient's progress. Try again."
   },
   "patient_progress": "Patient progress",
-  "view_patient_metrics": "View patient metrics and trends",
   "learning_path": {
     "title": "Learning path progress",
     "view_details": "View details",

@@ -305,7 +305,6 @@
     "see_results": "See results",
     "correct": "Correct",
     "incorrect": "Not quite",
-    "encouragement": "Take your time. This is about learning.",
     "results": {
       "title": "Quiz complete",
       "score": "You got {{correct}} out of {{total}} correct",
@@ -327,7 +326,6 @@
     "try_again": "Review & practice again",
     "no_questions": "No quiz questions configured for this step.",
     "question_of": "Question {{current}} of {{total}}",
-    "exercise_quiz_encouragement": "Take your time, there's no rush.",
     "pick_answer": "Pick an answer first."
   }
 }

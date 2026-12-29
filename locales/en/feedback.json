@@ -11,7 +11,6 @@
   "voteChanged": "Vote changed",
   "wasReportHelpful": "Was this report helpful?",
   "page_title": "Feedback management",
-  "page_description": "Manage all feedback submissions across the platform",
   "navigation": {
     "general_feedback": "General feedback",
     "general_feedback_short": "General",

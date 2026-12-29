@@ -180,7 +180,6 @@
     "title_caregiver": "Un recordatorio para practicar con {{child}}",
     "body": "Un recordatorio al día, a la hora que elijas.",
     "body_caregiver": "Un recordatorio al día, a la hora que mejor os venga.",
-    "change_later": "Puedes cambiarlo cuando quieras en Configuración.",
     "enable": "Activar recordatorios",
     "title_clinician": "¿Activar notificaciones?",
     "body_clinician": "Te avisamos cuando una grabación espera tu revisión o cuando un paciente deja de practicar.",

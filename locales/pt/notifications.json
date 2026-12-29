@@ -183,7 +183,6 @@
     "title_caregiver": "Um lembrete para praticar com {{child, o}}",
     "body": "Um lembrete por dia, à hora que escolheres.",
     "body_caregiver": "Um lembrete por dia, à hora que vos der mais jeito.",
-    "change_later": "Podes mudar isto a qualquer altura nas Definições.",
     "enable": "Ativar lembretes",
     "title_clinician": "Ativar notificações?",
     "body_clinician": "Avisamos-te quando uma gravação está à espera da tua revisão ou quando um paciente deixa de praticar.",

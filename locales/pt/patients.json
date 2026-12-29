@@ -12,14 +12,12 @@
   },
   "invites_tab": {
     "no_invites": "Nenhum convite enviado",
-    "no_invites_description": "Convide um paciente para começar",
     "no_active_invites": "Sem convites ativos",
     "no_active_invites_description": "Todos os convites foram utilizados ou expiraram",
     "for_child": "Para {{name}}"
   },
   "title": "Os meus pacientes",
   "title_all": "Pacientes",
-  "subtitle": "Gere os teus pacientes atribuídos e acompanha o progresso",
   "invite_patient": "Convidar paciente",
   "add_patient": "Criar conta",
   "add_new_patient": "Criar conta de paciente",
@@ -76,7 +74,6 @@
   },
   "empty_state": {
     "title": "Ainda sem pacientes",
-    "description": "Começa por adicionar o teu primeiro paciente",
     "what_appears": "Cada paciente que adicionares terá uma página com as gravações, o progresso e as tuas notas."
   },
   "filters": {
@@ -143,7 +140,6 @@
   "quick_review": {
     "button_label": "Rever treino pendente ({{count}})",
     "modal_title": "Revisão rápida",
-    "modal_description": "Percorre os treinos pendentes e deixa feedback.",
     "progress_strip": "Treino {{current}} de {{total}}",
     "last_practiced": "Último treino: {{date}}",
     "feedback_label": "Nota sobre este treino",
@@ -622,7 +618,6 @@
     "empty": "Ainda sem pacientes",
     "empty_he": "Ainda sem pacientes",
     "empty_she": "Ainda sem pacientes",
-    "empty_description": "Adiciona o teu primeiro paciente para começar.",
     "empty_what": "Cada paciente que adicionares terá uma página com as gravações, o progresso e as tuas notas.",
     "no_results": "Nenhum paciente encontrado",
     "no_results_description": "Nada corresponde a \"{{query}}\". Tenta outro nome ou limpa a pesquisa.",

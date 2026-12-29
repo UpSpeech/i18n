@@ -43,8 +43,6 @@
   "my_exercises": {
     "subtitle": "Pratica exercícios atribuídos pelo teu terapeuta",
     "subtitle_named": "Pratica exercícios atribuídos {{therapist, por}}",
-    "subtitle_therapist": "Acompanha os exercícios que atribuíste aos teus pacientes",
-    "subtitle_admin": "Monitoriza todas as atribuições de exercícios na tua organização",
     "no_exercises": "Ainda sem exercícios atribuídos",
     "no_active_exercises": "Não tens exercícios ativos.",
     "no_active_exercises_therapist": "Nenhuma atribuição encontrada. Atribui exercícios na Biblioteca de exercícios.",
@@ -275,7 +273,6 @@
     "expected_completions_label": "Conclusões esperadas",
     "expected_completions_helper": "Quantas vezes o paciente deve completar este exercício? (Uma por dia)",
     "assign_daily_exercise": "Atribuir exercício diário",
-    "assignment_description": "Criar uma atribuição de exercício diário para o(s) teu(s) paciente(s)",
     "select_all": "Selecionar tudo",
     "selected_count": "{{selected}}/{{total}} selecionados",
     "selected_patient": "Paciente selecionado",
@@ -369,7 +366,6 @@
       "select_patient": "Seleciona pelo menos um paciente",
       "start_date_required": "A data de início é obrigatória"
     },
-    "subtitle": "Exercícios de prática diária para os teus pacientes",
     "assignment_partial_failure": "Não foi possível criar algumas atribuições: {{names}}. As restantes foram atribuídas. Tenta de novo para enviar só estas."
   },
   "completion": {
@@ -512,12 +508,10 @@
         "description": "Assiste a este vídeo do início ao fim. Repara como a fala flui naturalmente e como surgem momentos de gaguez. Não há nada para fazer ainda, apenas observa com curiosidade.",
         "continue": "Continuar",
         "continue_he": "Estou pronto para continuar",
-        "continue_she": "Estou pronta para continuar",
-        "revisit_hint": "Podes voltar a rever a qualquer momento."
+        "continue_she": "Estou pronta para continuar"
       },
       "identify_primary": {
         "description": "Reproduz o vídeo e toca num botão sempre que notares uma disfluência primária.",
-        "tip": "Não faz mal falhar algumas. Isto é sobre construir consciência, não perfeição.",
         "empty": "Reproduz o vídeo e marca o que notares.",
         "continue": "Continuar para classificação",
         "submit": "Concluir identificação"
@@ -879,7 +873,6 @@
     "truncated": "A mostrar {{scanned}} dos teus pacientes. {{missing}} não estão nesta lista. Escolhe um paciente para veres tudo o que lhe diz respeito.",
     "all_patients": "Todos os pacientes",
     "page_title": "Submissões",
-    "page_subtitle": "Revê todas as submissões dos pacientes em exercícios, cenários e avaliações",
     "filter_title": "Filtrar submissões",
     "select_patient": "Seleciona um paciente",
     "select_patient_description": "Escolhe um paciente para ver as submissões",

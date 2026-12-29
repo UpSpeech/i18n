@@ -83,7 +83,6 @@
   },
   "patient_progress": {
     "page_title": "Tus registros",
-    "page_subtitle": "Cómo te has sentido al hablar con el tiempo",
     "card": {
       "title": "Tus registros",
       "see_all": "Ver tus registros",

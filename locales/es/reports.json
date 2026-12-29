@@ -117,7 +117,6 @@
     "adding": "Agregando...",
     "add_note": "Agregar nota",
     "no_notes_yet": "Aún no hay notas.",
-    "add_first_note": "Agrega la primera nota arriba.",
     "user": "Usuario",
     "at": "en"
   },
@@ -133,7 +132,6 @@
   },
   "view_page": {
     "assign_to_patient_title": "Asignar informe al paciente",
-    "assign_to_patient_description": "Cambiar a qué paciente está asignado este informe",
     "loading_report": "Cargando informe...",
     "back_to_reports": "Volver a informes",
     "edit_report": "Editar informe",

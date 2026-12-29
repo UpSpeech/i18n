@@ -17,7 +17,6 @@
     "edit_user": "Editar usuario",
     "delete_user": "Eliminar usuario",
     "update_user": "Actualizar usuario",
-    "no_users_description": "Comienza creando tu primer usuario.",
     "delete_confirmation": "¿Eliminar a {{name}}? Esta acción no se puede deshacer.",
     "invite_user": "Invitar usuario",
     "add_user": "Agregar usuario",

@@ -112,7 +112,6 @@
   "exercise_quiz_try_again": "quiz.ui.try_again",
   "exercise_quiz_no_questions": "quiz.ui.no_questions",
   "exercise_quiz_question_of": "quiz.ui.question_of",
-  "exercise_quiz_encouragement": "quiz.ui.exercise_quiz_encouragement",
   "exercise_quiz_true": "quiz.ui.true",
   "exercise_quiz_false": "quiz.ui.false",
   "exercise_quiz_check_answer": "quiz.ui.check_answer",

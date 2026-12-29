@@ -1,5 +1,4 @@
 {
-  "page_subtitle": "Ver e gerir todos os convites da plataforma",
   "total": "Total de convites",
   "valid": "Válidos",
   "used": "Utilizados",
@@ -11,7 +10,6 @@
   "send_invite": "Enviar convite",
   "invite_sent": "Convite enviado para {{email}}",
   "no_invites": "Sem convites",
-  "no_invites_description": "Envia um convite para começar",
   "copy_link": "Copiar link",
   "revoke": "Revogar",
   "revoke_title": "Revogar convite",

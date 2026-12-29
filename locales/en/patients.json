@@ -12,14 +12,12 @@
   },
   "invites_tab": {
     "no_invites": "No invites sent",
-    "no_invites_description": "Invite a patient to get started",
     "no_active_invites": "No active invites",
     "no_active_invites_description": "All invites have been used or expired",
     "for_child": "For {{name}}"
   },
   "title": "My patients",
   "title_all": "Patients",
-  "subtitle": "Manage your assigned patients and track their progress",
   "invite_patient": "Invite patient",
   "add_patient": "Create account",
   "add_new_patient": "Create patient account",
@@ -79,7 +77,6 @@
   },
   "empty_state": {
     "title": "No patients yet",
-    "description": "Get started by adding your first patient",
     "what_appears": "Each patient you add gets a page for their recordings, progress and your notes."
   },
   "filters": {
@@ -143,7 +140,6 @@
   "quick_review": {
     "button_label": "Review pending practice ({{count}})",
     "modal_title": "Quick review",
-    "modal_description": "Step through pending practice and send feedback.",
     "progress_strip": "Practice {{current}} of {{total}}",
     "last_practiced": "Last practised: {{date}}",
     "feedback_label": "Note on this practice",
@@ -616,7 +612,6 @@
     "empty": "No patients yet",
     "empty_he": "No patients yet",
     "empty_she": "No patients yet",
-    "empty_description": "Add your first patient to get started.",
     "empty_what": "Each patient you add gets a page for their recordings, progress and your notes.",
     "no_results": "No patients found",
     "no_results_description": "Nothing matches \"{{query}}\". Try another name, or clear the search.",

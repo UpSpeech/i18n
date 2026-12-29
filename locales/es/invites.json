@@ -1,5 +1,4 @@
 {
-  "page_subtitle": "Ver y gestionar todos los códigos de invitación de la plataforma",
   "total": "Total de invitaciones",
   "valid": "Válidas",
   "used": "Utilizadas",
@@ -11,7 +10,6 @@
   "send_invite": "Enviar invitación",
   "invite_sent": "Invitación enviada a {{email}}",
   "no_invites": "Sin invitaciones",
-  "no_invites_description": "Envía una invitación para empezar",
   "copy_link": "Copiar enlace",
   "revoke": "Revocar",
   "revoke_title": "Revocar invitación",
