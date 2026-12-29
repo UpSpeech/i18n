@@ -90,7 +90,7 @@
     "play_selection": "Reproduzir seleção (P)",
     "stop_selection": "Parar seleção (P)",
     "shortcuts_hint": "Espaço reproduzir/pausar · ← → saltar 5s · M marcar início/fim · P reproduzir seleção · Arrastar sobre a onda para selecionar · Esc cancelar",
-    "workflow_hint": "Prime M ou arrasta sobre a onda para marcar cada momento de gaguez, depois classifica-o.",
+    "workflow_hint": "Depois classifica cada momento: comportamento principal, comportamentos secundários e tensão.",
     "no_end_time": ", prime M para definir o tempo final",
     "start_time": "Tempo inicial",
     "reviewing_as": "A rever como {{name}}",

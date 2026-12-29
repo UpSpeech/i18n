@@ -90,7 +90,7 @@
     "play_selection": "Reproducir selección (P)",
     "stop_selection": "Detener selección (P)",
     "shortcuts_hint": "Espacio reproducir/pausar · ← → saltar 5s · M marcar inicio/fin · P reproducir selección · Arrastrar sobre la onda para seleccionar · Esc cancelar",
-    "workflow_hint": "Pulsa M o arrastra sobre la onda para marcar cada momento de tartamudeo, luego clasifícalo.",
+    "workflow_hint": "Luego clasifica cada momento: comportamiento principal, comportamientos secundarios y tensión.",
     "no_end_time": ", pulsa M para establecer el tiempo final",
     "start_time": "Tiempo inicial",
     "reviewing_as": "Revisando como {{name}}",

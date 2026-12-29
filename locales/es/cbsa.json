@@ -63,7 +63,7 @@
     "onboarding_assessment": "Evaluación inicial",
     "weekly_assessment": "Check-in semanal",
     "no_assessments": "Ninguna evaluación completada",
-    "no_assessments_description": "Aparecen cuando el paciente complete su primer check-in.",
+    "no_assessments_description": "Las evaluaciones aparecen cuando el paciente complete su primer check-in.",
     "total_assessments": "Total",
     "average_severity": "Severidad promedio",
     "latest_score": "Última puntuación",

@@ -63,7 +63,7 @@
     "onboarding_assessment": "Avaliação inicial",
     "weekly_assessment": "Check-in semanal",
     "no_assessments": "Nenhuma avaliação completada",
-    "no_assessments_description": "Aparecem quando o paciente completar o primeiro check-in.",
+    "no_assessments_description": "As avaliações aparecem quando o paciente completar o primeiro check-in.",
     "total_assessments": "Total",
     "average_severity": "Severidade média",
     "latest_score": "Última pontuação",
@@ -107,7 +107,7 @@
     "error_title": "Não conseguimos carregar os teus registos",
     "error_description": "Tenta novamente daqui a pouco.",
     "empty_title": "Ainda sem registos",
-    "empty_description": "Aparecem depois do teu primeiro registo semanal."
+    "empty_description": "O teu progresso aparece depois do primeiro registo semanal."
   },
   "submit_success": "Avaliação submetida.",
   "submit_error": "Falha ao submeter avaliação. Tenta novamente.",

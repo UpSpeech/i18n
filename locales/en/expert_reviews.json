@@ -90,7 +90,7 @@
     "play_selection": "Play selection (P)",
     "stop_selection": "Stop selection (P)",
     "shortcuts_hint": "Space play/pause · ← → seek 5s · M mark start/end · P play selection · Drag on waveform to select · Esc cancel",
-    "workflow_hint": "Press M or drag on the waveform to mark each stuttering moment, then classify it.",
+    "workflow_hint": "Then classify each moment: core behaviour, secondary behaviours and tension.",
     "no_end_time": ", press M to set end time",
     "start_time": "Start time",
     "reviewing_as": "Reviewing as {{name}}",
