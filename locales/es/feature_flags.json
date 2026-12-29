@@ -57,7 +57,7 @@
   },
   "system_tenant": {
     "title": "Funcionalidades globales",
-    "description": "Estás viendo la organización del sistema. Usa los controles a continuación para establecer anulaciones globales que afectan a <strong>todas las organizaciones</strong> a la vez."
+    "description": "Las anulaciones globales establecidas aquí afectan a <strong>todas las organizaciones</strong>."
   },
   "global_override": {
     "title": "Anulación global (afecta a todas las organizaciones)",
@@ -74,7 +74,7 @@
   },
   "warning": {
     "global_override_active": "Anulación global activa",
-    "global_override_description": "Esta funcionalidad está <strong>globalmente {{status}}</strong> para todas las organizaciones. Las configuraciones específicas de la organización se ignoran. Ve a la organización <strong>Sistema (Propietarios de la Plataforma)</strong> para cambiar la anulación global."
+    "global_override_description": "Esta funcionalidad está <strong>globalmente {{status}}</strong>. Cambia la anulación global en la organización <strong>Sistema (Propietarios de la Plataforma)</strong>."
   },
   "success": {
     "flag_enabled": "Funcionalidad \"{{key}}\" activada",

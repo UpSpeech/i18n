@@ -7,7 +7,7 @@
   "search_placeholder": "Procurar ajuda...",
   "video_library": "Biblioteca de vídeos",
   "faq_title": "Perguntas frequentes",
-  "no_results": "Nenhum resultado encontrado. Tenta um termo de pesquisa diferente.",
+  "no_results": "Nenhum resultado. Tenta outro termo.",
   "show_more_videos": "Mostrar mais vídeos",
   "show_less": "Mostrar menos",
   "more": "mais",
@@ -119,7 +119,7 @@
     },
     "what_are_learning_paths": {
       "question": "O que são percursos de aprendizagem?",
-      "answer": "Os percursos de aprendizagem são programas terapêuticos estruturados com marcos. Cada marco contém múltiplos passos com diferentes tipos de exercícios (prática padrão, cenários, questionários, reflexões e modelagem). Os pacientes seguem o percurso sequencialmente, e os terapeutas controlam quando os passos são completados ou saltados."
+      "answer": "Os percursos de aprendizagem são programas terapêuticos estruturados com marcos. Cada marco contém vários passos com diferentes tipos de exercícios (prática padrão, cenários, questionários, reflexões e modelação). Os pacientes seguem o percurso por ordem e os terapeutas controlam quando os passos são concluídos ou saltados."
     },
     "learning_path_progression": {
       "question": "Como funciona a progressão num percurso de aprendizagem?",
@@ -131,7 +131,7 @@
     },
     "exercise_types": {
       "question": "Que tipos de exercícios estão disponíveis?",
-      "answer": "Existem dois tipos principais. Mini jogos são exercícios de prática diária atribuídos pelo teu terapeuta que completas em casa, com rastreamento de sequências. Cenários de IA permitem praticar conversas da vida real (entrevistas de emprego, telefonemas, etc.) com um parceiro de IA."
+      "answer": "Existem dois tipos principais. Mini jogos são exercícios de prática diária atribuídos pelo teu terapeuta, que completas em casa e contam para a tua sequência. Cenários de IA permitem praticar conversas da vida real (entrevistas de emprego, telefonemas, etc.) com um parceiro de IA."
     },
     "complete_daily_exercise": {
       "question": "Como completo um exercício diário?",
@@ -151,7 +151,7 @@
     },
     "what_are_scenarios": {
       "question": "O que são cenários de prática com IA?",
-      "answer": "Os cenários de IA permitem-te praticar conversas da vida real num ambiente seguro. Podes praticar situações como entrevistas de emprego, telefonemas, pedir comida, consultas médicas, falar em público e muito mais. A IA responde com naturalidade e tu usas as tuas técnicas de fluência enquanto falas."
+      "answer": "Os cenários de IA permitem-te praticar conversas da vida real, como entrevistas de emprego, telefonemas, pedir comida, consultas médicas ou falar em público. A IA responde com naturalidade e tu usas as tuas técnicas de fluência enquanto falas."
     },
     "how_scenarios_work": {
       "question": "Como funcionam os cenários de IA?",
@@ -175,7 +175,7 @@
     },
     "disfluency_annotations": {
       "question": "O que são anotações de disfluência?",
-      "answer": "As anotações de disfluência marcam momentos específicos numa gravação onde ocorrem perturbações na fala. Podes anotar repetições, prolongamentos, bloqueios, comportamentos de fuga, comportamentos de evitamento e padrões de início/adiamento. Cada anotação tem marcação temporal do momento exato na gravação, por isso os padrões ficam visíveis ao longo do tempo."
+      "answer": "As anotações de disfluência marcam momentos de perturbação na fala: repetições, prolongamentos, bloqueios, comportamentos de fuga, evitamento e iniciadores/adiamentos. Cada anotação regista o instante exato na gravação."
     },
     "technique_annotations": {
       "question": "O que são anotações de técnica?",
@@ -191,7 +191,7 @@
     },
     "accept_invite": {
       "question": "Como me junto à organização do meu terapeuta?",
-      "answer": "O teu terapeuta enviará um convite por email com um link. Clica no link para criares a tua conta e serás automaticamente vinculado ao teu terapeuta. Os links de convite expiram após 7 dias, por isso regista-te antes disso."
+      "answer": "O teu terapeuta envia-te um convite por email com um link. Clica no link para criares a tua conta, que fica ligada ao teu terapeuta. Os links de convite expiram após 7 dias."
     },
     "therapist_add_patient": {
       "question": "Como adiciono pacientes como terapeuta?",
@@ -199,11 +199,11 @@
     },
     "therapist_visibility": {
       "question": "O que o meu terapeuta pode ver sobre o meu progresso?",
-      "answer": "O teu terapeuta pode ver os teus exercícios completados, sequências de exercícios, gravações de prática, anotações de disfluência e técnica, progresso no percurso de aprendizagem e estatísticas gerais de atividade. Não podem ver a tua palavra-passe de conta."
+      "answer": "O teu terapeuta vê os teus exercícios concluídos, sequências, gravações de prática, anotações, progresso no percurso e estatísticas de atividade. Não vê a tua palavra-passe."
     },
     "view_progress": {
       "question": "Onde posso acompanhar o meu progresso?",
-      "answer": "O teu Painel mostra uma visão geral da tua atividade, sequências e exercícios recentes. A página de Atribuições rastreia as tuas conclusões de exercícios e prazos. A Minha Jornada mostra o teu progresso no percurso de aprendizagem ao longo dos marcos. Os terapeutas podem ver o progresso detalhado dos pacientes na página Pacientes."
+      "answer": "No Painel, vê a atividade, as sequências e os exercícios recentes. Em Atribuições, consulta os exercícios concluídos e os prazos. Em A Minha Jornada, vê o progresso por marco. Os terapeutas consultam os detalhes em Pacientes."
     },
     "view_recordings_reports": {
       "question": "Onde posso ver as minhas gravações e relatórios?",
@@ -235,7 +235,7 @@
     },
     "support": {
       "question": "Como contacto o suporte?",
-      "answer": "Envia-nos um email para support@upspeech.com ou usa o botão Enviar email ao suporte abaixo. Normalmente respondemos em 24 horas."
+      "answer": "Envia um email para support@upspeech.app. Normalmente respondemos em 24 horas."
     },
     "expert_reviews": {
       "question": "O que são as Revisões de gravações?",
@@ -362,7 +362,7 @@
         "3": "Confirma o idioma e como vais gravar, depois continua.",
         "4": "Escolhe o modo guiado e começa.",
         "5": "Lê o resumo e começa a conversa.",
-        "6": "A outra pessoa fala primeiro, por isso ouve-a.",
+        "6": "Ouve primeiro a outra pessoa.",
         "7": "Clica para começar a responder.",
         "8": "Diz a tua resposta e clica de novo para a enviar.",
         "9": "Abre o Chat para ler a conversa.",
@@ -679,12 +679,12 @@
   "sections": {
     "title": "Centro de ajuda",
     "getting_started": "Começar",
-    "getting_started_body": "Boas-vindas à UpSpeech! O teu terapeuta irá atribuir exercícios e configurar o teu percurso de aprendizagem. Começa por verificar o separador Início para os exercícios de hoje.",
-    "getting_started_body_he": "Bem-vindo à UpSpeech! O teu terapeuta irá atribuir exercícios e configurar o teu percurso de aprendizagem. Começa por verificar o separador Início para os exercícios de hoje.",
-    "getting_started_body_she": "Bem-vinda à UpSpeech! O teu terapeuta irá atribuir exercícios e configurar o teu percurso de aprendizagem. Começa por verificar o separador Início para os exercícios de hoje.",
-    "getting_started_body_named": "Boas-vindas à UpSpeech! {{therapist, o_start}} irá atribuir exercícios e configurar o teu percurso de aprendizagem. Começa por verificar o separador Início para os exercícios de hoje.",
-    "getting_started_body_named_he": "Bem-vindo à UpSpeech! {{therapist, o_start}} irá atribuir exercícios e configurar o teu percurso de aprendizagem. Começa por verificar o separador Início para os exercícios de hoje.",
-    "getting_started_body_named_she": "Bem-vinda à UpSpeech! {{therapist, o_start}} irá atribuir exercícios e configurar o teu percurso de aprendizagem. Começa por verificar o separador Início para os exercícios de hoje.",
+    "getting_started_body": "O teu terapeuta atribui os exercícios e configura o teu percurso de aprendizagem. Os exercícios de hoje estão no separador Início.",
+    "getting_started_body_he": "O teu terapeuta atribui os exercícios e configura o teu percurso de aprendizagem. Os exercícios de hoje estão no separador Início.",
+    "getting_started_body_she": "O teu terapeuta atribui os exercícios e configura o teu percurso de aprendizagem. Os exercícios de hoje estão no separador Início.",
+    "getting_started_body_named": "{{therapist, o_start}} atribui os exercícios e configura o teu percurso de aprendizagem. Os exercícios de hoje estão no separador Início.",
+    "getting_started_body_named_he": "{{therapist, o_start}} atribui os exercícios e configura o teu percurso de aprendizagem. Os exercícios de hoje estão no separador Início.",
+    "getting_started_body_named_she": "{{therapist, o_start}} atribui os exercícios e configura o teu percurso de aprendizagem. Os exercícios de hoje estão no separador Início.",
     "exercises": "Como funcionam os exercícios?",
     "exercises_body": "Cada exercício faz parte do teu percurso de aprendizagem. Toca num passo para ver os seus exercícios e depois toca num exercício para começar. Alguns exercícios envolvem gravar áudio ou vídeo. Concede permissões de câmara e microfone quando solicitado.",
     "recordings": "Gravações e carregamentos",
@@ -693,7 +693,7 @@
     "progress_body": "O teu progresso é mostrado no separador Início (taxa de conclusão, sequência) e no separador Jornada (cronologia de marcos). O teu terapeuta pode ver o teu progresso e fornecer feedback.",
     "progress_body_named": "O teu progresso é mostrado no separador Início (taxa de conclusão, sequência) e no separador Jornada (cronologia de marcos). {{therapist, o_start}} pode ver o teu progresso e fornecer feedback.",
     "practice": "Prática independente",
-    "practice_body": "O separador Praticar permite fazer prática extra fora do teu percurso de aprendizagem. Navega pelos exercícios por técnica e pratica ao teu próprio ritmo.",
+    "practice_body": "O separador Praticar tem exercícios extra fora do teu percurso, organizados por técnica.",
     "notifications": "Notificações",
     "notifications_body": "Ativa as notificações push para receberes lembretes sobre novos exercícios, feedback do terapeuta e sequências de prática. Podes gerir as permissões de notificação nas definições do dispositivo.",
     "account": "Conta e definições",

@@ -13,7 +13,7 @@
     "read_only_label": "Read-only mode",
     "read_only_description": "You can browse but cannot make any changes",
     "read_write_description": "Changes will be saved permanently",
-    "read_write_warning": "Changes made in read-write mode will persist and cannot be rolled back. Use with caution.",
+    "read_write_warning": "Changes made in this mode will persist and cannot be rolled back.",
     "confirm": "Start impersonation",
     "starting": "Starting...",
     "cancel": "Cancel"

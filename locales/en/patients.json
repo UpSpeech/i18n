@@ -41,7 +41,7 @@
     "consistency": "Consistency",
     "activity_window": "(last 7 days)",
     "consistency_window": "(last 30 days)",
-    "activity_help": "How many days the patient practised in the last 7 days. Measures recent activity.",
+    "activity_help": "How many of the last 7 days the patient practised.",
     "consistency_help": "How regularly the patient practised over the last 30 days. Time since their last session counts against the score.",
     "activity_days": "{{days}}/7 days",
     "learning_path": "Learning path",
@@ -118,7 +118,7 @@
     "password_strength": "Password must contain at least one letter and one number",
     "passwords_must_match": "Passwords must match",
     "submit": "Create account",
-    "success": "Patient account created!",
+    "success": "Patient account created",
     "failed": "Failed to create patient. Please try again."
   },
   "invite_modal": {
@@ -132,13 +132,13 @@
     "revoke": "Revoke",
     "close": "Close"
   },
-  "delete_confirmation": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+  "delete_confirmation": "Delete {{name}}? This action cannot be undone.",
   "invitation_sent": "Invitation",
   "entity_invitation": "Invitation",
   "entity_invite_link": "Invite link",
   "entity_patient": "Patient",
   "errors": {
-    "revoke_failed": "Failed to revoke invite. Please try again."
+    "revoke_failed": "Failed to revoke invite. Try again."
   },
   "quick_review": {
     "button_label": "Review pending practice ({{count}})",
@@ -199,7 +199,7 @@
     },
     "finish_error": "Could not send feedback. Please try again.",
     "save_error": "Could not save feedback. Please try again.",
-    "save_success": "Saved, but not sent yet. The patient gets it when you finish and notify.",
+    "save_success": "Saved, not sent yet. The patient gets it when you finish and notify.",
     "success_toast": "Feedback sent and patient notified.",
     "success_toast_no_notify": "Feedback saved. Notification is currently disabled.",
     "save_and_continue": "Save and continue",
@@ -272,7 +272,7 @@
     "empty_description_named": "{{therapist}} leaves notes after watching a practice.",
     "empty_action": "Go to your journey",
     "error_title": "Could not load feedback",
-    "load_error": "Something went wrong. Try refreshing the page.",
+    "load_error": "Try refreshing the page.",
     "view_step": "View step",
     "message_from": "Message from {{name}}",
     "first_recording": "Your first recording",
@@ -319,10 +319,10 @@
     "monologue": "Monologue",
     "no_recording": "No recording available",
     "empty_title": "No assessments yet",
-    "empty_description": "Speech assessments will appear here once this patient completes one.",
+    "empty_description": "They appear once this patient completes one.",
     "title": "Speech assessments",
     "empty": "No assessments found",
-    "empty_hint": "Speech assessments will appear here once this patient records one.",
+    "empty_hint": "They appear once this patient records one.",
     "view": "View assessments"
   },
   "add_wizard": {
@@ -399,11 +399,11 @@
       "progress": "Child {{current}} of {{total}}"
     },
     "empty": {
-      "body_rule": "They will be asked to complete it the next time they sign in.",
+      "body_rule": "The patient completes it the next time they sign in.",
       "remind": "Send a reminder",
       "remind_named": "Remind {{name}}",
       "title": "The intake has not been completed yet",
-      "body": "Once it is, the answers arrive here as a pre-session brief. You will see it before you walk into the room."
+      "body": "Once it is, the answers arrive here as a pre-session brief."
     },
     "badge": {
       "self_completed": "Self-completed",
@@ -435,8 +435,8 @@
       "done_body": "Thank you. Your therapist reads this before your next session.",
       "done_body_named": "Thank you. {{therapist}} reads this before your next session.",
       "filing": "Saving your answers",
-      "file_failed": "Your answers did not reach us. Please contact your therapist, and do not close this tab: what you said is still here.",
-      "file_failed_named": "Your answers did not reach us. Please contact {{therapist}}, and do not close this tab: what you said is still here.",
+      "file_failed": "Your answers did not reach us and are still in this tab. Do not close it, and contact your therapist.",
+      "file_failed_named": "Your answers did not reach us and are still in this tab. Do not close it, and contact {{therapist}}.",
       "resume_failed": "We could not pick your interview back up. Try again in a moment.",
       "resume_retry": "Try again",
       "send_failed": "That did not go through. Try again in a moment.",
@@ -489,7 +489,7 @@
     "linked": "Linked",
     "unlink": "Unlink",
     "unlink_title": "Unlink {{caregiver}} from {{child}}?",
-    "unlink_body": "{{caregiver}} will stop seeing {{child}}'s practice and can no longer run it. Nothing is deleted, and you can send a new request later.",
+    "unlink_body": "{{caregiver}} will stop seeing {{child}}'s practice and can no longer run it. Nothing is deleted.",
     "unlink_confirm": "Unlink",
     "unlink_error": "We could not unlink. Try again."
   },
@@ -613,9 +613,9 @@
     "refused": "The demo is not switched on for your clinic."
   },
   "list": {
-    "empty": "Ready to start?",
-    "empty_he": "Ready to start?",
-    "empty_she": "Ready to start?",
+    "empty": "No patients yet",
+    "empty_he": "No patients yet",
+    "empty_she": "No patients yet",
     "empty_description": "Add your first patient to get started.",
     "empty_what": "Each patient you add gets a page for their recordings, progress and your notes.",
     "no_results": "No patients found",

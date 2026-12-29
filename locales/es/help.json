@@ -7,7 +7,7 @@
   "search_placeholder": "Buscar ayuda...",
   "video_library": "Biblioteca de vídeos",
   "faq_title": "Preguntas frecuentes",
-  "no_results": "No se encontraron resultados. Intenta con otro término de búsqueda.",
+  "no_results": "Sin resultados. Intenta con otro término.",
   "show_more_videos": "Mostrar más vídeos",
   "show_less": "Mostrar menos",
   "more": "más",
@@ -119,7 +119,7 @@
     },
     "what_are_learning_paths": {
       "question": "¿Qué son las rutas de aprendizaje?",
-      "answer": "Las rutas de aprendizaje son programas terapéuticos estructurados con hitos. Cada hito contiene múltiples pasos con diferentes tipos de ejercicios (práctica estándar, escenarios, cuestionarios, reflexiones y modelado). Los pacientes siguen la ruta secuencialmente, y los terapeutas controlan cuándo se completan o se saltan los pasos."
+      "answer": "Las rutas de aprendizaje son programas terapéuticos estructurados con hitos. Cada hito contiene varios pasos con diferentes tipos de ejercicios (práctica estándar, escenarios, cuestionarios, reflexiones y modelado). Los pacientes siguen la ruta por orden y los terapeutas controlan cuándo se completan o se saltan los pasos."
     },
     "learning_path_progression": {
       "question": "¿Cómo funciona la progresión en una ruta de aprendizaje?",
@@ -131,7 +131,7 @@
     },
     "exercise_types": {
       "question": "¿Qué tipos de ejercicios están disponibles?",
-      "answer": "Hay dos tipos principales. Los mini juegos son ejercicios de práctica diaria asignados por tu terapeuta que completas en casa, con seguimiento de rachas. Los escenarios de IA te permiten practicar conversaciones de la vida real (entrevistas de trabajo, llamadas telefónicas, etc.) con un compañero de IA."
+      "answer": "Hay dos tipos principales. Los mini juegos son ejercicios de práctica diaria asignados por tu terapeuta, que completas en casa y cuentan para tu racha. Los escenarios de IA te permiten practicar conversaciones de la vida real (entrevistas de trabajo, llamadas telefónicas, etc.) con un compañero de IA."
     },
     "complete_daily_exercise": {
       "question": "¿Cómo completo un ejercicio diario?",
@@ -151,7 +151,7 @@
     },
     "what_are_scenarios": {
       "question": "¿Qué son los escenarios de práctica con IA?",
-      "answer": "Los escenarios de IA te permiten practicar conversaciones de la vida real en un entorno seguro. Puedes practicar situaciones como entrevistas de trabajo, llamadas telefónicas, pedir comida, citas médicas, hablar en público y más. La IA responde con naturalidad y tú usas tus técnicas de fluidez mientras hablas."
+      "answer": "Los escenarios de IA te permiten practicar conversaciones de la vida real, como entrevistas de trabajo, llamadas telefónicas, pedir comida, citas médicas o hablar en público. La IA responde con naturalidad y tú usas tus técnicas de fluidez mientras hablas."
     },
     "how_scenarios_work": {
       "question": "¿Cómo funcionan los escenarios de IA?",
@@ -175,7 +175,7 @@
     },
     "disfluency_annotations": {
       "question": "¿Qué son las anotaciones de disfluencia?",
-      "answer": "Las anotaciones de disfluencia marcan momentos específicos en una grabación donde ocurren interrupciones del habla. Puedes anotar repeticiones, prolongaciones, bloqueos, comportamientos de escape, comportamientos de evitación y patrones de inicio/aplazamiento. Cada anotación lleva la marca temporal del momento exacto de la grabación, así los patrones se ven a lo largo del tiempo."
+      "answer": "Las anotaciones de disfluencia marcan momentos de interrupción del habla: repeticiones, prolongaciones, bloqueos, comportamientos de escape, evitación e inicios/aplazamientos. Cada anotación registra el instante exacto de la grabación."
     },
     "technique_annotations": {
       "question": "¿Qué son las anotaciones de técnica?",
@@ -191,7 +191,7 @@
     },
     "accept_invite": {
       "question": "¿Cómo me uno a la organización de mi terapeuta?",
-      "answer": "Tu terapeuta te enviará una invitación por correo electrónico con un enlace. Haz clic en el enlace para crear tu cuenta y serás vinculado automáticamente a tu terapeuta. Los enlaces de invitación caducan a los 7 días, así que regístrate antes."
+      "answer": "Tu terapeuta te enviará una invitación por correo electrónico con un enlace. Haz clic en el enlace para crear tu cuenta, que queda vinculada a tu terapeuta. Los enlaces de invitación caducan a los 7 días."
     },
     "therapist_add_patient": {
       "question": "¿Cómo añado pacientes como terapeuta?",
@@ -199,11 +199,11 @@
     },
     "therapist_visibility": {
       "question": "¿Qué puede ver mi terapeuta sobre mi progreso?",
-      "answer": "Tu terapeuta puede ver tus ejercicios completados, rachas de ejercicios, grabaciones de práctica, anotaciones de disfluencia y técnica, progreso en la ruta de aprendizaje y estadísticas generales de actividad. No pueden ver tu contraseña de cuenta."
+      "answer": "Tu terapeuta ve tus ejercicios completados, rachas, grabaciones de práctica, anotaciones, progreso en la ruta y estadísticas de actividad. No ve tu contraseña."
     },
     "view_progress": {
       "question": "¿Dónde puedo hacer seguimiento de mi progreso?",
-      "answer": "Tu Panel muestra una visión general de tu actividad, rachas y ejercicios recientes. La página de Asignaciones rastrea tus finalizaciones de ejercicios y plazos. Mi Jornada muestra tu progreso en la ruta de aprendizaje a través de los hitos. Los terapeutas pueden ver el progreso detallado de los pacientes en la página Pacientes."
+      "answer": "En el Panel, mira tu actividad, rachas y ejercicios recientes. En Asignaciones, consulta los ejercicios completados y los plazos. En Mi Jornada, mira el progreso por hito. Los terapeutas consultan los detalles en Pacientes."
     },
     "view_recordings_reports": {
       "question": "¿Dónde puedo ver mis grabaciones e informes?",
@@ -235,7 +235,7 @@
     },
     "support": {
       "question": "¿Cómo contacto con soporte?",
-      "answer": "Envíanos un correo a support@upspeech.com o usa el botón Enviar correo a soporte a continuación. Normalmente respondemos en 24 horas."
+      "answer": "Envía un correo a support@upspeech.app. Normalmente respondemos en 24 horas."
     },
     "expert_reviews": {
       "question": "¿Qué son las Revisiones de grabaciones?",
@@ -362,7 +362,7 @@
         "3": "Comprueba el idioma y cómo vas a grabar, y continúa.",
         "4": "Elige el modo guiado y empieza.",
         "5": "Lee el resumen y empieza la conversación.",
-        "6": "La otra persona habla primero, así que escúchala.",
+        "6": "Escucha primero a la otra persona.",
         "7": "Haz clic para empezar a responder.",
         "8": "Di tu respuesta y vuelve a hacer clic para enviarla.",
         "9": "Abre el Chat para leer la conversación.",
@@ -679,12 +679,12 @@
   "sections": {
     "title": "Centro de ayuda",
     "getting_started": "Comenzar",
-    "getting_started_body": "¡Te damos la bienvenida a UpSpeech! Tu terapeuta asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_he": "¡Bienvenido a UpSpeech! Tu terapeuta asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_she": "¡Bienvenida a UpSpeech! Tu terapeuta asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_named": "¡Te damos la bienvenida a UpSpeech! {{therapist}} asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_named_he": "¡Bienvenido a UpSpeech! {{therapist}} asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
-    "getting_started_body_named_she": "¡Bienvenida a UpSpeech! {{therapist}} asignará ejercicios y configurará tu ruta de aprendizaje. Comienza revisando la pestaña Inicio para los ejercicios de hoy.",
+    "getting_started_body": "Tu terapeuta asigna los ejercicios y configura tu ruta de aprendizaje. Los ejercicios de hoy están en la pestaña Inicio.",
+    "getting_started_body_he": "Tu terapeuta asigna los ejercicios y configura tu ruta de aprendizaje. Los ejercicios de hoy están en la pestaña Inicio.",
+    "getting_started_body_she": "Tu terapeuta asigna los ejercicios y configura tu ruta de aprendizaje. Los ejercicios de hoy están en la pestaña Inicio.",
+    "getting_started_body_named": "{{therapist}} asigna los ejercicios y configura tu ruta de aprendizaje. Los ejercicios de hoy están en la pestaña Inicio.",
+    "getting_started_body_named_he": "{{therapist}} asigna los ejercicios y configura tu ruta de aprendizaje. Los ejercicios de hoy están en la pestaña Inicio.",
+    "getting_started_body_named_she": "{{therapist}} asigna los ejercicios y configura tu ruta de aprendizaje. Los ejercicios de hoy están en la pestaña Inicio.",
     "exercises": "¿Cómo funcionan los ejercicios?",
     "exercises_body": "Cada ejercicio es parte de tu ruta de aprendizaje. Toca un paso para ver sus ejercicios, luego toca un ejercicio para comenzar. Algunos ejercicios implican grabar audio o video. Concede permisos de cámara y micrófono cuando se solicite.",
     "recordings": "Grabaciones y cargas",
@@ -693,7 +693,7 @@
     "progress_body": "Tu progreso se muestra en la pestaña Inicio (tasa de completados, racha) y en la pestaña Camino (línea de tiempo de hitos). Tu terapeuta puede ver tu progreso y darte retroalimentación.",
     "progress_body_named": "Tu progreso se muestra en la pestaña Inicio (tasa de completados, racha) y en la pestaña Camino (línea de tiempo de hitos). {{therapist}} puede ver tu progreso y darte retroalimentación.",
     "practice": "Práctica independiente",
-    "practice_body": "La pestaña Practicar te permite hacer práctica extra fuera de tu ruta de aprendizaje. Navega por los ejercicios por técnica y practica a tu propio ritmo.",
+    "practice_body": "La pestaña Practicar tiene ejercicios extra fuera de tu ruta, organizados por técnica.",
     "notifications": "Notificaciones",
     "notifications_body": "Activa las notificaciones push para recibir recordatorios sobre nuevos ejercicios, retroalimentación del terapeuta y rachas de práctica. Puedes gestionar los permisos de notificaciones en la configuración de tu dispositivo.",
     "account": "Cuenta y configuración",

@@ -13,7 +13,7 @@
       "technique": "Técnica"
     },
     "video_required": "Grabación de video requerida para comportamientos de escape",
-    "escape_requires_video": "Nota: Los comportamientos de escape requieren grabaciones de video",
+    "escape_requires_video": "Los comportamientos de escape requieren grabaciones de video",
     "cluster_count": "{{count}} grupos",
     "cluster_count_one": "{{count}} grupo",
     "cluster_label": "{{count}} anotaciones",
@@ -44,7 +44,7 @@
     "subtitle_therapist": "Rastrea ejercicios que has asignado a tus pacientes",
     "subtitle_admin": "Monitorea todas las asignaciones de ejercicios en tu organización",
     "no_exercises": "Aún no hay ejercicios asignados",
-    "no_active_exercises": "No tienes ejercicios activos. Vuelve más tarde.",
+    "no_active_exercises": "No tienes ejercicios activos.",
     "no_active_exercises_therapist": "No se encontraron asignaciones de pacientes. Asigna ejercicios desde la Biblioteca de ejercicios.",
     "no_active_exercises_admin": "No se encontraron asignaciones de ejercicios en tu organización.",
     "no_completed_exercises": "Aún no hay ejercicios completados.",
@@ -147,12 +147,12 @@
       "overdue_encouragement_named": "La fecha límite ha pasado. Aún puedes terminar los ejercicios restantes.",
       "day_streak": "Racha de {{count}} días",
       "completion_history": "Historial de finalizaciones",
-      "no_completions": "Aún no hay finalizaciones. ¡Comienza tu primer ejercicio!",
+      "no_completions": "Comienza tu primer ejercicio.",
       "no_completions_recorded": "Sin finalizaciones registradas",
       "last_completed": "Última finalización",
       "completion_number": "Finalización #{{number}}",
-      "remaining_target": "¡Faltan {{count}} para alcanzar tu meta!",
-      "target_reached": "¡Meta alcanzada!",
+      "remaining_target": "Faltan {{count}} para alcanzar tu meta.",
+      "target_reached": "Meta alcanzada",
       "remaining": "restantes"
     },
     "processing": {
@@ -242,7 +242,7 @@
     "remove_video": "Eliminar video",
     "upload_video": "Subir video",
     "no_video_selected": "No se ha seleccionado video",
-    "review_assignments": "Por favor revisa las asignaciones antes de confirmar.",
+    "review_assignments": "Revisa las asignaciones antes de confirmar.",
     "video_attached": "✓ Video adjunto",
     "exercise_label": "Ejercicio:",
     "advice_label": "Consejo:",
@@ -254,7 +254,7 @@
     "step_2_title": "Paso 2: Agregar videos de referencia (opcional)",
     "step_3_title": "Paso 3: Revisar y confirmar",
     "video_upload_success": "Video de referencia subido",
-    "confirm_remove_video": "¿Seguro que quieres eliminar este video de referencia?",
+    "confirm_remove_video": "¿Eliminar este video de referencia?",
     "video_remove_success": "Video de referencia eliminado",
     "video_record_success": "Video de referencia grabado y subido",
     "record_reference_video": "Grabar video de referencia",
@@ -285,7 +285,7 @@
     "advice_for_patient": "Consejo para el paciente",
     "advice_helper": "Mensaje o instrucciones opcionales para el paciente",
     "advice_placeholder": "ej., Concéntrate en el habla lenta y suave y recuerda respirar...",
-    "video_file_validation_format": "Por favor selecciona un archivo de video MP4 o WebM",
+    "video_file_validation_format": "Selecciona un archivo de video MP4 o WebM",
     "video_file_validation_size": "El archivo de video debe ser menor a 100MB",
     "title_label": "Título",
     "title_placeholder": "Ingresa el título del mini juego",
@@ -340,7 +340,7 @@
       "update_button": "Actualizar mini juego",
       "create_button": "Crear mini juego",
       "delete_title": "Eliminar mini juego",
-      "delete_confirmation_message": "¿Seguro que quieres eliminar \"{{title}}\"? Esta acción no se puede deshacer."
+      "delete_confirmation_message": "¿Eliminar \"{{title}}\"? Esta acción no se puede deshacer."
     },
     "empty_state": {
       "create_first": "Crea tu primer mini juego",
@@ -360,15 +360,15 @@
       "deadline_after_start": "La fecha límite debe ser posterior a la fecha de inicio",
       "deadline_required": "La fecha límite es obligatoria",
       "expected_completions_range": "Las finalizaciones esperadas deben estar entre 1 y 100",
-      "select_mini_game": "Por favor selecciona un mini juego",
-      "select_patient": "Por favor selecciona al menos un paciente",
+      "select_mini_game": "Selecciona un mini juego",
+      "select_patient": "Selecciona al menos un paciente",
       "start_date_required": "La fecha de inicio es obligatoria"
     },
     "subtitle": "Ejercicios de práctica diaria para tus pacientes",
     "assignment_partial_failure": "No se pudieron crear algunas asignaciones: {{names}}. El resto se asignaron. Vuelve a intentarlo para enviar solo estas."
   },
   "completion": {
-    "recording_interrupted": "La grabación fue interrumpida. Por favor, inténtalo de nuevo.",
+    "recording_interrupted": "La grabación fue interrumpida. Inténtalo de nuevo.",
     "reference_video": "Video de referencia",
     "watch_reference": "Mira el video de referencia para entender el ejercicio.",
     "continue_to_annotate": "Guardar y continuar para anotar",
@@ -386,7 +386,7 @@
     "stop_recording": "Detener grabación",
     "recording_in_progress": "Grabación en progreso...",
     "requesting_permissions": "Solicitando acceso a cámara/micrófono...",
-    "mic_ready": "Micrófono listo. Haz clic abajo para comenzar",
+    "mic_ready": "Micrófono listo.",
     "delete_recording": "Eliminar y regrabar",
     "self_rating_label": "¿Qué tan difícil fue este ejercicio para ti?",
     "very_easy": "Muy fácil",
@@ -513,14 +513,14 @@
       "identify_primary": {
         "description": "Reproduce el video y toca un botón cada vez que notes una disfluencia primaria.",
         "tip": "No pasa nada si no identificas algunas. Esto es sobre construir consciencia, no perfección.",
-        "empty": "Reproduce el video y marca lo que notes. Tómate tu tiempo.",
+        "empty": "Reproduce el video y marca lo que notes.",
         "continue": "Continuar a clasificación",
         "submit": "Completar identificación"
       },
       "classify": {
         "description": "Revisa cada momento que marcaste. Para cada uno, indica si la disfluencia fue corta o larga, y si notaste participación muscular suave o tensa.",
         "progress": "{{completed}} de {{total}} momentos clasificados",
-        "all_done": "Todos los momentos clasificados. Buen trabajo.",
+        "all_done": "Todos los momentos clasificados.",
         "continue": "Continuar a comportamientos secundarios",
         "nothing_to_classify": "No hay disfluencias principales que clasificar. Continúa cuando quieras."
       },
@@ -561,10 +561,10 @@
       "next_clip": "Siguiente clip",
       "finish": "Finalizar",
       "empty_pool_title": "Aún no hay clips disponibles",
-      "empty_pool_description": "Los clips de práctica aún no están listos para este ejercicio. Vuelve más tarde.",
+      "empty_pool_description": "Los clips de práctica aún no están listos para este ejercicio.",
       "identify_desc": "Mira este clip corto y toca un botón cada vez que notes una disfluencia. Si no hay nada que marcar, está bien.",
       "identified_count": "Momentos marcados ({{count}})",
-      "empty_pool_desc": "Los clips de práctica aún no están listos para este ejercicio. Vuelve más tarde.",
+      "empty_pool_desc": "Los clips de práctica aún no están listos para este ejercicio.",
       "loading": "Cargando clips…",
       "error": "No pudimos cargar los clips. Inténtalo de nuevo.",
       "retry": "Intentar de nuevo"
@@ -617,7 +617,7 @@
     },
     "ready_desc": "Inicia la grabación y practica tartamudeo voluntario. Usa el botón para marcar tus momentos.",
     "ready_force_desc": "Inicia la grabación y usa los botones de abajo para marcar cuando estás añadiendo tensión y cuando la liberas.",
-    "completed": "¡Práctica completada!",
+    "completed": "Práctica completada",
     "submit": "Enviar práctica",
     "finish": "Finalizar",
     "practice_again": "Practicar de nuevo",
@@ -657,9 +657,9 @@
     "submit": "Enviar práctica",
     "phase_hold": "Mantén",
     "cycle_progress": "{{current}} de {{total}}",
-    "all_cycles_complete": "¡Los {{count}} ciclos completados!",
-    "all_cycles_complete_one": "¡Ciclo completado!",
-    "exercise_complete_title": "¡Ejercicio completado!",
+    "all_cycles_complete": "Los {{count}} ciclos completados",
+    "all_cycles_complete_one": "Ciclo completado",
+    "exercise_complete_title": "Ejercicio completado",
     "exercise_complete_message": "Completaste los {{count}} ciclos guiados de mantenimiento.",
     "hold_interval": "Mantenimiento {{number}}: {{start}} → {{end}} ({{duration}}s)",
     "end_early": "Terminar antes",
@@ -681,7 +681,7 @@
   "journal": {
     "prompts_title": "Sugerencias para empezar a escribir",
     "mood_label": "¿Cómo te sientes ahora mismo?",
-    "placeholder": "Tómate tu tiempo. Escribe libremente sobre tus pensamientos y sentimientos...",
+    "placeholder": "Escribe libremente sobre tus pensamientos y sentimientos...",
     "characters": "{{count}} caracteres",
     "characters_one": "{{count}} carácter",
     "min_length": "({{remaining}} más necesarios)",
@@ -725,7 +725,7 @@
       "short_desc": "Una breve pausa de 1 segundo. Rápida y natural."
     },
     "progress_label": "Pausas completadas",
-    "target_reached": "¡Objetivo alcanzado!",
+    "target_reached": "Objetivo alcanzado",
     "completed_full": "Todas las pausas completadas.",
     "completed_partial": "Práctica grabada.",
     "summary": "Duración: {{duration}}s • {{pauses}} pausas",
@@ -770,7 +770,7 @@
     "start_recording": "Iniciar grabación",
     "recording": "Grabando...",
     "stop_recording": "Detener grabación",
-    "recorded": "¡Grabación completada!",
+    "recorded": "Grabación completada",
     "duration": "Duración: {{duration}}s",
     "confidence_label": "¿Cuánta confianza sentiste?",
     "confidence": {
@@ -791,7 +791,7 @@
   },
   "generalisation": {
     "scenario_label": "Tu escenario",
-    "completed": "¡Práctica completada!",
+    "completed": "Práctica completada",
     "summary": "Duración: {{duration}}s • {{count}} técnicas usadas",
     "summary_one": "Duración: {{duration}}s • {{count}} técnica usada",
     "self_rating": "¿Cómo te sientes con esta práctica?",
@@ -800,7 +800,7 @@
       "2": "Mejorando",
       "3": "Bien",
       "4": "Buen trabajo",
-      "5": "¡Excelente!"
+      "5": "Excelente"
     },
     "technique": {
       "voluntary_stuttering": "Tartamudeo voluntario",
@@ -878,7 +878,7 @@
     "patient_nothing_yet_description": "{{name}} todavía no ha completado ningún ejercicio ni actividad.",
     "no_submissions_description": "Este paciente aún no ha completado ningún ejercicio o actividad.",
     "no_results": "Sin resultados",
-    "no_results_description": "Ningún envío coincide con los filtros actuales. Intenta ajustar los criterios.",
+    "no_results_description": "Ajusta los filtros.",
     "recording_count": "{{count}} grabación",
     "loading_details": "Cargando detalles...",
     "loading_error": "Error al cargar los detalles",
@@ -915,7 +915,7 @@
     "recording_count_one": "{{count}} grabación",
     "recording_count_other": "{{count}} grabaciones",
     "empty": "No se encontraron entregas",
-    "empty_hint": "Las entregas aparecerán aquí a medida que los pacientes completen ejercicios.",
+    "empty_hint": "Aparecen cuando los pacientes completen ejercicios.",
     "no_patients_hint": "Cuando tengas pacientes, sus entregas aparecerán aquí."
   },
   "reading_prompt": {
@@ -957,7 +957,7 @@
   },
   "observation": {
     "default_instructions": "Mira el vídeo con atención y evalúa al comunicador en cada dimensión.",
-    "encouragement": "No hay respuestas correctas o incorrectas. Evalúa lo que observas.",
+    "encouragement": "Evalúa lo que observas.",
     "grid_title": "Cuadrícula de observación",
     "progress": "{{rated}} de {{total}} evaluados",
     "submit": "Guardar observación",
@@ -986,7 +986,7 @@
   "difficulty_level": "Dificultad: {{level}}",
   "not_found": "Ejercicio no encontrado",
   "retry_reason": {
-    "title": "Sin problema, intentemos de nuevo",
+    "title": "Intentemos de nuevo",
     "description": "Si quieres, cuéntanos qué pasó. Tu terapeuta lo lee en este intento.",
     "description_named": "Si quieres, cuéntanos qué pasó. {{therapist}} lo lee en este intento.",
     "reasons": {
@@ -997,7 +997,7 @@
       "poor_quality": "Mala calidad de audio/vídeo",
       "other": "Otro motivo"
     },
-    "other_describe": "Por favor describe",
+    "other_describe": "Describe",
     "comment_placeholder": "Cuéntanos más...",
     "re_record": "Regrabar",
     "skip": "Omitir",
@@ -1006,7 +1006,7 @@
     "badge_reason": "{{count}} · {{reason}}",
     "skipped_label": "Omitido",
     "labels": {
-      "title": "Sin problema, intentemos de nuevo",
+      "title": "Intentemos de nuevo",
       "description": "Tu terapeuta lo ve junto a este intento.",
       "description_named": "{{therapist}} lo ve junto a este intento.",
       "mistake": "Cometí un error",
@@ -1052,7 +1052,7 @@
     "technique_submit": "Enviar grabación",
     "speech_rate_warmup_reading": {
       "title": "Calentamiento de lectura lenta",
-      "pause_legend": "Cada corte es una pausa: mantenla y estira las sílabas a cada lado.",
+      "pause_legend": "Cada corte es una pausa. Mantenla y estira las sílabas a cada lado.",
       "passage": [
         "El sol de la mañana",
         "entró despacio",
@@ -1111,7 +1111,7 @@
   "homework": {
     "assign_button": "Asignar tarea",
     "assign_title": "Asignar tarea",
-    "subtitle": "Tú fijas la dosis. Quien cuida de {{child}} elige los días.",
+    "subtitle": "Quien cuida de {{child}} elige los días.",
     "card_title": "Tarea para casa",
     "card_subtitle": "Lo que {{child}} practica en casa, y cómo fue.",
     "card_total_one": "{{done}} de {{total}} sesiones hasta ahora, en un ejercicio",
@@ -1140,7 +1140,7 @@
     "plan_window": "Duración del plan",
     "weeks_value": "{{count}} semanas",
     "weeks_value_one": "{{count}} semana",
-    "days_note": "Quien cuida elige los días. Tú fijas la frecuencia y el límite; la familia lo encaja en la semana.",
+    "days_note": "Quien cuida elige los días.",
     "preview_label": "Cómo lo verá quien cuida",
     "preview_eyebrow": "Cómo lo verá quien cuida de {{child}}",
     "preview_untitled": "Ejercicio sin título",
@@ -1156,7 +1156,7 @@
     "status_done": "Hecho",
     "status_cancelled": "Cancelado",
     "empty_title": "Nada asignado todavía",
-    "empty_description": "Escribe un ejercicio con las palabras de {{child}} y fija la dosis. Quien cuida se encarga del resto.",
+    "empty_description": "Escribe un ejercicio con las palabras de {{child}} y fija la dosis.",
     "list_title": "Tarea de {{child}}",
     "list_hint": "Del terapeuta de {{child}}. Abre una para elegir los días y registrar una práctica.",
     "list_empty_title": "Nada que practicar todavía",
@@ -1166,12 +1166,12 @@
     "from_therapist": "De {{therapist}}",
     "watch_label": "Mira cómo se hace",
     "days_title": "¿Qué días te vienen bien?",
-    "days_hint": "Elige {{count}} días. Puedes cambiarlos cuando quieras.",
-    "days_hint_one": "Elige {{count}} día. Puedes cambiarlo cuando quieras.",
+    "days_hint": "Elige {{count}} días.",
+    "days_hint_one": "Elige {{count}} día.",
     "days_save_failed": "Los días no se guardaron. Inténtalo otra vez.",
     "sessions_progress": "{{done}} de {{total}} prácticas",
     "practised_button": "Hoy practicamos",
-    "already_today": "Ya registrado hoy. Hasta mañana.",
+    "already_today": "Ya registrado hoy.",
     "target_reached": "Todas las prácticas hechas. El terapeuta decide qué viene después.",
     "report_title": "¿Cómo fue?",
     "report_hint": "Un número para el terapeuta de {{child}}. Una nota, si algo destacó.",
@@ -1279,7 +1279,7 @@
     "next_picture": "Otra imagen",
     "finish": "He terminado",
     "done_title": "Has terminado",
-    "done_body": "Muy bien. Ya has visto todas las imágenes.",
+    "done_body": "Ya has visto todas las imágenes.",
     "spin_cards": {
       "instructions": "Da la vuelta a una carta, gira la rueda y di la palabra así.",
       "turn_card": "Da la vuelta a la carta",

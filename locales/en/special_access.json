@@ -4,7 +4,7 @@
   "permissions": {
     "control_room_access": {
       "title": "Recording reviews access",
-      "description": "Access the Recording Reviews dashboard to review patient recordings across the organisation."
+      "description": "Review patient recordings across the organisation."
     }
   },
   "granted_users": {
@@ -28,6 +28,6 @@
     "granted": "Access granted.",
     "revoked": "Access revoked."
   },
-  "confirm_revoke": "Are you sure you want to revoke access from {{name}}? They will no longer be able to use this feature.",
-  "inherent_access_note": "Admins and owners always have this access. Use this section to grant it to specific therapists."
+  "confirm_revoke": "Revoke access from {{name}}? They will no longer be able to use this feature.",
+  "inherent_access_note": "Admins and owners always have this access."
 }

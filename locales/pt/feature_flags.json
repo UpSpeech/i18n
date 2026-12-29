@@ -57,7 +57,7 @@
   },
   "system_tenant": {
     "title": "Funcionalidades globais",
-    "description": "Estás a visualizar a organização do sistema. Usa os controlos abaixo para definir substituições globais que afetam <strong>todas as organizações</strong> de uma só vez."
+    "description": "As substituições globais definidas aqui afetam <strong>todas as organizações</strong>."
   },
   "global_override": {
     "title": "Substituição global (afeta todas as organizações)",
@@ -74,7 +74,7 @@
   },
   "warning": {
     "global_override_active": "Substituição global ativa",
-    "global_override_description": "Esta funcionalidade está <strong>globalmente {{status}}</strong> para todas as organizações. As definições específicas da organização são ignoradas. Vai para a organização <strong>Sistema (Proprietários da Plataforma)</strong> para alterar a substituição global."
+    "global_override_description": "Esta funcionalidade está <strong>globalmente {{status}}</strong>. Altera a substituição global na organização <strong>Sistema (Proprietários da Plataforma)</strong>."
   },
   "success": {
     "flag_enabled": "Funcionalidade \"{{key}}\" ativada",

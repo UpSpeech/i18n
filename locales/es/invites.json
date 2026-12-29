@@ -15,7 +15,7 @@
   "copy_link": "Copiar enlace",
   "revoke": "Revocar",
   "revoke_title": "Revocar invitación",
-  "revoke_confirmation": "¿Seguro que deseas revocar la invitación para {{email}}? Esta acción no se puede deshacer.",
+  "revoke_confirmation": "¿Revocar la invitación para {{email}}? Esta acción no se puede deshacer.",
   "status": "Estado",
   "status_valid": "Válida",
   "status_used": "Utilizada",
@@ -50,7 +50,7 @@
   "invite_expires": "Expira {{date}}",
   "share": "Compartir",
   "revoke_failed": "Error al revocar invitación.",
-  "share_message": "¡Te han invitado a UpSpeech! Regístrate aquí: {{link}}",
+  "share_message": "Te han invitado a UpSpeech. Regístrate aquí: {{link}}",
   "for_child": "Para {{name}}",
   "revoke_confirm_title": "¿Revocar esta invitación?",
   "revoke_confirm_body": "El enlace enviado a {{email}} dejará de funcionar."
