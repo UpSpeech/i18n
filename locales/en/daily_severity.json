@@ -28,7 +28,7 @@
     "average_score": "Average",
     "days_count": "{{count}}d",
     "no_data": "No daily severity data available yet.",
-    "no_data_description": "They appear once the patient completes their first daily check-in.",
+    "no_data_description": "Severity scores appear once the patient completes their first daily check-in.",
     "note_modal_title": "Day note",
     "note_modal_description": "{{date}}. Severity: {{score}}/10",
     "note_placeholder": "Write a note about this day's entry...",

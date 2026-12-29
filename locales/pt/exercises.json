@@ -929,7 +929,7 @@
     "recording_count_zero": "{{count}} gravações",
     "recording_count": "{{count}} gravação",
     "empty": "Nenhuma submissão encontrada",
-    "empty_hint": "Aparecem quando os pacientes completarem exercícios.",
+    "empty_hint": "As submissões aparecem quando os pacientes completarem exercícios.",
     "no_patients_hint": "Assim que tiveres pacientes, as submissões deles aparecerão aqui."
   },
   "reading_prompt": {

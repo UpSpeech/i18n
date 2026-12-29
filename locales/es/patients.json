@@ -319,10 +319,10 @@
     "monologue": "Monólogo",
     "no_recording": "No hay grabación disponible",
     "empty_title": "Aún no hay evaluaciones",
-    "empty_description": "Aparecen cuando este paciente complete una.",
+    "empty_description": "Las evaluaciones aparecerán cuando este paciente complete una.",
     "title": "Evaluaciones del habla",
     "empty": "No se encontraron evaluaciones",
-    "empty_hint": "Aparecen cuando este paciente registre una.",
+    "empty_hint": "Las evaluaciones aparecerán cuando este paciente grabe una.",
     "view": "Ver evaluaciones"
   },
   "add_wizard": {

@@ -28,7 +28,7 @@
     "average_score": "Média",
     "days_count": "{{count}}d",
     "no_data": "Ainda não há dados de gravidade diária.",
-    "no_data_description": "Aparecem quando o paciente fizer o primeiro check-in diário.",
+    "no_data_description": "As pontuações aparecem quando o paciente fizer o primeiro check-in diário.",
     "note_modal_title": "Nota do dia",
     "note_modal_description": "{{date}}. Gravidade: {{score}}/10",
     "note_placeholder": "Escreve uma nota sobre esta entrada...",

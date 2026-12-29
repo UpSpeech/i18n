@@ -74,7 +74,7 @@
   "outcomes_not_enough_data": "Aún no hay datos suficientes",
   "outcomes_provisional_threshold": "Umbral provisional",
   "outcomes_retention_series": "Siguen practicando",
-  "outcomes_unprescribed_line_one": "Otra {{count}} semana-paciente sin dosis definida no entró en la medición.",
+  "outcomes_unprescribed_line_one": "{{count}} semana-paciente más sin dosis definida no entró en la medición.",
   "outcomes_unprescribed_line_many": "Otras {{count}} semanas-paciente sin dosis definida no entraron en la medición.",
   "outcomes_unprescribed_line_other": "Otras {{count}} semanas-paciente sin dosis definida no entraron en la medición.",
   "outcomes_headline_failure": "de los informes fallaron al generarse",

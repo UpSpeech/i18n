@@ -18,7 +18,7 @@
     "greeting_afternoon": "Good afternoon",
     "greeting_evening": "Good evening",
     "todays_exercise": "Today's exercise",
-    "day_streak": "{{count}} day streak",
+    "day_streak": "{{count}}-day streak",
     "streak_zero_title": "A fresh start",
     "streak_zero_hint": "Practise today to begin your streak",
     "overdue_title": "{{count}} overdue",

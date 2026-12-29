@@ -297,7 +297,7 @@
     "leaveSession": "¿Salir de la sesión?",
     "leaveSessionWarning": "Si sales ahora, esta sesión de práctica será eliminada y no podrá ser retomada. Tu progreso se perderá.",
     "leaveAndDelete": "Salir y eliminar",
-    "abandonError": "Error al terminar sesión. Intenta de nuevo.",
+    "abandonError": "Error al terminar la sesión. Inténtalo de nuevo.",
     "end_session": "Terminar sesión",
     "objectives_met": "objetivos",
     "recordingTooShort": "Grabación demasiado corta. Graba al menos 1 segundo.",

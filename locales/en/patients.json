@@ -319,10 +319,10 @@
     "monologue": "Monologue",
     "no_recording": "No recording available",
     "empty_title": "No assessments yet",
-    "empty_description": "They appear once this patient completes one.",
+    "empty_description": "Assessments appear once this patient completes one.",
     "title": "Speech assessments",
     "empty": "No assessments found",
-    "empty_hint": "They appear once this patient records one.",
+    "empty_hint": "Assessments appear once this patient records one.",
     "view": "View assessments"
   },
   "add_wizard": {

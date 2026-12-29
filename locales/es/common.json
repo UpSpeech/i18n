@@ -907,7 +907,7 @@
       "replace_title": "¿Sustituir tu título?",
       "start_now": "Empezar ya",
       "start_now_consequence": "{{current}} se cierra con las {{count}} sesiones ya hechas.",
-      "start_now_consequence_one": "{{current}} se cierra con la {{count}} sesión ya hecha.",
+      "start_now_consequence_one": "{{current}} se cierra con {{count}} sesión ya hecha.",
       "submit": "Añadir a la ruta",
       "subtitle": "La vista previa muestra lo que {{name}} va a leer.",
       "the_patient": "el paciente",
