@@ -57,8 +57,8 @@
   },
   "control_group": {
     "title": "Tu inscripción está confirmada, {{name}}",
-    "message": "Hemos recibido tus grabaciones. Gracias por participar en este estudio. Tu terapeuta se pondrá en contacto sobre tu plan de práctica.",
-    "message_named": "Hemos recibido tus grabaciones. Gracias por participar en este estudio. {{therapist}} se pondrá en contacto sobre tu plan de práctica.",
+    "message": "Hemos recibido tus grabaciones. Gracias por participar en este estudio. Tu terapeuta se pondrá en contacto contigo sobre tu plan de práctica.",
+    "message_named": "Hemos recibido tus grabaciones. Gracias por participar en este estudio. {{therapist}} se pondrá en contacto contigo sobre tu plan de práctica.",
     "practice_hint": "No necesitas hacer nada más aquí por ahora. Nos pondremos en contacto cuando el período del estudio haya concluido.",
     "contact_hint": "¿Preguntas? Contacta directamente con tu terapeuta.",
     "contact_hint_named": "¿Preguntas? Contacta directamente con {{therapist}}."

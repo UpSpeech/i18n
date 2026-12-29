@@ -168,7 +168,7 @@
       "overdue": "Overdue",
       "overdue_encouragement": "The deadline has passed. You can still finish the remaining exercises.",
       "overdue_encouragement_named": "The deadline has passed. You can still finish the remaining exercises.",
-      "day_streak": "{{count}} day streak",
+      "day_streak": "{{count}}-day streak",
       "completion_history": "Completion history",
       "no_completions": "Start your first exercise.",
       "no_completions_recorded": "No completions recorded",

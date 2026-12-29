@@ -915,7 +915,7 @@
     "recording_count_one": "{{count}} grabación",
     "recording_count_other": "{{count}} grabaciones",
     "empty": "No se encontraron entregas",
-    "empty_hint": "Aparecen cuando los pacientes completen ejercicios.",
+    "empty_hint": "Las entregas aparecerán cuando los pacientes completen ejercicios.",
     "no_patients_hint": "Cuando tengas pacientes, sus entregas aparecerán aquí."
   },
   "reading_prompt": {
